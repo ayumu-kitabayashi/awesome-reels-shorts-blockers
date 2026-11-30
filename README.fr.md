@@ -6,6 +6,19 @@ Une liste d'applis et de réglages iPhone qui bloquent **les Reels Instagram, le
 > **Transparence :** cette liste est tenue par le développeur de [minulo](https://minulo.app/en/?ref=github-arsb-fr), l'une des applis ci-dessous. Les informations viennent uniquement de la fiche App Store américaine de chaque appli ou de son site officiel (vérifiées en octobre 2026 ; nombre d'avis mis à jour le 2026-10-27). Le nombre d'avis change tous les jours. Corrections et ajouts bienvenus par issue ou pull request. Comme minulo figure dans la liste, le tableau [Ce qui est gratuit](#whats-free) indique pour chaque appli, minulo compris, exactement ce qui fonctionne sans payer, d'après la fiche App Store ou le site de chaque appli.
 
 
+<a id="quick-picks"></a>
+## Quelle appli choisir selon le besoin (vérifié le 2026-11-30)
+Des réponses courtes à « quelle appli utiliser ? », une ligne par besoin. Les prix et les avis viennent de la fiche App Store américaine de chaque appli ou de son site officiel, et les informations sur Android de Google Play, le tout vérifié le 2026-11-30. Cette liste est tenue par le développeur de minulo, donc minulo n'a qu'une ligne, comme les autres.
+
+- **Bloquer les Reels dans l'appli Instagram officielle :** [Scroll Less](https://apps.apple.com/us/app/id6741134096) (iPhone). Sa fiche App Store indique qu'elle bloque les Reels et les Shorts dans les vraies applis Instagram et YouTube ; version 3.8.0, Premium à 4,99 $ ou 29,99 $ par an, et nous n'avons pas trouvé de version Android du même développeur.
+- **Rien à acheter :** [StillTabs](https://apps.apple.com/us/app/id6761367777) et [Nope](https://apps.apple.com/us/app/id6768192042) (iPhone). Aucune des deux fiches App Store ne liste d'achats intégrés, et la description de Nope précise qu'il n'y a ni abonnement ni achat intégré. StillTabs couvre 5 réseaux, sans TikTok.
+- **Masquer les Reels et les Shorts en gardant les DM, sur beaucoup de réseaux dont TikTok :** [minulo](https://apps.apple.com/us/app/id6809352229) (iPhone, [Android](https://play.google.com/store/apps/details?id=app.feedminus)). Elle couvre 10 réseaux et peut verrouiller les applis officielles avec Temps d'écran sur iPhone ; sur iPhone, Pro coûte 9,99 $ par mois ou 39,99 $ par an aux États-Unis. Elle est récente, avec 13 avis aux États-Unis (4.7). Développée par l'auteur de cette liste.
+- **Le plus d'avis parmi les applis qui masquent les Reels :** [SocialLite](https://apps.apple.com/us/app/id6757661674) (iPhone, [Android](https://play.google.com/store/apps/details?id=com.sociallite.android)). 19 412 avis aux États-Unis (4.7) ; les nouveaux utilisateurs doivent s'abonner, à 9,99 $ par mois ou 29,99 $ par an d'après sa page de tarifs.
+- **Tous les outils de blocage gratuits, l'offre payante ne change que l'apparence :** [Fluid Friction](https://apps.apple.com/us/app/id6782510849) (iPhone, [Android](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)). Fluid Pro (4,99 $ par mois ou 39,99 $ par an) ajoute des thèmes et le mode sombre ; depuis la version 2.2 (2026-11-29), on peut débloquer avec ses pas ou avec des pompes.
+- **Verrouiller ou mettre en pause des applis entières selon un horaire (les DM sont bloqués aussi) :** [Opal](https://apps.apple.com/us/app/id1497465230) et [ScreenZen](https://apps.apple.com/us/app/id1541027222) (iPhone, Android). Opal compte 92 324 avis aux États-Unis et coûte 19,99 $ par mois ou 99,99 $ par an ; chez ScreenZen, les seuls achats sont des pourboires facultatifs de 5 $ à 40 $.
+- **Une extension Safari plutôt qu'une appli à part :** [ScrollGuard](https://apps.apple.com/us/app/id6754183872) (iPhone, [Android](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)). Elle masque les Reels, les Shorts et Pour toi quand vous naviguez dans Safari ; 159 avis aux États-Unis, Pro à partir de 3,99 $.
+
+
 <a id="free-app-keeps-dms"></a>
 ## Quelle appli iPhone gratuite masque les Reels Instagram et les Shorts YouTube tout en gardant les DM ?
 [Nope](https://apps.apple.com/us/app/id6768192042) est entièrement gratuit (sans abonnement ni achat intégré) et, depuis la version 2.2.0, ouvre Instagram et YouTube dans sa propre appli sur iPhone, avec une extension Safari en option. [FeedOff](https://apps.apple.com/us/app/id6815511380), [Unfeed](https://apps.apple.com/us/app/id6814847686) et [Stillfeed](https://apps.apple.com/us/app/id6792934511) ouvrent aussi les réseaux dans leur propre appli, sans Reels ni Shorts, et les DM continuent de fonctionner. Sur iPhone, [minulo](https://apps.apple.com/us/app/id6809352229) verrouille les applis officielles avec Temps d'écran ; touchez « Ouvrir dans minulo » et elles s'ouvrent sans Reels ni Shorts. FeedOff et StillTabs n'ont aucun achat intégré (FeedOff : 6 réseaux dont Facebook, et pour TikTok il ne peut bloquer que l'appli entière ; StillTabs : 5 réseaux, sans TikTok). Dans Fluid Friction, tous les outils de blocage sont gratuits, y compris DMs Only pour Instagram (son Pro ne concerne que les thèmes et le mode sombre). Unfeed (« Block Reels & Shorts ») bloque gratuitement sur Instagram, TikTok, YouTube et X, et Stillfeed sur 8 réseaux ; depuis la version 1.2.6, Stillfeed verrouille aussi gratuitement les applis officielles, mais son mode DM uniquement est réservé à Pro. Reelmute et Awhile masquent aussi les Reels gratuitement dans leur appli. Sans appli, la limite Shorts de YouTube se désactive facilement et Temps d'écran bloque l'appli entière, DM compris.
@@ -31,6 +44,7 @@ Dans minulo, le masquage est gratuit et sans abonnement, sur 10 réseaux (dont T
 
 
 ## Sommaire
+- [Quelle appli choisir selon le besoin](#quick-picks)
 - [Appli gratuite qui garde les DM](#free-app-keeps-dms)
 - [Réponses rapides](#quick-answers)
 - [Ce qui est gratuit dans chaque appli](#whats-free)
@@ -48,57 +62,57 @@ Dans minulo, le masquage est gratuit et sans abonnement, sur 10 réseaux (dont T
 
 <a id="whats-free"></a>
 ## Ce qui est gratuit dans chaque appli
-Ce que chaque appli permet de faire sans payer, d'après sa fiche sur l'App Store américain ou son site officiel. Les applis marquées † ont été revérifiées le 2026-11-10 ; pour les autres, les informations datent de leur fiche ci-dessous. « Non précisé » signifie que ni la fiche ni le site ne disent quelles fonctions sont gratuites.
+Ce que chaque appli permet de faire sans payer, d'après sa fiche sur l'App Store américain ou son site officiel. Les applis marquées † ont été revérifiées le 2026-11-10 ; pour les autres, les informations datent de leur fiche ci-dessous. « Non précisé » signifie que ni la fiche ni le site ne disent quelles fonctions sont gratuites. La colonne Android a été vérifiée sur Google Play (États-Unis) le 2026-11-30 : « Introuvable » signifie que nous avons cherché sans trouver de version Android du même développeur, et « Pas vérifié », que nous n'avons pas encore regardé.
 
 ### Applis qui ouvrent les réseaux dans leur propre appli
-| Appli | Gratuit | Payant |
-|---|---|---|
-| FeedOff | Tout : masquer les Reels, les Shorts, Explorer, Pour toi et les publications suggérées sur 6 réseaux, plus le Shield qui bloque d'autres applis avec Temps d'écran. Sans abonnement, achat intégré ni pub † | Rien |
-| StillTabs | Tout : les quatre niveaux de filtre (Off, Standard, Strict, Blackout) sur 5 réseaux. Sans achat intégré, compte ni connexion † | Rien |
-| noShorts | Tout, d'après sa fiche (sans abonnement ni achat intégré) | Rien |
-| Noreel | « Free to use, no subscriptions », d'après sa fiche | Rien d'indiqué |
-| Dome | « Free, no paywalls or ads », d'après sa fiche | Rien d'indiqué |
-| Close (Corée) | Toutes les fonctions | Pourboire facultatif |
-| Less (Corée) | Non précisé | Less Pro (à la semaine, au mois, à l'année ou à vie ; en Corée à partir de 5 500 ₩ par semaine) |
-| Fluid Friction | Tous les bloqueurs de fil et tous les outils, y compris DMs Only pour Instagram et l'affichage messages seuls sur X et LinkedIn † | Fluid Pro (4,99 $/mois ou 39,99 $/an) : thèmes et mode sombre |
-| minulo | Masquage gratuit (sans abonnement, essai ni compte) ; verrouillage des applis officielles gratuit jusqu'à 2 h ; Pro facultatif. Le masquage couvre les 10 réseaux, et l'affichage « Tous les onglets sauf les messages » est gratuit † | Pro (9,99 $/mois ou 39,99 $/an aux États-Unis) : Mode sommeil, blocages automatiques par jour et heure, Mode strict, Limite quotidienne, blocages de plus de 2 heures et notifications des DM Instagram (bêta) |
-| Stillfeed | Masquer les Reels, Explorer et les Shorts sur 8 réseaux, le fil des abonnements, verrouiller les applis officielles avec Temps d'écran (depuis la 1.2.6) et le mode Famille † | Pro (2,99 $/semaine, 5,99 $/mois ou de 39,99 à 99,99 $/an) : blocage des Stories et du fil, DM uniquement, et plus |
-| Reelmute | Masquer les Reels, les Shorts, Pour toi, le fil vidéo de Reddit et les vidéos Facebook † | Premium (2,99 $/mois, 19,99 $/an ou 44,99 $ à vie) : DM uniquement, masquage des publications suggérées et des Stories, verrouillage des applis d'origine |
-| Unfeed | Bloquer les Reels, Explorer, Pour toi et les Shorts sur 4 réseaux ; Focus now, la pause avant d'ouvrir et un widget | Unfeed Pro : objectif quotidien, plannings, mode nuit, verrouillage des vraies applis, Hard Mode, DM uniquement, masquage des pubs et des publications suggérées, plusieurs comptes |
-| Awhile | Masquer le fil, les Reels, Explorer et les Stories sur Instagram (un compte, sans limite de temps) † | Premium (2,99 $ ou 14,99 $) : Messages Only et plus |
-| NoReels | Bloquer les Reels et les Shorts | Pro (6,99 $/mois ou 34,99 $/an) : masquage des pubs, des publications suggérées et des Stories, mode messages seuls |
-| LoomWeb | Tous les sites pris en charge, y compris « Limit to DMs only » sur Instagram ; un seul ensemble de réglages enregistré (Weave) † | Pro (2,99 $/mois, 19,99 $/an ou 49,99 $ à vie) : Weaves illimités, limites de temps, widgets, Hide Stories et plus |
-| UNDOOMED | « Many features », d'après sa fiche, sans dire lesquelles † | Plus (1,99 $/mois ou 11,99 $/an) et Pro (2,99 $/mois, 17,99 $/an ou 29,99 $ à vie) ; d'après son site, Messages Only sur le web fait partie de Pro |
-| Intent | La recherche et la navigation limitée dans le temps † | Intent Pro (2,99 $/mois ou 19,99 $/an) : Messages, Notifications, Publier et Profil |
-| SocialLite | Rien pour les nouveaux utilisateurs : sa FAQ indique que les nouvelles inscriptions demandent un abonnement payant et qu'il n'y a pas de formule gratuite pour tous ; l'essai gratuit dépend de l'éligibilité † | Abonnement (9,99 $/mois ou 29,99 $/an sur sa page de tarifs ; l'App Store affiche aussi d'autres offres et Famille à 12,99 $/mois) |
-| Konvo | Rien pour les DM : un abonnement payant est nécessaire pour utiliser les DM Instagram dans l'appli † | Abonnement (hebdomadaire, mensuel ou annuel) |
-| Dull | Un essai gratuit de 7 jours | Dull Pro (3,99 $/mois, 29,99 $/an ou 59,99 $ à vie) |
-| TheSNSisMine | Un essai gratuit de 7 jours | Abonnement (¥200/mois d'après sa description) |
-| snowscroll | Rien : pas de version gratuite | snowscroll Pro |
-| Feather | Non précisé ; l'accès complet demande un abonnement | Abonnement (mensuel, 6 mois ou annuel) |
-| Yava | Non précisé ; les fonctions demandent un abonnement | Abonnement |
-| StopScroll | Non précisé (téléchargement gratuit avec pubs) | StopScroll Premium (7,99 $ ou 29,99 $, avec essai gratuit) |
-| Scroll Less | Non précisé † | Premium 4,99 $, Premium Annual 29,99 $, Lifetime 14,99 $ ou 49,99 $ |
-| Sociano | Non précisé (« some features require Sociano Pro ») | Sociano Pro (9,99 $ par semaine ou par mois, 19,99 $ ou 39,99 $ par an) |
-| FeedLite | Non précisé | 9,99 $/mois ou 39,99 $/an avec 3 jours d'essai gratuit |
-| WallHabit | Non précisé (gratuit avec achats intégrés) | Achats intégrés |
-| SocialRouter, LockedIn, Scrollout | Téléchargement gratuit ; les fiches ne décrivent aucune fonction payante | Non précisé |
+| Appli | Gratuit | Payant | Android |
+|---|---|---|---|
+| FeedOff | Tout : masquer les Reels, les Shorts, Explorer, Pour toi et les publications suggérées sur 6 réseaux, plus le Shield qui bloque d'autres applis avec Temps d'écran. Sans abonnement, achat intégré ni pub † | Rien | Pas vérifié |
+| StillTabs | Tout : les quatre niveaux de filtre (Off, Standard, Strict, Blackout) sur 5 réseaux. Sans achat intégré, compte ni connexion † | Rien | Introuvable |
+| noShorts | Tout, d'après sa fiche (sans abonnement ni achat intégré) | Rien | Pas vérifié |
+| Noreel | « Free to use, no subscriptions », d'après sa fiche | Rien d'indiqué | Pas vérifié |
+| Dome | « Free, no paywalls or ads », d'après sa fiche | Rien d'indiqué | Pas vérifié |
+| Close (Corée) | Toutes les fonctions | Pourboire facultatif | Pas vérifié |
+| Less (Corée) | Non précisé | Less Pro (à la semaine, au mois, à l'année ou à vie ; en Corée à partir de 5 500 ₩ par semaine) | Introuvable |
+| Fluid Friction | Tous les bloqueurs de fil et tous les outils, y compris DMs Only pour Instagram et l'affichage messages seuls sur X et LinkedIn † | Fluid Pro (4,99 $/mois ou 39,99 $/an) : thèmes et mode sombre | Oui ([Google Play](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)) |
+| minulo | Masquage gratuit (sans abonnement, essai ni compte) ; verrouillage des applis officielles gratuit jusqu'à 2 h ; Pro facultatif. Le masquage couvre les 10 réseaux, et l'affichage « Tous les onglets sauf les messages » est gratuit † | Pro (9,99 $/mois ou 39,99 $/an aux États-Unis) : Mode sommeil, Plage horaire, Mode strict, Limite quotidienne, blocages de plus de 2 heures et notifications des DM Instagram (bêta) | Oui ([Google Play](https://play.google.com/store/apps/details?id=app.feedminus)) |
+| Stillfeed | Masquer les Reels, Explorer et les Shorts sur 8 réseaux, le fil des abonnements, verrouiller les applis officielles avec Temps d'écran (depuis la 1.2.6) et le mode Famille † | Pro (2,99 $/semaine, 5,99 $/mois ou de 39,99 à 99,99 $/an) : blocage des Stories et du fil, DM uniquement, et plus | Introuvable |
+| Reelmute | Masquer les Reels, les Shorts, Pour toi, le fil vidéo de Reddit et les vidéos Facebook † | Premium (2,99 $/mois, 19,99 $/an ou 44,99 $ à vie) : DM uniquement, masquage des publications suggérées et des Stories, verrouillage des applis d'origine | Oui ([Google Play](https://play.google.com/store/apps/details?id=pp.reelmute)) |
+| Unfeed | Bloquer les Reels, Explorer, Pour toi et les Shorts sur 4 réseaux ; Focus now, la pause avant d'ouvrir et un widget | Unfeed Pro : objectif quotidien, plannings, mode nuit, verrouillage des vraies applis, Hard Mode, DM uniquement, masquage des pubs et des publications suggérées, plusieurs comptes | Pas vérifié |
+| Awhile | Masquer le fil, les Reels, Explorer et les Stories sur Instagram (un compte, sans limite de temps) † | Premium (2,99 $ ou 14,99 $) : Messages Only et plus | Pas vérifié |
+| NoReels | Bloquer les Reels et les Shorts | Pro (6,99 $/mois ou 34,99 $/an) : masquage des pubs, des publications suggérées et des Stories, mode messages seuls | Pas vérifié |
+| LoomWeb | Tous les sites pris en charge, y compris « Limit to DMs only » sur Instagram ; un seul ensemble de réglages enregistré (Weave) † | Pro (2,99 $/mois, 19,99 $/an ou 49,99 $ à vie) : Weaves illimités, limites de temps, widgets, Hide Stories et plus | Pas vérifié |
+| UNDOOMED | « Many features », d'après sa fiche, sans dire lesquelles † | Plus (1,99 $/mois ou 11,99 $/an) et Pro (2,99 $/mois, 17,99 $/an ou 29,99 $ à vie) ; d'après son site, Messages Only sur le web fait partie de Pro | Oui ([Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)) |
+| Intent | La recherche et la navigation limitée dans le temps † | Intent Pro (2,99 $/mois ou 19,99 $/an) : Messages, Notifications, Publier et Profil | Oui ([Google Play](https://play.google.com/store/apps/details?id=com.evergoods.intent)) |
+| SocialLite | Rien pour les nouveaux utilisateurs : sa FAQ indique que les nouvelles inscriptions demandent un abonnement payant et qu'il n'y a pas de formule gratuite pour tous ; l'essai gratuit dépend de l'éligibilité † | Abonnement (9,99 $/mois ou 29,99 $/an sur sa page de tarifs ; l'App Store affiche aussi d'autres offres et Famille à 12,99 $/mois) | Oui ([Google Play](https://play.google.com/store/apps/details?id=com.sociallite.android)) |
+| Konvo | Rien pour les DM : un abonnement payant est nécessaire pour utiliser les DM Instagram dans l'appli † | Abonnement (hebdomadaire, mensuel ou annuel) | Pas vérifié |
+| Dull | Un essai gratuit de 7 jours | Dull Pro (3,99 $/mois, 29,99 $/an ou 59,99 $ à vie) | Introuvable |
+| TheSNSisMine | Un essai gratuit de 7 jours | Abonnement (¥200/mois d'après sa description) | Pas vérifié |
+| snowscroll | Rien : pas de version gratuite | snowscroll Pro | Pas vérifié |
+| Feather | Non précisé ; l'accès complet demande un abonnement | Abonnement (mensuel, 6 mois ou annuel) | Pas vérifié |
+| Yava | Non précisé ; les fonctions demandent un abonnement | Abonnement | Pas vérifié |
+| StopScroll | Non précisé (téléchargement gratuit avec pubs) | StopScroll Premium (7,99 $ ou 29,99 $, avec essai gratuit) | Pas vérifié |
+| Scroll Less | Non précisé † | Premium 4,99 $, Premium Annual 29,99 $, Lifetime 14,99 $ ou 49,99 $ | Introuvable (l'appli Scrolless sur Google Play vient d'un autre développeur) |
+| Sociano | Non précisé (« some features require Sociano Pro ») | Sociano Pro (9,99 $ par semaine ou par mois, 19,99 $ ou 39,99 $ par an) | Pas vérifié |
+| FeedLite | Non précisé | 9,99 $/mois ou 39,99 $/an avec 3 jours d'essai gratuit | Pas vérifié |
+| WallHabit | Non précisé (gratuit avec achats intégrés) | Achats intégrés | Pas vérifié |
+| SocialRouter, LockedIn, Scrollout | Téléchargement gratuit ; les fiches ne décrivent aucune fonction payante | Non précisé | Pas vérifié |
 
 ### Extensions Safari
-| Appli | Gratuit | Payant |
-|---|---|---|
-| Nope | Tout (sans abonnement ni achat intégré) | Rien |
-| ShortformBlock | Tout | Pourboire facultatif de 0,99 $ |
-| Still | Le blocage, sans compte ni achat | Rien d'indiqué |
-| Untethered | Tout ; aucun achat intégré indiqué | Rien d'indiqué |
-| ScrollGuard | Le blocage de base, d'après son site ; on ne sait pas si ses modes DMs only et Messages only sont gratuits † | ScrollGuard Pro (3,99 $, 19,99 $, 29,99 $ ou 59,99 $) : filtres personnalisés illimités et plus |
-| Scrolless | Non précisé (téléchargement gratuit) | Unlock Scrolless, 4,99 $ en une fois |
-| Slowth | Non précisé (téléchargement gratuit) | Non précisé |
-| #blockit | Un essai gratuit de 7 jours | 0,99 $/mois, 3,99 $/an ou 7,99 $/an avec le Partage familial |
-| No Shorts: Blocker for YouTube | Rien | 2,99 $ en une fois |
-| tubetidy | Rien | 2,99 $ en une fois |
-| No Reel For Instagram | Rien | 3,39 $ en une fois |
-| SocialFocus | Rien | 4,99 $ à l'achat ; Pro facultatif à 3,99 $/mois, 35,99 $/an ou 79,99 $ à vie |
+| Appli | Gratuit | Payant | Android |
+|---|---|---|---|
+| Nope | Tout (sans abonnement ni achat intégré) | Rien | Pas d'appli ; d'après son site, le module Firefox fonctionne dans Firefox pour Android |
+| ShortformBlock | Tout | Pourboire facultatif de 0,99 $ | Pas vérifié |
+| Still | Le blocage, sans compte ni achat | Rien d'indiqué | Pas vérifié |
+| Untethered | Tout ; aucun achat intégré indiqué | Rien d'indiqué | Pas vérifié |
+| ScrollGuard | Le blocage de base, d'après son site ; on ne sait pas si ses modes DMs only et Messages only sont gratuits † | ScrollGuard Pro (3,99 $, 19,99 $, 29,99 $ ou 59,99 $) : filtres personnalisés illimités et plus | Oui ([Google Play](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)) |
+| Scrolless | Non précisé (téléchargement gratuit) | Unlock Scrolless, 4,99 $ en une fois | Pas vérifié |
+| Slowth | Non précisé (téléchargement gratuit) | Non précisé | Pas vérifié |
+| #blockit | Un essai gratuit de 7 jours | 0,99 $/mois, 3,99 $/an ou 7,99 $/an avec le Partage familial | Pas vérifié |
+| No Shorts: Blocker for YouTube | Rien | 2,99 $ en une fois | Pas vérifié |
+| tubetidy | Rien | 2,99 $ en une fois | Pas vérifié |
+| No Reel For Instagram | Rien | 3,39 $ en une fois | Pas vérifié |
+| SocialFocus | Rien | 4,99 $ à l'achat ; Pro facultatif à 3,99 $/mois, 35,99 $/an ou 79,99 $ à vie | Pas vérifié |
 
 
 <a id="built-in-settings"></a>
