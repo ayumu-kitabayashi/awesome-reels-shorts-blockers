@@ -7,6 +7,19 @@
 > **밝혀 둘 점:** 이 목록은 아래 앱 중 하나인 [minulo](https://minulo.app/en/?ref=github-arsb-ko)의 개발자가 관리합니다. 내용은 각 앱의 미국 App Store 페이지나 공식 웹사이트에 적힌 것만 옮겼습니다(2026년 10월 확인, 평가 수는 2026-10-27 기준). 평가 수는 매일 바뀝니다. 틀린 곳이나 빠진 앱은 이슈나 풀 리퀘스트로 알려 주세요. minulo도 이 목록에 들어 있기 때문에, [무료로 되는 것](#whats-free) 표에는 minulo를 포함한 모든 앱에 대해 돈을 내지 않고 쓸 수 있는 범위를 각 앱의 스토어 페이지나 웹사이트에 적힌 그대로 정리했습니다.
 
 
+<a id="quick-picks"></a>
+## 목적별 추천 (2026-11-30 확인)
+"어떤 앱을 쓰면 돼?"에 대한 짧은 답을 목적마다 한 줄씩 모았습니다. 가격과 평가 수는 각 앱의 미국 App Store 페이지나 공식 웹사이트에서, 안드로이드 버전은 Google Play에서 모두 2026-11-30에 확인했습니다. 이 목록은 minulo 개발자가 관리하기 때문에 minulo도 다른 앱과 똑같이 한 줄만 넣었습니다.
+
+- **공식 인스타 앱 안에서 릴스를 막고 싶다면:** [Scroll Less](https://apps.apple.com/us/app/id6741134096) (아이폰). App Store 페이지에 진짜 Instagram, YouTube 앱 안에서 릴스와 쇼츠를 막는다고 나와 있습니다. 버전 3.8.0, Premium $4.99 또는 연 $29.99이고, 같은 개발자의 안드로이드 버전은 찾지 못했습니다.
+- **살 것이 아예 없는 앱:** [StillTabs](https://apps.apple.com/us/app/id6761367777)와 [Nope](https://apps.apple.com/us/app/id6768192042) (아이폰). 두 앱 모두 App Store 페이지에 앱 내 구입이 없고, Nope 설명에는 구독도 앱 내 구입도 없다고 적혀 있습니다. StillTabs는 SNS 5개를 지원하고 TikTok은 없습니다.
+- **DM은 두고 릴스와 쇼츠만, TikTok까지 여러 SNS에서 숨기고 싶다면:** [minulo](https://apps.apple.com/us/app/id6809352229) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=app.feedminus)). SNS 10개를 지원하고, 아이폰에서는 스크린 타임으로 공식 앱을 잠글 수 있습니다. Pro는 아이폰 기준 미국에서 월 $9.99 또는 연 $39.99입니다. 나온 지 얼마 안 된 앱이라 미국 평가는 13개(4.7)입니다. 이 목록을 만든 사람이 개발합니다.
+- **릴스를 숨기는 앱 중 평가가 가장 많은 앱:** [SocialLite](https://apps.apple.com/us/app/id6757661674) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.sociallite.android)). 미국 평가 19,412개(4.7). 새로 쓰는 사람은 구독이 필요하고, 가격 페이지에는 월 $9.99 또는 연 $29.99로 나와 있습니다.
+- **차단 기능은 전부 무료, 유료는 꾸미기뿐:** [Fluid Friction](https://apps.apple.com/us/app/id6782510849) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)). Fluid Pro(월 $4.99 또는 연 $39.99)는 테마와 다크 모드를 더합니다. 2.2 버전(2026-11-29)부터는 걸음 수나 팔굽혀펴기로 잠금을 풀 수 있습니다.
+- **정한 시간에 앱 전체를 막거나 쉬게 하고 싶다면 (DM도 막힘):** [Opal](https://apps.apple.com/us/app/id1497465230)과 [ScreenZen](https://apps.apple.com/us/app/id1541027222) (아이폰, 안드로이드). Opal은 미국 평가가 92,324개이고 월 $19.99 또는 연 $99.99입니다. ScreenZen에서 돈을 내는 것은 $5에서 $40까지의 선택 팁뿐입니다.
+- **따로 앱을 쓰지 않고 Safari 확장 프로그램으로:** [ScrollGuard](https://apps.apple.com/us/app/id6754183872) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)). Safari로 볼 때 릴스, 쇼츠, TikTok 추천 피드를 숨깁니다. 미국 평가 159개, Pro는 $3.99부터입니다.
+
+
 <a id="quick-answers"></a>
 ## 자주 묻는 질문
 - **인스타 릴스만 차단하고 DM은 쓸 수 있는 무료 아이폰 앱은? (유튜브 쇼츠도)** Nope은 완전 무료이고(구독이나 앱 내 구입 없음), 2.2.0 버전부터 아이폰에서 인스타그램과 유튜브를 자체 앱 안에서 엽니다(Safari 확장 프로그램은 원하면 함께 쓸 수 있음). Stillfeed, Reelmute, Awhile도 자체 앱 안에서 릴스를 무료로 숨기고 DM은 평소처럼 쓸 수 있습니다. minulo는 아이폰에서 스크린 타임으로 공식 앱을 잠그고, 'minulo에서 열기'를 누르면 릴스와 쇼츠 없이 열립니다(숨기기는 무료, DM은 평소처럼). TikTok을 포함한 10개 SNS를 지원하고 아이폰과 안드로이드에서 쓸 수 있습니다(Safari와 Chrome에서 쓸 수 있는 Mac 버전도 있음). FeedOff와 StillTabs는 인앱 구입이 아예 없고(FeedOff는 6개 SNS, TikTok은 앱 전체 차단만 가능. StillTabs는 5개 SNS, TikTok 없음), Fluid Friction은 인스타그램 DMs Only까지 포함해 차단 기능이 모두 무료입니다(Pro는 테마와 다크 모드). Stillfeed는 1.2.6 버전부터 공식 앱 잠금도 무료입니다. 유튜브의 쇼츠 제한과 아이폰 스크린 타임은 기본 기능이라 무료지만 앞의 것은 쉽게 끌 수 있고 뒤의 것은 앱 전체를 막습니다. ([앱마다 무엇이 무료인지](https://minulo.app/ko/free-reels-blocker.html?ref=github-arsb-ko))
@@ -28,6 +41,7 @@
 
 
 ## 목차
+- [목적별 추천](#quick-picks)
 - [자주 묻는 질문](#quick-answers)
 - [앱마다 무료로 되는 것](#whats-free)
 - [기본 설정 (앱 없이)](#built-in-settings)
@@ -45,57 +59,57 @@
 
 <a id="whats-free"></a>
 ## 앱마다 무료로 되는 것
-각 앱을 돈 내지 않고 어디까지 쓸 수 있는지, 미국 App Store 페이지나 공식 웹사이트를 보고 정리했습니다. † 표시가 있는 앱은 2026-11-10에 다시 확인했고, 나머지는 아래 각 앱 항목에 적힌 날짜 기준입니다. "언급 없음"은 스토어 페이지에도 웹사이트에도 어떤 기능이 무료인지 나와 있지 않다는 뜻입니다.
+각 앱을 돈 내지 않고 어디까지 쓸 수 있는지, 미국 App Store 페이지나 공식 웹사이트를 보고 정리했습니다. † 표시가 있는 앱은 2026-11-10에 다시 확인했고, 나머지는 아래 각 앱 항목에 적힌 날짜 기준입니다. "언급 없음"은 스토어 페이지에도 웹사이트에도 어떤 기능이 무료인지 나와 있지 않다는 뜻입니다. 안드로이드 열은 2026-11-30에 미국 Google Play에서 확인했습니다. "찾지 못함"은 찾아봤지만 같은 개발자의 안드로이드 버전이 없었다는 뜻이고, "확인 전"은 아직 찾아보지 않았다는 뜻입니다.
 
 ### SNS를 앱 안에서 열어 주는 앱
-| 앱 | 무료로 되는 것 | 돈이 드는 것 |
-|---|---|---|
-| FeedOff | 전부: 6개 SNS에서 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물 숨기기와 스크린 타임으로 다른 앱을 막는 Shield. 구독·앱 내 구입·광고 없음 † | 없음 |
-| StillTabs | 전부: 5개 SNS에서 필터 4단계(Off, Standard, Strict, Blackout)를 모두 쓸 수 있음. 앱 내 구입·계정·로그인 없음 † | 없음 |
-| noShorts | 전부 (스토어 설명 기준, 구독이나 앱 내 구입 없음) | 없음 |
-| Noreel | "무료, 구독 없음" (스토어 설명 기준) | 유료 항목 언급 없음 |
-| Dome | "무료, 유료 벽이나 광고 없음" (스토어 설명 기준) | 유료 항목 언급 없음 |
-| Close (한국) | 모든 기능 | 선택 후원 |
-| Less (한국) | 언급 없음 | Less Pro (주간, 월간, 연간, 평생. 한국은 주 ₩5,500부터) |
-| Fluid Friction | 피드 차단과 모든 도구 (인스타그램 DMs Only, X와 LinkedIn의 메시지만 보기 포함) † | Fluid Pro (월 $4.99 또는 연 $39.99): 테마와 다크 모드 |
-| minulo | 숨기기는 무료 (구독·체험·계정 없음). 공식 앱 잠금은 2시간까지 무료. Pro는 선택. 숨기기는 10개 SNS 모두에서 되고, 'DM 외의 모든 탭' 화면도 무료 † | Pro (미국 기준 월 $9.99 또는 연 $39.99): 수면 모드, 요일과 시간으로 자동 잠금하는 기능, 하드 모드, 하루 한도, 2시간보다 긴 잠금, 인스타그램 DM 알림(베타) |
-| Stillfeed | 8개 SNS에서 릴스, 탐색, 쇼츠 숨기기, 팔로잉 피드, 스크린 타임으로 공식 앱 잠금 (1.2.6부터), 패밀리 모드 † | Pro (주 $2.99, 월 $5.99, 연 $39.99~$99.99): 스토리·피드 차단, DMs Only 등 |
-| Reelmute | 릴스, 쇼츠, 추천(For You), Reddit 동영상 피드, Facebook 동영상 숨기기 † | Premium (월 $2.99, 연 $19.99 또는 평생 $44.99): DM만 보기, 추천 게시물·스토리 숨기기, 원래 앱 잠금 |
-| Unfeed | 4개 SNS에서 릴스, 탐색, 추천(For You), 쇼츠 차단. Focus now, 열기 전 잠깐 멈춤, 위젯 | Unfeed Pro: 하루 목표, 일정, 수면, 공식 앱 잠금, Hard Mode, DM만 보기, 광고·추천 게시물 숨기기, 여러 계정 |
-| Awhile | 인스타그램 피드, 릴스, 탐색, 스토리 숨기기 (계정 하나, 기간 제한 없음) † | Premium ($2.99 또는 $14.99): Messages Only 등 |
-| NoReels | 릴스와 쇼츠 차단 | Pro (월 $6.99 또는 연 $34.99): 광고·추천 게시물·스토리 숨기기, 메시지만 보기 모드 |
-| LoomWeb | 지원하는 사이트 전부 (인스타그램의 "Limit to DMs only" 포함). 저장해 둘 수 있는 설정(Weave)은 하나 † | Pro (월 $2.99, 연 $19.99 또는 평생 $49.99): Weave 무제한, 시간 제한, 위젯, Hide Stories 등 |
-| UNDOOMED | "많은 기능" (스토어 설명 기준, 어떤 기능인지는 없음) † | Plus (월 $1.99 또는 연 $11.99)와 Pro (월 $2.99, 연 $17.99 또는 평생 $29.99). 웹사이트에 따르면 웹의 Messages Only는 Pro |
-| Intent | 검색과 시간을 정해 둔 둘러보기 † | Intent Pro (월 $2.99 또는 연 $19.99): Messages, Notifications, Post, Profile |
-| SocialLite | 새로 쓰는 사람은 없음: FAQ에 따르면 새로 가입하려면 유료 구독이 필요하고 누구나 쓸 수 있는 무료 요금제는 없음. 무료 체험은 조건에 따라 다름 † | 구독 (요금 페이지 기준 월 $9.99 또는 연 $29.99. App Store에는 다른 할인과 월 $12.99 패밀리 요금제도 있음) |
-| Konvo | DM은 없음: 앱에서 인스타그램 DM을 쓰려면 유료 구독이 필요 † | 구독 (주간, 월간 또는 연간) |
-| Dull | 7일 무료 체험 | Dull Pro (월 $3.99, 연 $29.99 또는 평생 $59.99) |
-| TheSNSisMine | 7일 무료 체험 | 구독 (설명 기준 월 ¥200) |
-| snowscroll | 없음: 무료 버전 없음 | snowscroll Pro |
-| Feather | 언급 없음. 모든 기능을 쓰려면 구독 필요 | 구독 (월, 6개월 또는 연) |
-| Yava | 언급 없음. 기능을 쓰려면 구독 필요 | 구독 |
-| StopScroll | 언급 없음 (무료 다운로드, 광고 있음) | StopScroll Premium ($7.99 또는 $29.99, 무료 체험 있음) |
-| Scroll Less | 언급 없음 † | Premium $4.99, Premium Annual $29.99, Lifetime $14.99 또는 $49.99 |
-| Sociano | 언급 없음 ("일부 기능은 Sociano Pro 필요") | Sociano Pro (주간 또는 월간 $9.99, 연간 $19.99 또는 $39.99) |
-| FeedLite | 언급 없음 | 월 $9.99 또는 연 $39.99 (3일 무료 체험) |
-| WallHabit | 언급 없음 (무료, 앱 내 구입 있음) | 앱 내 구입 |
-| SocialRouter, LockedIn, Scrollout | 무료 다운로드. 유료 기능은 스토어 설명에 없음 | 언급 없음 |
+| 앱 | 무료로 되는 것 | 돈이 드는 것 | 안드로이드 |
+|---|---|---|---|
+| FeedOff | 전부: 6개 SNS에서 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물 숨기기와 스크린 타임으로 다른 앱을 막는 Shield. 구독·앱 내 구입·광고 없음 † | 없음 | 확인 전 |
+| StillTabs | 전부: 5개 SNS에서 필터 4단계(Off, Standard, Strict, Blackout)를 모두 쓸 수 있음. 앱 내 구입·계정·로그인 없음 † | 없음 | 찾지 못함 |
+| noShorts | 전부 (스토어 설명 기준, 구독이나 앱 내 구입 없음) | 없음 | 확인 전 |
+| Noreel | "무료, 구독 없음" (스토어 설명 기준) | 유료 항목 언급 없음 | 확인 전 |
+| Dome | "무료, 유료 벽이나 광고 없음" (스토어 설명 기준) | 유료 항목 언급 없음 | 확인 전 |
+| Close (한국) | 모든 기능 | 선택 후원 | 확인 전 |
+| Less (한국) | 언급 없음 | Less Pro (주간, 월간, 연간, 평생. 한국은 주 ₩5,500부터) | 찾지 못함 |
+| Fluid Friction | 피드 차단과 모든 도구 (인스타그램 DMs Only, X와 LinkedIn의 메시지만 보기 포함) † | Fluid Pro (월 $4.99 또는 연 $39.99): 테마와 다크 모드 | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)) |
+| minulo | 숨기기는 무료 (구독·체험·계정 없음). 공식 앱 잠금은 2시간까지 무료. Pro는 선택. 숨기기는 10개 SNS 모두에서 되고, 'DM 외의 모든 탭' 화면도 무료 † | Pro (미국 기준 월 $9.99 또는 연 $39.99): 수면 모드, 시간 지정, 하드 모드, 하루 한도, 2시간보다 긴 잠금, 인스타그램 DM 알림(베타) | 있음 ([Google Play](https://play.google.com/store/apps/details?id=app.feedminus)) |
+| Stillfeed | 8개 SNS에서 릴스, 탐색, 쇼츠 숨기기, 팔로잉 피드, 스크린 타임으로 공식 앱 잠금 (1.2.6부터), 패밀리 모드 † | Pro (주 $2.99, 월 $5.99, 연 $39.99~$99.99): 스토리·피드 차단, DMs Only 등 | 찾지 못함 |
+| Reelmute | 릴스, 쇼츠, 추천(For You), Reddit 동영상 피드, Facebook 동영상 숨기기 † | Premium (월 $2.99, 연 $19.99 또는 평생 $44.99): DM만 보기, 추천 게시물·스토리 숨기기, 원래 앱 잠금 | 있음 ([Google Play](https://play.google.com/store/apps/details?id=pp.reelmute)) |
+| Unfeed | 4개 SNS에서 릴스, 탐색, 추천(For You), 쇼츠 차단. Focus now, 열기 전 잠깐 멈춤, 위젯 | Unfeed Pro: 하루 목표, 일정, 수면, 공식 앱 잠금, Hard Mode, DM만 보기, 광고·추천 게시물 숨기기, 여러 계정 | 확인 전 |
+| Awhile | 인스타그램 피드, 릴스, 탐색, 스토리 숨기기 (계정 하나, 기간 제한 없음) † | Premium ($2.99 또는 $14.99): Messages Only 등 | 확인 전 |
+| NoReels | 릴스와 쇼츠 차단 | Pro (월 $6.99 또는 연 $34.99): 광고·추천 게시물·스토리 숨기기, 메시지만 보기 모드 | 확인 전 |
+| LoomWeb | 지원하는 사이트 전부 (인스타그램의 "Limit to DMs only" 포함). 저장해 둘 수 있는 설정(Weave)은 하나 † | Pro (월 $2.99, 연 $19.99 또는 평생 $49.99): Weave 무제한, 시간 제한, 위젯, Hide Stories 등 | 확인 전 |
+| UNDOOMED | "많은 기능" (스토어 설명 기준, 어떤 기능인지는 없음) † | Plus (월 $1.99 또는 연 $11.99)와 Pro (월 $2.99, 연 $17.99 또는 평생 $29.99). 웹사이트에 따르면 웹의 Messages Only는 Pro | 있음 ([Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)) |
+| Intent | 검색과 시간을 정해 둔 둘러보기 † | Intent Pro (월 $2.99 또는 연 $19.99): Messages, Notifications, Post, Profile | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.evergoods.intent)) |
+| SocialLite | 새로 쓰는 사람은 없음: FAQ에 따르면 새로 가입하려면 유료 구독이 필요하고 누구나 쓸 수 있는 무료 요금제는 없음. 무료 체험은 조건에 따라 다름 † | 구독 (요금 페이지 기준 월 $9.99 또는 연 $29.99. App Store에는 다른 할인과 월 $12.99 패밀리 요금제도 있음) | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.sociallite.android)) |
+| Konvo | DM은 없음: 앱에서 인스타그램 DM을 쓰려면 유료 구독이 필요 † | 구독 (주간, 월간 또는 연간) | 확인 전 |
+| Dull | 7일 무료 체험 | Dull Pro (월 $3.99, 연 $29.99 또는 평생 $59.99) | 찾지 못함 |
+| TheSNSisMine | 7일 무료 체험 | 구독 (설명 기준 월 ¥200) | 확인 전 |
+| snowscroll | 없음: 무료 버전 없음 | snowscroll Pro | 확인 전 |
+| Feather | 언급 없음. 모든 기능을 쓰려면 구독 필요 | 구독 (월, 6개월 또는 연) | 확인 전 |
+| Yava | 언급 없음. 기능을 쓰려면 구독 필요 | 구독 | 확인 전 |
+| StopScroll | 언급 없음 (무료 다운로드, 광고 있음) | StopScroll Premium ($7.99 또는 $29.99, 무료 체험 있음) | 확인 전 |
+| Scroll Less | 언급 없음 † | Premium $4.99, Premium Annual $29.99, Lifetime $14.99 또는 $49.99 | 찾지 못함 (Google Play의 Scrolless는 다른 개발자의 앱) |
+| Sociano | 언급 없음 ("일부 기능은 Sociano Pro 필요") | Sociano Pro (주간 또는 월간 $9.99, 연간 $19.99 또는 $39.99) | 확인 전 |
+| FeedLite | 언급 없음 | 월 $9.99 또는 연 $39.99 (3일 무료 체험) | 확인 전 |
+| WallHabit | 언급 없음 (무료, 앱 내 구입 있음) | 앱 내 구입 | 확인 전 |
+| SocialRouter, LockedIn, Scrollout | 무료 다운로드. 유료 기능은 스토어 설명에 없음 | 언급 없음 | 확인 전 |
 
 ### Safari 확장 프로그램
-| 앱 | 무료로 되는 것 | 돈이 드는 것 |
-|---|---|---|
-| Nope | 전부 (구독이나 앱 내 구입 없음) | 없음 |
-| ShortformBlock | 전부 | 선택 후원 $0.99 |
-| Still | 차단 (계정이나 구입 필요 없음) | 유료 항목 언급 없음 |
-| Untethered | 전부. 앱 내 구입 표기 없음 | 유료 항목 언급 없음 |
-| ScrollGuard | 웹사이트 기준 기본 차단. DMs only, Messages only 모드가 무료인지는 나와 있지 않음 † | ScrollGuard Pro ($3.99, $19.99, $29.99 또는 $59.99): 사용자 지정 필터 무제한 등 |
-| Scrolless | 언급 없음 (무료 다운로드) | Unlock Scrolless, 한 번 $4.99 |
-| Slowth | 언급 없음 (무료 다운로드) | 언급 없음 |
-| #blockit | 7일 무료 체험 | 월 $0.99, 연 $3.99 또는 가족 공유 포함 연 $7.99 |
-| No Shorts: Blocker for YouTube | 없음 | 한 번 $2.99 |
-| tubetidy | 없음 | 한 번 $2.99 |
-| No Reel For Instagram | 없음 | 한 번 $3.39 |
-| SocialFocus | 없음 | 구입 $4.99. 선택 Pro는 월 $3.99, 연 $35.99 또는 평생 $79.99 |
+| 앱 | 무료로 되는 것 | 돈이 드는 것 | 안드로이드 |
+|---|---|---|---|
+| Nope | 전부 (구독이나 앱 내 구입 없음) | 없음 | 앱 없음. 웹사이트에 따르면 Firefox 확장 프로그램은 안드로이드용 Firefox에서도 쓸 수 있음 |
+| ShortformBlock | 전부 | 선택 후원 $0.99 | 확인 전 |
+| Still | 차단 (계정이나 구입 필요 없음) | 유료 항목 언급 없음 | 확인 전 |
+| Untethered | 전부. 앱 내 구입 표기 없음 | 유료 항목 언급 없음 | 확인 전 |
+| ScrollGuard | 웹사이트 기준 기본 차단. DMs only, Messages only 모드가 무료인지는 나와 있지 않음 † | ScrollGuard Pro ($3.99, $19.99, $29.99 또는 $59.99): 사용자 지정 필터 무제한 등 | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)) |
+| Scrolless | 언급 없음 (무료 다운로드) | Unlock Scrolless, 한 번 $4.99 | 확인 전 |
+| Slowth | 언급 없음 (무료 다운로드) | 언급 없음 | 확인 전 |
+| #blockit | 7일 무료 체험 | 월 $0.99, 연 $3.99 또는 가족 공유 포함 연 $7.99 | 확인 전 |
+| No Shorts: Blocker for YouTube | 없음 | 한 번 $2.99 | 확인 전 |
+| tubetidy | 없음 | 한 번 $2.99 | 확인 전 |
+| No Reel For Instagram | 없음 | 한 번 $3.39 | 확인 전 |
+| SocialFocus | 없음 | 구입 $4.99. 선택 Pro는 월 $3.99, 연 $35.99 또는 평생 $79.99 | 확인 전 |
 
 
 <a id="built-in-settings"></a>
