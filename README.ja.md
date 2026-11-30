@@ -6,6 +6,19 @@
 > **開示：** この一覧は、下に載っているアプリのひとつ [minulo](https://minulo.app/en/?ref=github-arsb-ja) の開発者が管理しています。内容は各アプリの米国 App Store のページか公式サイトに書かれていることだけを使っています（2026年10月に確認、評価数の最終更新は 2026-10-27）。評価数は毎日変わります。誤りの指摘や追加は issue か pull request でお願いします。minulo もこの一覧に入っているので、[無料でできること](#whats-free)の表では、minulo も含めたすべてのアプリについて、払わずに使える範囲を各アプリの掲載ページか公式サイトに書かれているとおりに載せています。
 
 
+<a id="quick-picks"></a>
+## 目的別のおすすめ（2026-11-30 確認）
+「どのアプリを使えばいい？」への短い答えを、目的ごとに1行ずつまとめました。料金と評価数は各アプリの米国 App Store のページか公式サイト、Android の有無は Google Play で、すべて 2026-11-30 に確かめたものです。この一覧は minulo の開発者が管理しているので、minulo もほかのアプリと同じく1行だけにしています。
+
+- **公式のインスタアプリの中でリールを止めたい：** [Scroll Less](https://apps.apple.com/us/app/id6741134096)（iPhone）。App Store のページには、本物の Instagram と YouTube のアプリの中でリールとショートを止めると書かれています。版は 3.8.0、Premium は $4.99 か年 $29.99。同じ開発者の Android 版は見つかりませんでした。
+- **課金がまったくないもの：** [StillTabs](https://apps.apple.com/us/app/id6761367777) と [Nope](https://apps.apple.com/us/app/id6768192042)（iPhone）。どちらの App Store ページにもアプリ内課金の一覧がなく、Nope の説明文にはサブスクもアプリ内課金もないと書かれています。StillTabs は5つの SNS に対応していて、TikTok は入っていません。
+- **DM は残して、リールとショートだけを TikTok も含めた多くの SNS で消したい：** [minulo](https://apps.apple.com/us/app/id6809352229)（iPhone、[Android](https://play.google.com/store/apps/details?id=app.feedminus)）。10の SNS に対応し、iPhone ではスクリーンタイムで公式アプリにロックをかけられます。Pro は iPhone の場合、米国で月 $9.99 か年 $39.99。新しいアプリで、米国の評価は13件（4.7）です。この一覧の作者が作っています。
+- **リールを消すアプリの中で評価がいちばん多い：** [SocialLite](https://apps.apple.com/us/app/id6757661674)（iPhone、[Android](https://play.google.com/store/apps/details?id=com.sociallite.android)）。米国の評価は19,412件（4.7）。新しく使う人はサブスクが必要で、料金のページでは月 $9.99 か年 $29.99 です。
+- **ブロックの機能は全部無料で、有料なのは見た目だけ：** [Fluid Friction](https://apps.apple.com/us/app/id6782510849)（iPhone、[Android](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)）。Fluid Pro（月 $4.99 か年 $39.99）で増えるのはテーマとダークモードです。2.2（2026-11-29）からは、歩いた歩数や腕立て伏せでロックを外せます。
+- **決めた時間にアプリごと止めたい（DM も止まる）：** [Opal](https://apps.apple.com/us/app/id1497465230) と [ScreenZen](https://apps.apple.com/us/app/id1541027222)（iPhone、Android）。Opal は米国の評価が92,324件で、月 $19.99 か年 $99.99。ScreenZen の課金は、任意のチップ（$5から$40）だけです。
+- **別のアプリを使わず、Safari 機能拡張で済ませたい：** [ScrollGuard](https://apps.apple.com/us/app/id6754183872)（iPhone、[Android](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)）。Safari で見ているあいだ、リール、ショート、TikTok のおすすめを隠します。米国の評価は159件、Pro は $3.99 から。
+
+
 <a id="quick-answers"></a>
 ## よくある質問
 - **インスタのリールだけ消して DM は使える、無料の iPhone アプリは？（YouTube のショートも）** Nope は完全に無料で（サブスクリプションもアプリ内課金もなし）、バージョン 2.2.0 からは iPhone でインスタと YouTube を自分のアプリの中で開けます（Safari 機能拡張も使えます）。Stillfeed、Reelmute、Awhile もアプリの中でリールを無料で消せて DM もいつもどおり使えます。minulo は、iPhone ではスクリーンタイムで公式アプリにロックをかけ、［minulo で開く］をタップするとリールやショートのない状態で開けます（消すのは無料で、DM も使えます）。TikTok を含む 10 の SNS に対応した iPhone と Android のアプリで、Safari と Chrome で使える Mac 版もあります。FeedOff と StillTabs には買うものがまったくなく（FeedOff は6つの SNS で、TikTok はアプリごと止めるだけ。StillTabs は5つの SNS で、TikTok はなし）、Fluid Friction はインスタの DMs Only も含めてブロックの機能がすべて無料です（Pro はテーマとダークモード）。Stillfeed はバージョン 1.2.6 から公式アプリのロックも無料です。YouTube のショートの上限とスクリーンタイムは無料でも、前者は大人ならすぐ閉じられ、後者は DM ごとアプリを止めます。（[それぞれ何が無料か](https://minulo.app/free-reels-blocker.html?ref=github-arsb-ja)）
@@ -27,6 +40,7 @@
 
 
 ## 目次
+- [目的別のおすすめ](#quick-picks)
 - [よくある質問](#quick-answers)
 - [各アプリで無料でできること](#whats-free)
 - [アプリなしでできる設定](#built-in-settings)
@@ -44,57 +58,57 @@
 
 <a id="whats-free"></a>
 ## 各アプリで無料でできること
-お金を払わずに使える範囲を、各アプリの米国 App Store の掲載ページか公式サイトからまとめました。† のついたアプリは 2026-11-10 に確かめ直したもので、ほかは下の各アプリの欄にある日付の時点の内容です。「記載なし」は、掲載ページにも公式サイトにも、どの機能が無料か書かれていないという意味です。
+お金を払わずに使える範囲を、各アプリの米国 App Store の掲載ページか公式サイトからまとめました。† のついたアプリは 2026-11-10 に確かめ直したもので、ほかは下の各アプリの欄にある日付の時点の内容です。「記載なし」は、掲載ページにも公式サイトにも、どの機能が無料か書かれていないという意味です。Android の列は 2026-11-30 に米国の Google Play で確かめました。「見つからない」は、探しても同じ開発者の Android 版がなかったという意味で、「未確認」はまだ調べていないという意味です。
 
 ### SNS をアプリの中で開くアプリ
-| アプリ | 無料でできること | お金がかかること |
-|---|---|---|
-| FeedOff | すべて：6つの SNS でリール・ショート・発見・おすすめ・おすすめ投稿を隠すこと、スクリーンタイムでほかのアプリを止める Shield。サブスクリプション・アプリ内課金・広告なし † | なし |
-| StillTabs | すべて：5つの SNS で4段階のフィルタ（Off・Standard・Strict・Blackout）が全部使える。アプリ内課金・アカウント・ログインなし † | なし |
-| noShorts | すべて（掲載ページより。サブスクリプションもアプリ内課金もなし） | なし |
-| Noreel | 「無料で使え、サブスクリプションなし」（掲載ページより） | 有料の記載なし |
-| Dome | 「無料。課金の壁も広告もなし」（掲載ページより） | 有料の記載なし |
-| Close（韓国） | すべての機能 | 任意のチップ |
-| Less（韓国） | 記載なし | Less Pro（週・月・年・買い切り。韓国は週 ₩5,500 から） |
-| Fluid Friction | フィードのブロックと機能のすべて（インスタの DMs Only、X と LinkedIn のメッセージだけの表示も） † | Fluid Pro（月 $4.99 か年 $39.99）：テーマとダークモード |
-| minulo | 隠すのは無料（サブスク・お試し・アカウントなし）。公式アプリのロックは2時間まで無料。Pro は任意。隠す機能は10の SNS すべてで使え、［DM以外のタブ］も無料 † | Pro（米国で月 $9.99 か年 $39.99）：スリープモード、曜日と時刻で自動でロックする機能、ハードモード、1日の上限、2時間を超えるロック、Instagram の DM の通知（ベータ） |
-| Stillfeed | 8つの SNS でリール・発見・ショートを隠すこと、フォロー中のフィード、スクリーンタイムでの公式アプリのロック（1.2.6 から）、ファミリーモード † | Pro（週 $2.99、月 $5.99、年 $39.99〜$99.99）：ストーリーズとフィードのブロック、DMs Only など |
-| Reelmute | リール・ショート・おすすめ、Reddit の動画フィード、Facebook の動画を隠すこと † | Premium（月 $2.99、年 $19.99、買い切り $44.99）：DM だけの表示、おすすめ投稿とストーリーズの非表示、元のアプリのロック |
-| Unfeed | 4つの SNS でリール・発見・おすすめ・ショートを止めること。Focus now、開く前のひと呼吸、ウィジェット | Unfeed Pro：1日の目標、スケジュール、おやすみ、公式アプリのロック、Hard Mode、DM だけ、広告とおすすめ投稿の非表示、複数アカウント |
-| Awhile | インスタのフィード・リール・発見・ストーリーズを隠すこと（1アカウント、期限なし） † | Premium（$2.99 か $14.99）：Messages Only など |
-| NoReels | リールとショートのブロック | Pro（月 $6.99 か年 $34.99）：広告・おすすめ投稿・ストーリーズの非表示、メッセージだけのモード |
-| LoomWeb | 対応するサイトすべて（インスタの「Limit to DMs only」も）。保存できる設定（Weave）は1つ † | Pro（月 $2.99、年 $19.99、買い切り $49.99）：Weave を何個でも、時間制限、ウィジェット、Hide Stories など |
-| UNDOOMED | 「多くの機能」（掲載ページより。どの機能かは書かれていない） † | Plus（月 $1.99 か年 $11.99）と Pro（月 $2.99、年 $17.99、買い切り $29.99）。公式サイトによると、ウェブ版の Messages Only は Pro |
-| Intent | 検索と時間を決めた閲覧 † | Intent Pro（月 $2.99 か年 $19.99）：Messages、Notifications、Post、Profile |
-| SocialLite | 新しく使う人はなし：FAQ によると、新規登録には有料のサブスクリプションが必要で、誰でも使える無料プランはない。無料体験は条件しだい † | サブスクリプション（料金ページでは月 $9.99 か年 $29.99。App Store にはほかのオファーと月 $12.99 の Family もある） |
-| Konvo | DM はなし：アプリで Instagram の DM を使うには有料のサブスクリプションが必要 † | サブスクリプション（週・月・年） |
-| Dull | 7日間の無料体験 | Dull Pro（月 $3.99、年 $29.99、買い切り $59.99） |
-| TheSNSisMine | 7日間の無料体験 | サブスクリプション（説明文では月 ¥200） |
-| snowscroll | なし：無料版はない | snowscroll Pro |
-| Feather | 記載なし。すべて使うにはサブスクリプションが必要 | サブスクリプション（月・6か月・年） |
-| Yava | 記載なし。機能を使うにはサブスクリプションが必要 | サブスクリプション |
-| StopScroll | 記載なし（ダウンロード無料・広告あり） | StopScroll Premium（$7.99 か $29.99、無料体験あり） |
-| Scroll Less | 記載なし † | Premium $4.99、Premium Annual $29.99、Lifetime $14.99 か $49.99 |
-| Sociano | 記載なし（「一部の機能には Sociano Pro が必要」） | Sociano Pro（週か月 $9.99、年 $19.99 か $39.99） |
-| FeedLite | 記載なし | 月 $9.99 か年 $39.99（3日間の無料体験） |
-| WallHabit | 記載なし（無料・アプリ内課金あり） | アプリ内課金 |
-| SocialRouter、LockedIn、Scrollout | ダウンロード無料。有料の機能は掲載ページに書かれていない | 記載なし |
+| アプリ | 無料でできること | お金がかかること | Android |
+|---|---|---|---|
+| FeedOff | すべて：6つの SNS でリール・ショート・発見・おすすめ・おすすめ投稿を隠すこと、スクリーンタイムでほかのアプリを止める Shield。サブスクリプション・アプリ内課金・広告なし † | なし | 未確認 |
+| StillTabs | すべて：5つの SNS で4段階のフィルタ（Off・Standard・Strict・Blackout）が全部使える。アプリ内課金・アカウント・ログインなし † | なし | 見つからない |
+| noShorts | すべて（掲載ページより。サブスクリプションもアプリ内課金もなし） | なし | 未確認 |
+| Noreel | 「無料で使え、サブスクリプションなし」（掲載ページより） | 有料の記載なし | 未確認 |
+| Dome | 「無料。課金の壁も広告もなし」（掲載ページより） | 有料の記載なし | 未確認 |
+| Close（韓国） | すべての機能 | 任意のチップ | 未確認 |
+| Less（韓国） | 記載なし | Less Pro（週・月・年・買い切り。韓国は週 ₩5,500 から） | 見つからない |
+| Fluid Friction | フィードのブロックと機能のすべて（インスタの DMs Only、X と LinkedIn のメッセージだけの表示も） † | Fluid Pro（月 $4.99 か年 $39.99）：テーマとダークモード | あり（[Google Play](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)） |
+| minulo | 隠すのは無料（サブスク・お試し・アカウントなし）。公式アプリのロックは2時間まで無料。Pro は任意。隠す機能は10の SNS すべてで使え、［DM以外のタブ］も無料 † | Pro（米国で月 $9.99 か年 $39.99）：スリープモード、時間指定、ハードモード、1日の上限、2時間を超えるロック、Instagram の DM の通知（ベータ） | あり（[Google Play](https://play.google.com/store/apps/details?id=app.feedminus)） |
+| Stillfeed | 8つの SNS でリール・発見・ショートを隠すこと、フォロー中のフィード、スクリーンタイムでの公式アプリのロック（1.2.6 から）、ファミリーモード † | Pro（週 $2.99、月 $5.99、年 $39.99〜$99.99）：ストーリーズとフィードのブロック、DMs Only など | 見つからない |
+| Reelmute | リール・ショート・おすすめ、Reddit の動画フィード、Facebook の動画を隠すこと † | Premium（月 $2.99、年 $19.99、買い切り $44.99）：DM だけの表示、おすすめ投稿とストーリーズの非表示、元のアプリのロック | あり（[Google Play](https://play.google.com/store/apps/details?id=pp.reelmute)） |
+| Unfeed | 4つの SNS でリール・発見・おすすめ・ショートを止めること。Focus now、開く前のひと呼吸、ウィジェット | Unfeed Pro：1日の目標、スケジュール、おやすみ、公式アプリのロック、Hard Mode、DM だけ、広告とおすすめ投稿の非表示、複数アカウント | 未確認 |
+| Awhile | インスタのフィード・リール・発見・ストーリーズを隠すこと（1アカウント、期限なし） † | Premium（$2.99 か $14.99）：Messages Only など | 未確認 |
+| NoReels | リールとショートのブロック | Pro（月 $6.99 か年 $34.99）：広告・おすすめ投稿・ストーリーズの非表示、メッセージだけのモード | 未確認 |
+| LoomWeb | 対応するサイトすべて（インスタの「Limit to DMs only」も）。保存できる設定（Weave）は1つ † | Pro（月 $2.99、年 $19.99、買い切り $49.99）：Weave を何個でも、時間制限、ウィジェット、Hide Stories など | 未確認 |
+| UNDOOMED | 「多くの機能」（掲載ページより。どの機能かは書かれていない） † | Plus（月 $1.99 か年 $11.99）と Pro（月 $2.99、年 $17.99、買い切り $29.99）。公式サイトによると、ウェブ版の Messages Only は Pro | あり（[Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)） |
+| Intent | 検索と時間を決めた閲覧 † | Intent Pro（月 $2.99 か年 $19.99）：Messages、Notifications、Post、Profile | あり（[Google Play](https://play.google.com/store/apps/details?id=com.evergoods.intent)） |
+| SocialLite | 新しく使う人はなし：FAQ によると、新規登録には有料のサブスクリプションが必要で、誰でも使える無料プランはない。無料体験は条件しだい † | サブスクリプション（料金ページでは月 $9.99 か年 $29.99。App Store にはほかのオファーと月 $12.99 の Family もある） | あり（[Google Play](https://play.google.com/store/apps/details?id=com.sociallite.android)） |
+| Konvo | DM はなし：アプリで Instagram の DM を使うには有料のサブスクリプションが必要 † | サブスクリプション（週・月・年） | 未確認 |
+| Dull | 7日間の無料体験 | Dull Pro（月 $3.99、年 $29.99、買い切り $59.99） | 見つからない |
+| TheSNSisMine | 7日間の無料体験 | サブスクリプション（説明文では月 ¥200） | 未確認 |
+| snowscroll | なし：無料版はない | snowscroll Pro | 未確認 |
+| Feather | 記載なし。すべて使うにはサブスクリプションが必要 | サブスクリプション（月・6か月・年） | 未確認 |
+| Yava | 記載なし。機能を使うにはサブスクリプションが必要 | サブスクリプション | 未確認 |
+| StopScroll | 記載なし（ダウンロード無料・広告あり） | StopScroll Premium（$7.99 か $29.99、無料体験あり） | 未確認 |
+| Scroll Less | 記載なし † | Premium $4.99、Premium Annual $29.99、Lifetime $14.99 か $49.99 | 見つからない（Google Play の Scrolless は別の開発者のアプリ） |
+| Sociano | 記載なし（「一部の機能には Sociano Pro が必要」） | Sociano Pro（週か月 $9.99、年 $19.99 か $39.99） | 未確認 |
+| FeedLite | 記載なし | 月 $9.99 か年 $39.99（3日間の無料体験） | 未確認 |
+| WallHabit | 記載なし（無料・アプリ内課金あり） | アプリ内課金 | 未確認 |
+| SocialRouter、LockedIn、Scrollout | ダウンロード無料。有料の機能は掲載ページに書かれていない | 記載なし | 未確認 |
 
 ### Safari 機能拡張
-| アプリ | 無料でできること | お金がかかること |
-|---|---|---|
-| Nope | すべて（サブスクリプションもアプリ内課金もなし） | なし |
-| ShortformBlock | すべて | 任意のチップ $0.99 |
-| Still | ブロック（アカウントも購入もいらない） | 有料の記載なし |
-| Untethered | すべて。アプリ内課金の記載なし | 有料の記載なし |
-| ScrollGuard | 公式サイトによると基本のブロック。DMs only と Messages only のモードが無料かは書かれていない † | ScrollGuard Pro（$3.99、$19.99、$29.99、$59.99）：カスタムフィルタを何個でも、など |
-| Scrolless | 記載なし（ダウンロード無料） | Unlock Scrolless（1回 $4.99） |
-| Slowth | 記載なし（ダウンロード無料） | 記載なし |
-| #blockit | 7日間の無料体験 | 月 $0.99、年 $3.99、ファミリー共有つきで年 $7.99 |
-| No Shorts: Blocker for YouTube | なし | 買い切り $2.99 |
-| tubetidy | なし | 買い切り $2.99 |
-| No Reel For Instagram | なし | 買い切り $3.39 |
-| SocialFocus | なし | 購入に $4.99。任意の Pro は月 $3.99、年 $35.99、買い切り $79.99 |
+| アプリ | 無料でできること | お金がかかること | Android |
+|---|---|---|---|
+| Nope | すべて（サブスクリプションもアプリ内課金もなし） | なし | アプリはなし。公式サイトによると、Firefox の拡張機能は Android の Firefox でも使える |
+| ShortformBlock | すべて | 任意のチップ $0.99 | 未確認 |
+| Still | ブロック（アカウントも購入もいらない） | 有料の記載なし | 未確認 |
+| Untethered | すべて。アプリ内課金の記載なし | 有料の記載なし | 未確認 |
+| ScrollGuard | 公式サイトによると基本のブロック。DMs only と Messages only のモードが無料かは書かれていない † | ScrollGuard Pro（$3.99、$19.99、$29.99、$59.99）：カスタムフィルタを何個でも、など | あり（[Google Play](https://play.google.com/store/apps/details?id=com.luderapp.scrollguard)） |
+| Scrolless | 記載なし（ダウンロード無料） | Unlock Scrolless（1回 $4.99） | 未確認 |
+| Slowth | 記載なし（ダウンロード無料） | 記載なし | 未確認 |
+| #blockit | 7日間の無料体験 | 月 $0.99、年 $3.99、ファミリー共有つきで年 $7.99 | 未確認 |
+| No Shorts: Blocker for YouTube | なし | 買い切り $2.99 | 未確認 |
+| tubetidy | なし | 買い切り $2.99 | 未確認 |
+| No Reel For Instagram | なし | 買い切り $3.39 | 未確認 |
+| SocialFocus | なし | 購入に $4.99。任意の Pro は月 $3.99、年 $35.99、買い切り $79.99 | 未確認 |
 
 
 <a id="built-in-settings"></a>
