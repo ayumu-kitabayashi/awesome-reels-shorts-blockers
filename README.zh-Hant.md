@@ -180,7 +180,7 @@
 
 - **在官方 App 裡擋（Scroll Less）。** Scroll Less 的 App Store 頁面說，它會在真正的 Instagram 和 YouTube App 裡擋掉 Instagram Reels 和 YouTube Shorts。它的網站說，這要在 Blocker 開著時才有效：iOS 會詢問是否為 Scroll Less 開始廣播，Reels 和 Shorts 在 iPhone 上偵測，廣播可以從控制中心停止。官方 App 照常使用。代價是廣播必須一直開著，Blocker 只在 Instagram 和 YouTube 的 App 裡有效（App Store 頁面和網站都沒提到 TikTok），而且兩邊都沒說哪些功能免費。我們沒有親自試用 Scroll Less。
 - **用別的 App 開 Instagram（minulo、UNDOOMED、SocialLite、Stillfeed、FeedOff、StillTabs 和[上面其他的 App](#in-app-browsers)）。** 這些 App 在自己裡面開各平台的網站並隱藏 Reels，所以不需要廣播，很多也支援 Instagram 和 YouTube 以外的平台。代價是畫面和官方 App 有點不同，網站版沒有的功能就不能用；如果 App 也用螢幕使用時間鎖住官方 App，鎖住期間不會收到那個 App 的通知。
-- **minulo 的情況：** 隱藏 Reels、Shorts、探索和推薦貼文免費，不用訂閱，也沒有時間限制。私訊照常可用，Instagram 和 TikTok 的只看私訊畫面也免費。支援 10 個平台，用螢幕使用時間鎖住官方 App 每次最多 2 小時也免費。訂閱 Pro 的話，官方 App 鎖住期間仍會收到 Instagram 私訊通知（測試版），但睡眠模式期間、工作模式的專注時間和達到每日上限後不會收到。在 Android 上，被封鎖的 App 的通知仍會照常送達。不能發限時動態、傳語音訊息或通話。minulo 可以在 iPhone 和 Android（[Google Play](https://play.google.com/store/apps/details?id=app.feedminus)）上使用，也有 Mac 版。minulo 由這份清單的作者開發。
+- **minulo 的情況：** 隱藏 Reels、Shorts、探索和推薦貼文免費，不用訂閱。私訊照常可用，Instagram 和 TikTok 的只看私訊畫面也免費。支援 10 個平台，用螢幕使用時間鎖住官方 App 每次最多 2 小時也免費。訂閱 Pro 的話，官方 App 鎖住期間仍會收到 Instagram 私訊通知（測試版），但睡眠模式期間、工作模式的專注時間和達到每日上限後不會收到。在 Android 上，被封鎖的 App 的通知仍會照常送達。不能發限時動態、傳語音訊息或通話。minulo 可以在 iPhone 和 Android（[Google Play](https://play.google.com/store/apps/details?id=app.feedminus)）上使用，也有 Mac 版。minulo 由這份清單的作者開發。
 - **不用 App：** Instagram 沒有關掉 Reels 的設定，螢幕使用時間則會限制整個 App，私訊也一起被擋。
 
 想繼續用官方 Instagram 和 YouTube App，Scroll Less 就是為此設計的。如果也想在 TikTok 等其他平台拿掉推薦動態，或不想一直開著廣播，就選在自己裡面開各平台的 App。（[minulo vs Scroll Less](https://minulo.app/zh-Hant/minulo-vs-scroll-less.html?ref=github-arsb-zh-Hant)，minulo 開發者撰寫）
