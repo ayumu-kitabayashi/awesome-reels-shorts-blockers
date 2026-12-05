@@ -386,6 +386,7 @@ Short pages on minulo.app that each answer one question with the platform's own 
 - [Best apps to block Instagram Reels and YouTube Shorts on iPhone (2026)](https://minulo.app/en/blog/best-apps-block-reels-shorts-iphone.html?ref=github-arsb-en)
 - [Best free Reels and Shorts blockers that keep your DMs (2026)](https://minulo.app/en/blog/best-free-reels-shorts-blocker.html?ref=github-arsb-en)
 - [Do Reels blockers work inside the official Instagram app? The 4 ways they work on iPhone (2026)](https://minulo.app/en/blog/do-reels-blockers-work-in-official-instagram-app.html?ref=github-arsb-en)
+- [Best apps to block Instagram Reels and YouTube Shorts on Android (2026)](https://minulo.app/en/blog/best-reels-shorts-blocker-android.html?ref=github-arsb-en)
 
 ## Guides in other languages
 Written by the minulo developer; each covers the built-in options first.
