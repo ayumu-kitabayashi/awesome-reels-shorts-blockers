@@ -382,6 +382,11 @@ Short pages on minulo.app that each answer one question with the platform's own 
 - [How to stop brain rot from Reels, Shorts and TikTok on iPhone](https://minulo.app/en/how-to-stop-brain-rot.html?ref=github-arsb-en)
 - [How to stop checking Instagram and TikTok first thing in the morning](https://minulo.app/en/stop-checking-phone-in-the-morning.html?ref=github-arsb-en)
 
+### Comparisons on the minulo blog (December 2026)
+- [Best apps to block Instagram Reels and YouTube Shorts on iPhone (2026)](https://minulo.app/en/blog/best-apps-block-reels-shorts-iphone.html?ref=github-arsb-en)
+- [Best free Reels and Shorts blockers that keep your DMs (2026)](https://minulo.app/en/blog/best-free-reels-shorts-blocker.html?ref=github-arsb-en)
+- [Do Reels blockers work inside the official Instagram app? The 4 ways they work on iPhone (2026)](https://minulo.app/en/blog/do-reels-blockers-work-in-official-instagram-app.html?ref=github-arsb-en)
+
 ## Guides in other languages
 Written by the minulo developer; each covers the built-in options first.
 
