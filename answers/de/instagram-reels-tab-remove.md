@@ -1,6 +1,6 @@
 # Kann man den Reels-Tab bei Instagram auf dem iPhone entfernen?
 
-Nein: Instagram hat keine Einstellung angekündigt, die den Reels-Tab entfernt oder ausblendet, und in den offiziellen Quellen haben wir mit Stand Oktober 2026 keine gefunden. minulo öffnet Instagram auf dem iPhone mit ausgeblendetem Reels-Tab, und deine DMs funktionieren weiter (das Ausblenden ist kostenlos, Pro kostet Geld).
+Nein: Instagram hat keine Einstellung angekündigt, die den Reels-Tab entfernt oder ausblendet, und in den offiziellen Quellen haben wir mit Stand Oktober 2026 keine gefunden. minulo öffnet Instagram auf dem iPhone mit ausgeblendetem Reels-Tab, und deine DMs funktionieren weiter (den Reels-Tab kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Gefolgt (englisch „Following“): Tippe oben auf der Startseite auf Instagram und wähle Gefolgt oder Favoriten (englisch „Favorites“). Laut Meta siehst du dann Beiträge von Leuten, denen du folgst, in zeitlicher Reihenfolge. Das ändert nur die Startseite, der Reels-Tab bleibt unten in der Leiste.
@@ -13,7 +13,7 @@ Nein: Instagram hat keine Einstellung angekündigt, die den Reels-Tab entfernt o
 
 ## Grenzen
 - Der Reels-Tab verschwindet nur in minulo. Öffnest du die offizielle Instagram-App direkt, ist er noch da.
-- Auf dem iPhone kommen die Mitteilungen der offiziellen App nicht an, solange minulo sie sperrt. Pro-Nutzer können DM-Benachrichtigungen (Beta) einschalten, dann kommen Benachrichtigungen zu Instagram-DMs auch an, während Instagram gesperrt ist, außer im Schlafmodus, während der Fokuszeit in der „Arbeitszeit“ oder nach Erreichen des Tageslimits. Unter Android blendet minulo seinen eigenen Bildschirm nur über einer gesperrten App ein, wenn du sie öffnest, deshalb kommen ihre Mitteilungen weiterhin an.
+- Auf dem iPhone kommen die Mitteilungen der offiziellen App nicht an, solange minulo sie sperrt. Pro-Nutzer können DM-Benachrichtigungen (Beta) einschalten, dann kommen Benachrichtigungen zu Instagram-DMs auch an, während Instagram gesperrt ist, außer im Schlafmodus, während der „Arbeitszeit“ oder nach Erreichen des Tageslimits. Unter Android blendet minulo seinen eigenen Bildschirm nur über einer gesperrten App ein, wenn du sie öffnest, deshalb kommen ihre Mitteilungen weiterhin an.
 - minulo gibt es für iPhone und Android, dazu eine Mac-App für Safari und Chrome. Eine iPad-Version gibt es nicht.
 
 Quelle: https://minulo.app/de/instagram-reels-tab-remove.html (geprüft am 2026-11-04)

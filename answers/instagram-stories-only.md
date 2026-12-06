@@ -1,6 +1,6 @@
 # Can I watch only Stories on Instagram, without Reels?
 
-Instagram has no Stories-only mode, and the Reels tab sits at the bottom of the screen the whole time. In minulo you can hide the Reels tab, Explore and suggested posts; friends' Stories stay at the top of the feed, you can still use DMs, and hiding is free.
+Instagram has no Stories-only mode, and the Reels tab sits at the bottom of the screen the whole time. In minulo you can hide the Reels tab, Explore and suggested posts for free; friends' Stories stay at the top of the feed, and you can still use DMs.
 
 ## Steps
 1. Built in: open Stories from the row at the top of your feed. To drop someone's posts but keep their Stories, open their profile, tap **Following**, then **Mute**, and turn on **Posts** only.

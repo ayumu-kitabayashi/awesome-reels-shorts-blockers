@@ -1,6 +1,6 @@
 # What's the best free iPhone app to hide Instagram Reels and YouTube Shorts but keep DMs?
 
-Instagram has no setting that turns Reels off for adults, and iPhone Screen Time can only block the whole app, DMs included. minulo opens Instagram and YouTube inside its own app with Reels and Shorts hidden, and hiding is free with no subscription, trial or account, so you can still use DMs and group chats.
+Instagram has no setting that turns Reels off for adults, and iPhone Screen Time can only block the whole app, DMs included. minulo opens Instagram and YouTube inside its own app with Reels and Shorts hidden, and you can hide them for free with no subscription, trial or account, so you can still use DMs and group chats.
 
 ## Steps
 1. Install minulo from the App Store. There is no sign-up.
@@ -10,7 +10,7 @@ Instagram has no setting that turns Reels off for adults, and iPhone Screen Time
 5. Optional: in the **Block** tab, lock the official Instagram and YouTube apps with Screen Time. This is free for up to 2 hours per block.
 
 ## What is free in each app
-- **minulo**: hiding Reels, Shorts, Explore and suggested posts on 10 networks, TikTok included, and locking the official apps for up to 2 hours per block. Sleep mode, Work mode, Hard Mode and a Daily limit are in the paid Pro.
+- **minulo**: hiding Reels, Shorts, Explore and suggested posts on 10 networks, TikTok included, and locking the official apps for up to 2 hours per block. Sleep mode, Timed block, Hard Mode and a Daily limit are in the paid Pro.
 - **FeedOff**: everything, with no subscription or in-app purchases, on 6 networks. On TikTok it can only block the whole app.
 - **Fluid Friction**: its App Store page says every tool is free, including DMs Only for Instagram. Fluid Pro is for themes and extras such as dark mode.
 - **Stillfeed**: blocking Reels and Shorts, and locking the official apps since version 1.2.6. DMs Only is in Pro.

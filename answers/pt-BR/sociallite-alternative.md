@@ -1,6 +1,6 @@
 # Qual é uma boa alternativa ao SocialLite no iPhone?
 
-O SocialLite (Block Reels & Shorts) esconde os feeds de vídeos curtos e o Explorar, mantém as DMs e pode bloquear os apps oficiais, mas quem se cadastra agora precisa de uma assinatura para usar. O minulo funciona do mesmo jeito: abre as redes dentro dele com os Reels e os Shorts escondidos, e você continua usando o Direct. No minulo, esconder é grátis e o Pro é opcional.
+O SocialLite (Block Reels & Shorts) esconde os feeds de vídeos curtos e o Explorar, mantém as DMs e pode bloquear os apps oficiais, mas quem se cadastra agora precisa de uma assinatura para usar. O minulo funciona do mesmo jeito: abre as redes dentro dele com os Reels e os Shorts escondidos, e você continua usando o Direct. No minulo, você pode esconder os Reels e os Shorts de graça, e o Pro é opcional.
 
 ## Como trocar para o minulo
 1. Instale o minulo pela App Store e abra o Instagram dentro dele.
@@ -22,7 +22,7 @@ O SocialLite (Block Reels & Shorts) esconde os feeds de vídeos curtos e o Explo
 
 ## Perguntas frequentes
 ### Eu recebo as notificações do Instagram no minulo?
-No iPhone, enquanto o minulo bloqueia o app oficial, as notificações desse app não chegam. Quem tem o Pro pode ativar as notificações de DM (beta), e aí as notificações do Direct continuam chegando com o Instagram bloqueado, exceto no Modo sono, no Foco do Horário de trabalho ou depois do Limite diário. Se você depende das notificações do Instagram e do Snapchat, o SocialLite atende melhor. No Android, as notificações de um app bloqueado continuam chegando.
+No iPhone, enquanto o minulo bloqueia o app oficial, as notificações desse app não chegam. Quem tem o Pro pode ativar as notificações de DM (beta), e aí as notificações do Direct continuam chegando com o Instagram bloqueado, exceto no Modo sono, no Horário de trabalho ou depois do Limite diário. Se você depende das notificações do Instagram e do Snapchat, o SocialLite atende melhor. No Android, as notificações de um app bloqueado continuam chegando.
 
 ### O que é pago no minulo?
 Esconder Reels, Shorts e posts sugeridos não custa nada. O Pro, uma assinatura mensal ou anual, adiciona o Modo sono, o Horário de trabalho, o Modo Rígido e o Limite diário.

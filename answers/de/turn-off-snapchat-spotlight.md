@@ -1,6 +1,6 @@
 # Kann man Spotlight bei Snapchat auf dem iPhone ausschalten?
 
-In der Hilfe von Snapchat haben wir keine Einstellung gefunden, die den Spotlight-Tab entfernt oder Spotlight abschaltet. minulo öffnet Snapchat auf dem iPhone mit ausgeblendetem Spotlight und Entdecken, und deine Chats funktionieren weiter (das Ausblenden ist kostenlos, Pro kostet Geld).
+In der Hilfe von Snapchat haben wir keine Einstellung gefunden, die den Spotlight-Tab entfernt oder Spotlight abschaltet. minulo öffnet Snapchat auf dem iPhone mit ausgeblendetem Spotlight und Entdecken, und deine Chats funktionieren weiter (Spotlight und Entdecken kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Benachrichtigungen: Profil-Icon › ⚙️ › Benachrichtigungen, dann jede Art ausschalten, die du nicht willst. Geht es um Kommentare zu deinen Spotlight-Snaps, schalte Kommentare aus. Spotlight selbst bleibt in der Tab-Leiste.

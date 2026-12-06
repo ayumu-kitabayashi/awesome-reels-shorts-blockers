@@ -1,6 +1,6 @@
 # 夜に TikTok を見続けてしまうのを止める方法（iPhone）
 
-夜に本当に止めるなら、iPhone の休止時間で TikTok を開けなくするのが確実ですが、TikTok のメッセージも一緒に止まります。minulo は、TikTok を「おすすめ」を消した状態で開き、布団に入るときは公式の TikTok アプリも止められる iPhone と Android のアプリです（隠すのは無料、Pro は有料）。
+夜に本当に止めるなら、iPhone の休止時間で TikTok を開けなくするのが確実ですが、TikTok のメッセージも一緒に止まります。minulo は、TikTok を「おすすめ」を消した状態で開き、布団に入るときは公式の TikTok アプリも止められる iPhone と Android のアプリです（「おすすめ」は無料で隠せて、Pro は有料です）。
 
 ## 公式の設定でできること
 - TikTok の［Sleep hours］：［プロフィール］→［メニュー］→［Settings and privacy］→［Time and well-being］→［Screen time］にあります。寝る時間になるとプッシュ通知を止めて休憩をすすめますが、TikTok は開いたまま見られます。

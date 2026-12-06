@@ -1,6 +1,6 @@
 # Como desativar só os Reels do Instagram no iPhone e continuar usando o feed e o Direct?
 
-Nas páginas de ajuda do Instagram não há nenhuma configuração que desative os Reels em contas de adulto, e o Tempo de Uso do iPhone só bloqueia o app inteiro. No minulo, você ativa Aba Reels e o Instagram abre sem os Reels, com o feed, os Stories e o Direct funcionando. Esconder é grátis, sem assinatura.
+Nas páginas de ajuda do Instagram não há nenhuma configuração que desative os Reels em contas de adulto, e o Tempo de Uso do iPhone só bloqueia o app inteiro. No minulo, você ativa Aba Reels e o Instagram abre sem os Reels, com o feed, os Stories e o Direct funcionando. Dá para esconder os Reels de graça, sem assinatura.
 
 ## Passo a passo
 1. Instale o minulo, abra o Instagram dentro dele e faça login na própria página do Instagram. O minulo não recebe a sua senha.

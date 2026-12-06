@@ -1,6 +1,6 @@
 # Kann man den Tab „Für dich“ bei X auf dem iPhone entfernen?
 
-In der Hilfe von X haben wir keine Einstellung gefunden, die „Für dich“ entfernt (Stand Oktober 2026): Auf der Startseite gibt es immer beide Tabs. minulo öffnet X auf dem iPhone direkt mit „Folge ich“ und ausgeblendetem „Für dich“, und deine Nachrichten funktionieren weiter (das Ausblenden ist kostenlos, Pro kostet Geld).
+In der Hilfe von X haben wir keine Einstellung gefunden, die „Für dich“ entfernt (Stand Oktober 2026): Auf der Startseite gibt es immer beide Tabs. minulo öffnet X auf dem iPhone direkt mit „Folge ich“ und ausgeblendetem „Für dich“, und deine Nachrichten funktionieren weiter („Für dich“ kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Folge ich: oben auf der Startseite auf Folge ich tippen oder von Für dich aus nach links wischen. Laut der englischen Hilfe von X öffnet sich die App wieder mit der zuletzt offenen Timeline, also X schließen, solange du noch bei „Folge ich“ bist. Schaust du vorher kurz bei „Für dich“ rein, startest du beim nächsten Mal dort.

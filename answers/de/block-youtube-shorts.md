@@ -1,6 +1,6 @@
 # Wie werde ich YouTube Shorts auf dem iPhone los und behalte normale Videos?
 
-YouTube hat keine Einstellung, die nur Shorts entfernt: Auch mit einem Shorts-Feed-Limit von 0 können Erwachsene das Limit wegklicken, und Shorts bleiben unter Abos und in Links, die dir jemand schickt. minulo öffnet YouTube auf dem iPhone ohne Shorts-Leiste und Shorts-Tab, und normale Videos, die Suche und deine Abos funktionieren weiter (das Ausblenden ist kostenlos, Pro kostet Geld).
+YouTube hat keine Einstellung, die nur Shorts entfernt: Auch mit einem Shorts-Feed-Limit von 0 können Erwachsene das Limit wegklicken, und Shorts bleiben unter Abos und in Links, die dir jemand schickt. minulo öffnet YouTube auf dem iPhone ohne Shorts-Leiste und Shorts-Tab, und normale Videos, die Suche und deine Abos funktionieren weiter (Shorts kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Shorts-Feed-Limit: in der YouTube-App unter Mein YouTube › Einstellungen › Zeitmanagement auf 0 setzen (englisch: You › Settings › Time management › Shorts feed limit). 0 Minuten sind seit April 2026 für alle verfügbar. Laut YouTube-Hilfe kannst du den Limit-Bildschirm schließen oder ignorieren und weiterschauen. Die Hilfe beschreibt nur den Shorts-Feed, nicht die Shorts-Leiste auf der Startseite oder die Suche, und nur die YouTube-App.

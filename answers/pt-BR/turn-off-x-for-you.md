@@ -1,6 +1,6 @@
 # Dá para tirar a aba Para você do X no iPhone?
 
-Não encontramos na ajuda do X um ajuste que remova a aba Para você (outubro de 2026): a Página Inicial sempre tem as duas abas. O minulo abre o X no iPhone direto no Seguindo, com o Para você escondido e as mensagens funcionando (ocultar é grátis, o Pro é pago).
+Não encontramos na ajuda do X um ajuste que remova a aba Para você (outubro de 2026): a Página Inicial sempre tem as duas abas. O minulo abre o X no iPhone direto no Seguindo, com o Para você escondido e as mensagens funcionando (dá para ocultar o Para você de graça; o Pro é pago).
 
 ## O que dá para fazer nos ajustes oficiais
 - Seguindo: toque em Seguindo no topo da Página Inicial ou deslize para a esquerda a partir do Para você. Segundo a ajuda do X, o app volta para a timeline aberta por último, então feche o X ainda no Seguindo. Se você der uma olhada no Para você antes de fechar, ele abre ali na próxima vez.

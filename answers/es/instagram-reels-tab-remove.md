@@ -1,6 +1,6 @@
 # ¿Se puede quitar la pestaña de Reels de Instagram en el iPhone?
 
-No: Instagram no ha anunciado ningún ajuste para quitar u ocultar la pestaña de Reels, y en octubre de 2026 no hemos encontrado ninguno en sus fuentes oficiales. minulo abre Instagram en el iPhone con la pestaña de Reels oculta, y tus mensajes directos siguen funcionando (ocultar es gratis, Pro es de pago).
+No: Instagram no ha anunciado ningún ajuste para quitar u ocultar la pestaña de Reels, y en octubre de 2026 no hemos encontrado ninguno en sus fuentes oficiales. minulo abre Instagram en el iPhone con la pestaña de Reels oculta, y tus mensajes directos siguen funcionando (puedes ocultar la pestaña de Reels gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - Seguidos: toca Instagram arriba en el inicio y elige Seguidos, o Favoritos. Según Meta, verás las publicaciones de la gente que sigues por orden cronológico. Solo cambia el feed de inicio: la pestaña de Reels se queda en la barra inferior.
@@ -13,7 +13,7 @@ No: Instagram no ha anunciado ningún ajuste para quitar u ocultar la pestaña d
 
 ## Límites
 - La pestaña de Reels solo desaparece dentro de minulo. Si abres directamente la app oficial de Instagram, sigue ahí.
-- En el iPhone, mientras minulo bloquea la app oficial, sus notificaciones no llegan. Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, durante el Enfoque del Horario de trabajo o tras llegar al Límite diario. En Android, minulo solo muestra su propia pantalla encima de la app bloqueada cuando la abres, así que sus notificaciones siguen llegando.
+- En el iPhone, mientras minulo bloquea la app oficial, sus notificaciones no llegan. Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, en Horario de trabajo o tras llegar al Límite diario. En Android, minulo solo muestra su propia pantalla encima de la app bloqueada cuando la abres, así que sus notificaciones siguen llegando.
 - minulo funciona en iPhone y Android, y también tiene app para Mac (Safari y Chrome). No hay versión para iPad.
 
 Fuente: https://minulo.app/es/instagram-reels-tab-remove.html (comprobado el 2026-11-04)

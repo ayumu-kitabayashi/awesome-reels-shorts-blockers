@@ -1,6 +1,6 @@
 # ¿Se pueden ver solo las historias en Instagram, sin Reels?
 
-En la ayuda de Instagram no hemos encontrado un modo de solo historias, y las pestañas de Reels y Explorar siguen siempre a un toque. minulo abre Instagram en el iPhone con las pestañas de Reels y Explorar y las publicaciones sugeridas ocultas, y las historias siguen arriba (ocultar es gratis, Pro es de pago).
+En la ayuda de Instagram no hemos encontrado un modo de solo historias, y las pestañas de Reels y Explorar siguen siempre a un toque. minulo abre Instagram en el iPhone con las pestañas de Reels y Explorar y las publicaciones sugeridas ocultas, y las historias siguen arriba (puedes ocultar esas pestañas y las publicaciones sugeridas gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - La fila de historias de arriba del feed: abre la app, toca el primer círculo y ciérrala cuando acabes. El feed, la pestaña de Reels y Explorar están justo al lado.
@@ -12,7 +12,7 @@ En la ayuda de Instagram no hemos encontrado un modo de solo historias, y las pe
 
 ## Límites
 - En minulo puedes ver historias, pero no publicarlas. Tampoco se pueden enviar mensajes de voz ni hacer llamadas, porque la web de Instagram no tiene esas funciones.
-- En el iPhone, mientras minulo bloquea la app oficial, sus notificaciones no llegan. Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, durante el Enfoque del Horario de trabajo o tras llegar al Límite diario. En Android, minulo solo muestra su propia pantalla encima de la app bloqueada cuando la abres, así que sus notificaciones siguen llegando.
+- En el iPhone, mientras minulo bloquea la app oficial, sus notificaciones no llegan. Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, en Horario de trabajo o tras llegar al Límite diario. En Android, minulo solo muestra su propia pantalla encima de la app bloqueada cuando la abres, así que sus notificaciones siguen llegando.
 - La app oficial de Instagram no cambia. minulo funciona en iPhone y Android, y también tiene app para Mac (Safari y Chrome).
 
 Fuente: https://minulo.app/es/instagram-stories-only.html (comprobado el 2026-11-04)

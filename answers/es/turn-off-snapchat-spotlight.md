@@ -1,6 +1,6 @@
 # ¿Se puede desactivar Spotlight en Snapchat (iPhone)?
 
-En la ayuda de Snapchat no hemos encontrado ningún ajuste que quite la pestaña Spotlight o desactive Spotlight. minulo abre Snapchat en el iPhone con Spotlight y Descubre ocultos, y tus chats siguen funcionando (ocultar es gratis, Pro es de pago).
+En la ayuda de Snapchat no hemos encontrado ningún ajuste que quite la pestaña Spotlight o desactive Spotlight. minulo abre Snapchat en el iPhone con Spotlight y Descubre ocultos, y tus chats siguen funcionando (puedes ocultar Spotlight y Descubre gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - Notificaciones: toca tu icono de perfil, luego ⚙️ y Notificaciones, y desactiva cada tipo que no quieras. Si los avisos son por comentarios en tus Snaps de Spotlight, desactiva Comentarios. Spotlight sigue en la barra de pestañas.

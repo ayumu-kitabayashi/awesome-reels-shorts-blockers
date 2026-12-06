@@ -1,6 +1,6 @@
 # ¿Se puede quitar la pestaña Para ti de X en el iPhone?
 
-En la ayuda de X no hemos encontrado ningún ajuste que quite Para ti (octubre de 2026): el inicio siempre tiene las dos pestañas. minulo abre X en el iPhone directamente en Siguiendo, con Para ti oculta y tus mensajes funcionando (ocultar es gratis, Pro es de pago).
+En la ayuda de X no hemos encontrado ningún ajuste que quite Para ti (octubre de 2026): el inicio siempre tiene las dos pestañas. minulo abre X en el iPhone directamente en Siguiendo, con Para ti oculta y tus mensajes funcionando (puedes ocultar Para ti gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - Siguiendo: toca Siguiendo arriba en el inicio, o desliza hacia la izquierda desde Para ti. Según la ayuda de X, la app vuelve a abrirse en la última cronología que tenías abierta, así que cierra X sin salir de Siguiendo. Si echas un vistazo a Para ti y cierras ahí, la próxima vez vuelves a Para ti.

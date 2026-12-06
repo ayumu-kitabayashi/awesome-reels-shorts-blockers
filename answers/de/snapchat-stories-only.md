@@ -1,6 +1,6 @@
 # Kann ich Snapchat nur für Chats und die Storys meiner Freunde nutzen?
 
-Nicht mit einer Snapchat-Einstellung: Laut der Snapchat-Hilfe lässt sich die Entdecken-Ansicht nicht ausblenden, und eine Einstellung, die Spotlight entfernt, haben wir nicht gefunden. minulo öffnet Snapchat auf dem iPhone mit ausgeblendetem Spotlight und Entdecken und mit den Tabs Chat und Storys oben (das Ausblenden ist kostenlos, Pro kostet Geld).
+Nicht mit einer Snapchat-Einstellung: Laut der Snapchat-Hilfe lässt sich die Entdecken-Ansicht nicht ausblenden, und eine Einstellung, die Spotlight entfernt, haben wir nicht gefunden. minulo öffnet Snapchat auf dem iPhone mit ausgeblendetem Spotlight und Entdecken und mit den Tabs Chat und Storys oben (Spotlight und Entdecken kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Storys vom Chat-Bildschirm aus ansehen: Wische auf dem Kamerabildschirm nach rechts. Eine runde Vorschau neben dem Namen eines Freundes bedeutet eine neue Story; ein Tipp darauf spielt sie ab, ohne dass du den Storys-Bildschirm öffnest.

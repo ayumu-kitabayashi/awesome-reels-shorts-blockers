@@ -1,6 +1,6 @@
 # Como tirar os Shorts do YouTube no iPhone e continuar vendo vídeos normais?
 
-O YouTube não tem um ajuste que tire só os Shorts: mesmo com o limite do feed de Shorts em 0, um adulto pode dispensar o limite, e os Shorts continuam em Inscrições e nos links que mandam para você. O minulo abre o YouTube no iPhone com a seção de Shorts e a aba Shorts escondidas, e os vídeos normais, a busca e as inscrições continuam funcionando (ocultar é grátis, o Pro é pago).
+O YouTube não tem um ajuste que tire só os Shorts: mesmo com o limite do feed de Shorts em 0, um adulto pode dispensar o limite, e os Shorts continuam em Inscrições e nos links que mandam para você. O minulo abre o YouTube no iPhone com a seção de Shorts e a aba Shorts escondidas, e os vídeos normais, a busca e as inscrições continuam funcionando (dá para ocultar os Shorts de graça; o Pro é pago).
 
 ## O que dá para fazer nos ajustes oficiais
 - Limite do feed de Shorts: no app do YouTube, Você › Configurações › Gerenciamento de tempo, e escolha 0 (em inglês: You › Settings › Time management › Shorts feed limit). A opção de 0 minuto está disponível para todos desde abril de 2026. Segundo a ajuda do YouTube, dá para dispensar ou ignorar a tela de limite e continuar assistindo. A ajuda só fala do feed de Shorts, não da seção de Shorts do início nem da busca, e só descreve os passos para o app do YouTube.

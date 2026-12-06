@@ -1,6 +1,6 @@
 # Dá para desativar o Spotlight (Holofote) do Snapchat no iPhone?
 
-Não encontramos na ajuda do Snapchat um ajuste que remova a aba Spotlight ou desative o Spotlight, que na ajuda em português se chama Holofote. O minulo abre o Snapchat no iPhone com o Spotlight e o Descobrir escondidos, e os seus chats continuam funcionando (ocultar é grátis, o Pro é pago).
+Não encontramos na ajuda do Snapchat um ajuste que remova a aba Spotlight ou desative o Spotlight, que na ajuda em português se chama Holofote. O minulo abre o Snapchat no iPhone com o Spotlight e o Descobrir escondidos, e os seus chats continuam funcionando (dá para ocultar o Spotlight e o Descobrir de graça; o Pro é pago).
 
 ## O que dá para fazer nos ajustes oficiais
 - Notificações: toque no seu ícone de perfil, em ⚙️ e em Notificações, e desligue cada tipo que você não quer. Se os avisos são de comentários nos seus Snaps do Spotlight, desligue Comentários. O Spotlight continua na barra de guias.

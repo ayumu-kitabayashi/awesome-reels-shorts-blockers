@@ -1,6 +1,6 @@
 # Kann man TikTok auf dem iPhone nur für Nachrichten nutzen?
 
-TikTok hat keine Einstellung nur für Nachrichten und startet direkt mit „Für dich“. minulo öffnet TikTok auf dem iPhone mit der Einstellung Alle Tabs außer DMs ohne „Für dich“ und die anderen Tabs, und deine Nachrichten funktionieren weiter (das Ausblenden ist kostenlos, Pro kostet Geld).
+TikTok hat keine Einstellung nur für Nachrichten und startet direkt mit „Für dich“. minulo öffnet TikTok auf dem iPhone mit der Einstellung Alle Tabs außer DMs ohne „Für dich“ und die anderen Tabs, und deine Nachrichten funktionieren weiter („Für dich“ und die anderen Tabs kannst du kostenlos ausblenden, Pro kostet Geld).
 
 ## Was die offiziellen Einstellungen können
 - Es gibt einen Tab für Leute, denen du folgst, aber die App startet trotzdem jedes Mal mit „Für dich“. Einen Modus nur für Nachrichten kennen wir nicht.

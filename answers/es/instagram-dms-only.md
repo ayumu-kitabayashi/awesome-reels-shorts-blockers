@@ -1,6 +1,6 @@
 # ¿Cómo uso Instagram solo para mensajes directos en el iPhone?
 
-Instagram no tiene un modo «solo mensajes», y un límite de Tiempo de uso también te bloquea los chats. minulo abre Instagram en el iPhone solo con los mensajes y las notificaciones gracias al ajuste Todas las pestañas menos los mensajes (ocultar es gratis, Pro es de pago).
+Instagram no tiene un modo «solo mensajes», y un límite de Tiempo de uso también te bloquea los chats. minulo abre Instagram en el iPhone solo con los mensajes y las notificaciones gracias al ajuste Todas las pestañas menos los mensajes (puedes ocultar las demás pestañas gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - En Instagram, los adultos pueden cambiar al feed Siguiendo o poner un recordatorio de tiempo, pero la pestaña de Reels y Explorar siguen ahí. Para cuentas de adultos no hay ningún ajuste que oculte la pestaña de Reels.
@@ -13,7 +13,7 @@ Instagram no tiene un modo «solo mensajes», y un límite de Tiempo de uso tamb
 
 ## Límites
 - Solo cambia el Instagram de minulo; la app oficial sigue igual.
-- Las notificaciones vienen de la app oficial de Instagram. Si no la bloqueas, llegan como siempre y respondes en minulo. Mientras está bloqueada, tampoco llegan sus notificaciones (así funciona iOS). Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, durante el Enfoque del Horario de trabajo o tras llegar al Límite diario.
+- Las notificaciones vienen de la app oficial de Instagram. Si no la bloqueas, llegan como siempre y respondes en minulo. Mientras está bloqueada, tampoco llegan sus notificaciones (así funciona iOS). Los usuarios de Pro pueden activar las notificaciones de DM (beta) para que las notificaciones de los DM de Instagram sigan llegando mientras Instagram está bloqueado, salvo en Modo sueño, en Horario de trabajo o tras llegar al Límite diario.
 - minulo funciona en iPhone y Android, y también tiene app para Mac.
 
 Fuente: https://minulo.app/es/instagram-dms-only.html (comprobado el 2026-11-04)

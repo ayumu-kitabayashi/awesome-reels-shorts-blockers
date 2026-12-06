@@ -1,6 +1,6 @@
 # What's a good SocialLite alternative for iPhone?
 
-SocialLite's FAQ says new signups need a paid subscription and there is no universal free tier. minulo works the same basic way: it opens social networks in its own view with Reels and Shorts hidden, you can still use DMs, it can lock the official apps with Screen Time, and hiding is free.
+SocialLite's FAQ says new signups need a paid subscription and there is no universal free tier. minulo works the same basic way: it opens social networks in its own view with Reels and Shorts hidden, you can still use DMs, it can lock the official apps with Screen Time, and you can hide Reels and Shorts for free.
 
 ## Steps
 1. Install minulo and open Instagram inside it. You sign in on Instagram's own page, and there is no minulo account.

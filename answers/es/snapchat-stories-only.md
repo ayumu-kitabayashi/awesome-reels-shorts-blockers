@@ -1,6 +1,6 @@
 # ¿Puedo usar Snapchat solo para chatear y ver las Historias de mis amigos?
 
-No con un ajuste de Snapchat: su ayuda dice que no puedes desactivar por completo la sección Descubre, y no hemos encontrado ningún ajuste que quite Spotlight. minulo abre Snapchat en el iPhone con Spotlight y Descubre ocultos y las pestañas Chat e Historias arriba (ocultar es gratis, Pro es de pago).
+No con un ajuste de Snapchat: su ayuda dice que no puedes desactivar por completo la sección Descubre, y no hemos encontrado ningún ajuste que quite Spotlight. minulo abre Snapchat en el iPhone con Spotlight y Descubre ocultos y las pestañas Chat e Historias arriba (puedes ocultar Spotlight y Descubre gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - Ver las Historias desde la pantalla de Chat: desliza hacia la derecha desde la cámara. Una miniatura circular junto al nombre de un amigo indica una Historia nueva; al tocarla se reproduce sin abrir la pantalla de Historias.

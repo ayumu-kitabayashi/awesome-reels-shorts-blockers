@@ -1,6 +1,6 @@
 # ¿Se puede usar TikTok solo para mensajes en el iPhone?
 
-TikTok no tiene ningún ajuste de solo mensajes y se abre directamente en «Para ti». minulo abre TikTok en el iPhone sin «Para ti» ni las demás pestañas, con tus mensajes funcionando, gracias al ajuste Todas las pestañas menos los mensajes (ocultar es gratis, Pro es de pago).
+TikTok no tiene ningún ajuste de solo mensajes y se abre directamente en «Para ti». minulo abre TikTok en el iPhone sin «Para ti» ni las demás pestañas, con tus mensajes funcionando, gracias al ajuste Todas las pestañas menos los mensajes (puedes ocultar «Para ti» y las demás pestañas gratis; Pro es de pago).
 
 ## Lo que permiten los ajustes oficiales
 - Hay una pestaña con la gente que sigues, pero la app se sigue abriendo en «Para ti» cada vez. Que sepamos, no hay un modo solo mensajes.
