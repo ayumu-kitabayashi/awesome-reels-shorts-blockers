@@ -578,7 +578,7 @@ instagram.com에서도 DM은 쓸 수 있지만 릴스와 탐색 탭도 남아 �
 유튜브의 공식 방법은 Shorts 피드 제한을 0분으로 정하는 것이라 무료지만, 성인 계정은 제한을 닫고 계속 볼 수 있고 보도에 따르면 구독 피드와 링크로 연 쇼츠는 남습니다. minulo 안에서 유튜브를 열고 쇼츠 섹션 숨기기와 쇼츠 탭 숨기기를 켜면 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있고, 쇼츠는 무료로 숨길 수 있습니다. Stillfeed도 쇼츠를 무료로 숨기고, Nope는 자체 앱 안에서, ShortformBlock은 Safari에서 무료로 숨깁니다. ([방법](https://minulo.app/ko/free-youtube-shorts-blocker.html?ref=github-arsb-faq))
 
 ### DM으로 받은 릴스를 릴스 피드에 안 빠지고 보는 방법
-인스타 앱에서 대화방의 릴스를 열면 릴스 화면에서 재생되고, 한 번 넘기면 그대로 피드가 이어집니다. 성인 계정에는 릴스 탭을 숨기는 설정이 없습니다. minulo에서 인스타그램을 열면 DM으로 받은 릴스가 릴스 피드가 시작되기 전에 멈추고, 5분만 열기를 누르면 5분 동안 볼 수 있으며(모든 SNS를 합쳐 하루 3번까지), 그 뒤에는 차단이 저절로 다시 켜집니다. 릴스는 무료로 숨길 수 있습니다. NoReels는 받은 동영상은 평소처럼 재생된다고 적고 있고, LockedIn에는 DM 동영상 재생 스위치가 있습니다. ([방법](https://minulo.app/ko/instagram-reels-sent-in-dms.html?ref=github-arsb-faq))
+인스타 앱에서 대화방의 릴스를 열면 릴스 화면에서 재생되고, 한 번 넘기면 그대로 피드가 이어집니다. 성인 계정에는 릴스 탭을 숨기는 설정이 없습니다. 아이폰에서 minulo로 인스타그램을 열면 DM으로 받은 릴스가 바로 열리고 그 한 편만 재생되며, 릴스 피드는 숨겨진 채로 있습니다. 릴스는 무료로 숨길 수 있습니다. NoReels는 받은 동영상은 평소처럼 재생된다고 적고 있고, LockedIn에는 DM 동영상 재생 스위치가 있습니다. ([방법](https://minulo.app/ko/instagram-reels-sent-in-dms.html?ref=github-arsb-faq))
 
 ### 인스타 릴스만 차단하고 DM은 쓸 수 있는 아이폰 앱
 인스타그램에는 성인 계정에서 릴스 탭을 숨기는 설정이 없고, 아이폰 스크린 타임으로 막으면 DM까지 막힙니다. minulo 안에서 인스타그램을 열면 릴스 탭, 피드 속 릴스, 탐색, 추천 게시물이 사라지고 DM이나 단톡은 평소처럼 쓸 수 있으며, 이 항목들은 구독이나 minulo 계정 없이 무료로 숨길 수 있습니다. 유튜브 쇼츠와 틱톡까지 10개 SNS에서 같은 방식으로 숨기고, 공식 앱도 스크린 타임으로 한 번에 2시간까지 무료로 잠글 수 있습니다. Stillfeed, Reelmute, Awhile도 자체 앱에서 릴스를 무료로 숨기고, Nope는 살 것이 없습니다. ([무료로 되는 것](https://minulo.app/ko/free-reels-blocker.html?ref=github-arsb-faq))

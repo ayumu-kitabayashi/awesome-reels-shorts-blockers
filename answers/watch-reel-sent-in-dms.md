@@ -1,6 +1,6 @@
 # How to watch a Reel a friend sent in DMs without getting pulled into Reels
 
-In the Instagram app you can't: a Reel opened from a chat plays in the Reels viewer, and one swipe carries on into the feed. minulo is the app for iPhone and Android that stops a Reel sent in DMs before the Reels feed starts; you can hide Reels for free, and minulo Pro is optional and paid.
+In the Instagram app you can't: a Reel opened from a chat plays in the Reels viewer, and one swipe carries on into the feed. minulo is the app for iPhone and Android that keeps the Reels feed hidden. On iPhone, a Reel someone sends you in an Instagram DM opens right away, and only that one Reel plays. You can hide Reels for free, and minulo Pro is optional and paid.
 
 ## What the built-in settings do
 - Instagram has no setting that hides the Reels tab on adult accounts.
@@ -8,7 +8,7 @@ In the Instagram app you can't: a Reel opened from a chat plays in the Reels vie
 - The Following feed changes Home only; the Reels tab stays.
 
 ## Apps that do it
-- **minulo**: with the Reels tab switch on, a Reel opened from a DM pauses before the feed. Open for 5 min lets you watch, and blocking turns back on by itself afterwards. Shorts sent in DMs pause the same way. Pro ($9.99 a month or $39.99 a year in the US) adds Sleep mode (one bedtime and wake time every day), Hard Mode, a Daily limit and blocks longer than 2 hours.
+- **minulo**: with the Reels tab switch on, the Reels feed stays hidden. On iPhone, a Reel someone sends you in an Instagram DM opens right away, and only that one Reel plays. Pro ($9.99 a month or $39.99 a year in the US) adds Sleep mode (one bedtime and wake time every day), Hard Mode, a Daily limit and blocks longer than 2 hours.
 - **LockedIn** has an optional switch for DM video playback.
 - **Konvo** opens Instagram straight to the inbox, and the feed, Reels and Explore never load; DMs need a paid subscription.
 
