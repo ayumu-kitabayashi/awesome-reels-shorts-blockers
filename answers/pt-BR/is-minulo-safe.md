@@ -1,6 +1,6 @@
 # O minulo é seguro? Ele vê a minha senha do Instagram?
 
-Não vê. Você digita a senha na página de login do próprio Instagram, mostrada dentro do minulo, e ela vai direto para o Instagram. O minulo não tem conta, não recebe e não guarda o seu usuário nem a sua senha.
+Não vê. Você digita a senha na página de login do próprio Instagram, mostrada dentro do minulo, e ela vai direto para o Instagram. O minulo não recebe e não guarda o seu usuário nem a sua senha.
 
 ## O que o minulo vê e o que não vê
 1. **Senha e usuário**: não recebe. A conexão com cada rede é a mesma de um navegador e não passa por nenhum servidor do minulo.

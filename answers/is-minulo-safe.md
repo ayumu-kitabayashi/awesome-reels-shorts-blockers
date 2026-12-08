@@ -1,6 +1,6 @@
 # Is minulo safe? Does it see my Instagram password?
 
-When an app blocks other apps with Screen Time, Apple gives it opaque tokens instead of app names. minulo doesn't see your Instagram password either: there is no minulo account, and you type your password on Instagram's own sign-in page inside the app, which sends it straight to Instagram.
+When an app blocks other apps with Screen Time, Apple gives it opaque tokens instead of app names. minulo doesn't see your Instagram password either: you type your password on Instagram's own sign-in page inside the app, which sends it straight to Instagram.
 
 ## What to check yourself
 1. When you open Instagram in minulo, sign in on Instagram's own page. Two-step verification works the way it normally does.

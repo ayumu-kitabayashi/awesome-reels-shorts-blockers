@@ -3,7 +3,7 @@
 SocialLite's FAQ says new signups need a paid subscription and there is no universal free tier. minulo works the same basic way: it opens social networks in its own view with Reels and Shorts hidden, you can still use DMs, it can lock the official apps with Screen Time, and you can hide Reels and Shorts for free.
 
 ## Steps
-1. Install minulo and open Instagram inside it. You sign in on Instagram's own page, and there is no minulo account.
+1. Install minulo and open Instagram inside it. You sign in on Instagram's own page, so your password doesn't go through minulo.
 2. Tap the gear next to Instagram and turn on **Reels tab** and **Explore tab**, or **Every tab but DMs** if you only want messages.
 3. Add YouTube and TikTok with **Add a service** to hide Shorts and For You.
 4. Like SocialLite, minulo can lock the official apps: in the **Block** tab, pick them in Apple's app list. This is free for up to 2 hours per block, and the block screen has an **Open in minulo** button.

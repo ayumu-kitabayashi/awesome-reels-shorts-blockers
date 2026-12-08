@@ -3,7 +3,7 @@
 O Instagram não tem uma opção para desligar os Reels em contas de adulto, e o Tempo de Uso do iPhone bloqueia o app inteiro, com o Direct junto. No minulo, você abre o Instagram sem a aba Reels e continua usando o Direct e os grupos. Você pode esconder os Reels de graça, e o minulo Pro é uma assinatura opcional.
 
 ## Como fazer
-1. Instale o minulo pela App Store. Não precisa criar conta.
+1. Instale o minulo pela App Store.
 2. Abra o Instagram dentro do minulo e faça login na própria página do Instagram.
 3. Toque na engrenagem ao lado do Instagram e ative Aba Reels. Se quiser, ative também Aba Explorar, que é uma opção separada desde a versão 1.0.19.
 4. Opcional: na aba Bloquear, bloqueie o app oficial do Instagram com o Tempo de Uso. Esse bloqueio é grátis por até 2 horas de cada vez. Ao tocar no ícone de sempre, aparece uma tela com o botão Abrir no minulo.
