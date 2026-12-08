@@ -12,7 +12,7 @@ Einen Modus nur für Stories haben wir in der Instagram-Hilfe nicht gefunden, un
 
 ## Grenzen
 - In minulo kannst du Stories ansehen, aber keine posten. Sprachnachrichten und Anrufe gehen auch nicht, weil die Website von Instagram sie nicht hat.
-- Auf dem iPhone kommen die Benachrichtigungen der offiziellen App nicht an, solange minulo sie sperrt. Pro-Nutzer können DM-Benachrichtigungen (Beta) einschalten, dann kommen Benachrichtigungen zu Instagram-DMs auch an, während Instagram gesperrt ist, außer im Schlafmodus, während der „Arbeitszeit“ oder nach Erreichen des Tageslimits. Unter Android blendet minulo seinen eigenen Bildschirm nur über einer gesperrten App ein, wenn du sie öffnest, deshalb kommen ihre Mitteilungen weiterhin an.
+- Auf dem iPhone kommen die Benachrichtigungen der offiziellen App nicht an, solange minulo sie sperrt. Pro-Nutzer können DM-Benachrichtigungen (Beta) einschalten, dann kommen Benachrichtigungen zu Instagram-DMs auch an, während Instagram gesperrt ist, außer im Schlafmodus, während des Zeitfensters oder nach Erreichen des Tageslimits. Unter Android blendet minulo seinen eigenen Bildschirm nur über einer gesperrten App ein, wenn du sie öffnest, deshalb kommen ihre Mitteilungen weiterhin an.
 - Die offizielle Instagram-App ändert sich nicht. minulo gibt es für iPhone und Android, dazu eine Mac-App für Safari und Chrome.
 
 Quelle: https://minulo.app/de/instagram-stories-only.html (geprüft am 2026-11-04)

@@ -22,10 +22,10 @@ O SocialLite (Block Reels & Shorts) esconde os feeds de vídeos curtos e o Explo
 
 ## Perguntas frequentes
 ### Eu recebo as notificações do Instagram no minulo?
-No iPhone, enquanto o minulo bloqueia o app oficial, as notificações desse app não chegam. Quem tem o Pro pode ativar as notificações de DM (beta), e aí as notificações do Direct continuam chegando com o Instagram bloqueado, exceto no Modo sono, no Horário de trabalho ou depois do Limite diário. Se você depende das notificações do Instagram e do Snapchat, o SocialLite atende melhor. No Android, as notificações de um app bloqueado continuam chegando.
+No iPhone, enquanto o minulo bloqueia o app oficial, as notificações desse app não chegam. Quem tem o Pro pode ativar as notificações de DM (beta), e aí as notificações do Direct continuam chegando com o Instagram bloqueado, exceto no Modo sono, no Bloqueio por horário ou depois do Limite diário. Se você depende das notificações do Instagram e do Snapchat, o SocialLite atende melhor. No Android, as notificações de um app bloqueado continuam chegando.
 
 ### O que é pago no minulo?
-Esconder Reels, Shorts e posts sugeridos não custa nada. O Pro, uma assinatura mensal ou anual, adiciona o Modo sono, o Horário de trabalho, o Modo Rígido e o Limite diário.
+Esconder Reels, Shorts e posts sugeridos não custa nada. O Pro, uma assinatura mensal ou anual, adiciona o Modo sono, o Bloqueio por horário, o Modo Rígido e o Limite diário.
 
 Mais detalhes: [Alternativas ao SocialLite para iPhone](https://minulo.app/pt/sociallite-alternatives.html?ref=github-pt-sociallite-1116)
 

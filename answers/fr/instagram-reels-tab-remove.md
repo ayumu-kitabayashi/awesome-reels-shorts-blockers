@@ -13,7 +13,7 @@ Non : Instagram n'a annoncé aucun réglage qui retire ou masque l'onglet Reels,
 
 ## Limites
 - L'onglet Reels ne disparaît que dans minulo. Si vous ouvrez l'app officielle Instagram directement, il est toujours là.
-- Sur iPhone, tant que minulo verrouille l'app officielle, ses notifications n'arrivent pas. Les abonnés Pro peuvent activer les notifications de DM (bêta) pour continuer à recevoir les notifications des DM Instagram pendant qu'Instagram est bloqué, sauf en Mode sommeil, pendant les Heures de travail ou une fois la Limite quotidienne atteinte. Sur Android, minulo affiche seulement son propre écran par-dessus l'app bloquée quand vous l'ouvrez, donc ses notifications continuent d'arriver.
+- Sur iPhone, tant que minulo verrouille l'app officielle, ses notifications n'arrivent pas. Les abonnés Pro peuvent activer les notifications de DM (bêta) pour continuer à recevoir les notifications des DM Instagram pendant qu'Instagram est bloqué, sauf en Mode sommeil, pendant la Plage horaire ou une fois la Limite quotidienne atteinte. Sur Android, minulo affiche seulement son propre écran par-dessus l'app bloquée quand vous l'ouvrez, donc ses notifications continuent d'arriver.
 - minulo fonctionne sur iPhone et Android, et il existe aussi une app Mac (Safari et Chrome). Il n'y a pas de version iPad.
 
 Source : https://minulo.app/fr/instagram-reels-tab-remove.html (vérifié le 2026-11-04)
