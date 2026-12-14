@@ -7,7 +7,7 @@ O Repouso do Tempo de Uso bloqueia o Instagram, o YouTube e o TikTok num horári
 2. Crie um código do Tempo de Uso e ative Bloquear ao Repousar. Sem isso, aparece só um lembrete e o app abre do mesmo jeito.
 3. No minulo, toque na engrenagem ao lado do Instagram e ative Aba Reels. Na engrenagem do YouTube, ative Ocultar a seção de Shorts e Ocultar a aba Shorts. Você pode esconder os Reels e os Shorts de graça.
 4. Se você usa o Repouso, coloque o minulo em Ajustes > Tempo de Uso > Sempre Permitidos. Assim o Direct continua abrindo pelo minulo durante a noite.
-5. Em vez do Repouso, você pode bloquear os apps oficiais na aba Bloquear do minulo. Cada bloqueio grátis dura até 2 horas. Para bloquear sozinho toda noite, o Modo sono é do minulo Pro.
+5. Em vez do Repouso, você pode bloquear os apps oficiais na aba Bloquear do minulo. Cada bloqueio grátis dura até 2 horas. Para bloquear sozinho toda noite, o Modo sono é do minulo Pro, e nesse período os apps ficam travados dentro do minulo também, DMs incluídas.
 
 O minulo não muda os apps oficiais. Os Reels e os Shorts só somem quando você abre a rede dentro dele, por isso o bloqueio do app oficial faz diferença à noite.
 

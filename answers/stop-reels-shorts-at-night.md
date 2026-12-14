@@ -6,7 +6,7 @@ iPhone Screen Time Downtime with **Block at Downtime** locks whole apps at night
 1. Built in: go to Settings, Screen Time, Downtime, choose Scheduled and set times such as 11 PM to 7 AM. Set a Screen Time passcode and turn on **Block at Downtime**. On iOS 27 this is called Screen Time Schedule.
 2. To keep DMs, add minulo to **Always Allowed** (Settings, Screen Time, Always Allowed).
 3. In minulo, add Instagram and YouTube and hide Reels and Shorts from the gear next to each. This is free.
-4. Or skip Downtime: lock the official apps in minulo's **Block** tab when you go to bed, free for up to 2 hours per block. Sleep mode in Pro does this every night from your bedtime to your wake time.
+4. Or skip Downtime: lock the official apps in minulo's **Block** tab when you go to bed, free for up to 2 hours per block. Sleep mode in Pro does this every night from your bedtime to your wake time, and during it the apps stay closed inside minulo too, DMs included.
 
 ## Other options
 - **Sleep Focus** (Health, Browse, Sleep) filters notifications from wind down, but it doesn't block apps.
