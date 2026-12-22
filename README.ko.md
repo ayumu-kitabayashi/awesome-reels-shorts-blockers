@@ -11,8 +11,8 @@
 ## 목적별 추천 (2026-11-30 확인)
 "어떤 앱을 쓰면 돼?"에 대한 짧은 답을 목적마다 한 줄씩 모았습니다. 가격과 평가 수는 각 앱의 미국 App Store 페이지나 공식 웹사이트에서, 안드로이드 버전은 Google Play에서 모두 2026-11-30에 확인했습니다. 이 목록은 minulo 개발자가 관리하기 때문에 minulo도 다른 앱과 똑같이 한 줄만 넣었습니다.
 
-- **공식 인스타 앱 안에서 릴스를 막고 싶다면:** [Scroll Less](https://apps.apple.com/us/app/id6741134096) (아이폰). App Store 페이지에 진짜 Instagram, YouTube 앱 안에서 릴스와 쇼츠를 막는다고 나와 있습니다. 버전 3.8.0, Premium $4.99 또는 연 $29.99이고, 같은 개발자의 안드로이드 버전은 찾지 못했습니다.
-- **살 것이 아예 없는 앱:** [StillTabs](https://apps.apple.com/us/app/id6761367777)와 [Nope](https://apps.apple.com/us/app/id6768192042) (아이폰). 두 앱 모두 App Store 페이지에 앱 내 구입이 없고, Nope 설명에는 구독도 앱 내 구입도 없다고 적혀 있습니다. StillTabs는 SNS 5개를 지원하고 TikTok은 없습니다.
+- **공식 인스타 앱 안에서 릴스를 막고 싶다면:** [Scroll Less](https://apps.apple.com/us/app/id6741134096) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.feed.freed)). App Store 페이지에 진짜 Instagram, YouTube 앱 안에서 릴스와 쇼츠를 막는다고 나와 있습니다. 버전 3.8.0, Premium $4.99 또는 연 $29.99입니다. 안드로이드 버전은 2026-12-22에 확인했습니다.
+- **살 것이 아예 없는 앱:** [StillTabs](https://apps.apple.com/us/app/id6761367777)와 [Nope](https://apps.apple.com/us/app/id6768192042) (아이폰, Nope는 [안드로이드](https://play.google.com/store/apps/details?id=com.adrienblanc.nope)도 있음). 두 앱 모두 App Store 페이지에 앱 내 구입이 없고, Nope 설명에는 구독도 앱 내 구입도 없다고 적혀 있습니다. StillTabs는 SNS 5개를 지원하고 TikTok은 없습니다.
 - **DM은 두고 릴스와 쇼츠만, TikTok까지 여러 SNS에서 숨기고 싶다면:** [minulo](https://apps.apple.com/us/app/id6809352229) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=app.feedminus)). SNS 10개를 지원하고, 아이폰에서는 스크린 타임으로 공식 앱을 잠글 수 있습니다. Pro는 아이폰 기준 미국에서 월 $9.99 또는 연 $39.99입니다. 나온 지 얼마 안 된 앱이라 미국 평가는 13개(4.7)입니다. 이 목록을 만든 사람이 개발합니다.
 - **릴스를 숨기는 앱 중 평가가 가장 많은 앱:** [SocialLite](https://apps.apple.com/us/app/id6757661674) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.sociallite.android)). 미국 평가 19,412개(4.7). 새로 쓰는 사람은 구독이 필요하고, 가격 페이지에는 월 $9.99 또는 연 $29.99로 나와 있습니다.
 - **차단 기능은 전부 무료, 유료는 꾸미기뿐:** [Fluid Friction](https://apps.apple.com/us/app/id6782510849) (아이폰, [안드로이드](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)). Fluid Pro(월 $4.99 또는 연 $39.99)는 테마와 다크 모드를 더합니다. 2.2 버전(2026-11-29)부터는 걸음 수나 팔굽혀펴기로 잠금을 풀 수 있습니다.
@@ -22,7 +22,7 @@
 
 <a id="quick-answers"></a>
 ## 자주 묻는 질문
-- **인스타 릴스만 차단하고 DM은 쓸 수 있는 무료 아이폰 앱은? (유튜브 쇼츠도)** Nope은 완전 무료이고(구독이나 앱 내 구입 없음), 2.2.0 버전부터 아이폰에서 인스타그램과 유튜브를 자체 앱 안에서 엽니다(Safari 확장 프로그램은 원하면 함께 쓸 수 있음). Stillfeed, Reelmute, Awhile도 자체 앱 안에서 릴스를 무료로 숨기고 DM은 평소처럼 쓸 수 있습니다. minulo는 아이폰에서 스크린 타임으로 공식 앱을 잠그고, 'minulo에서 열기'를 누르면 릴스와 쇼츠 없이 열립니다(릴스와 쇼츠는 무료로 숨길 수 있고, DM은 평소처럼 쓸 수 있음). TikTok을 포함한 10개 SNS를 지원하고 아이폰과 안드로이드에서 쓸 수 있습니다(Safari와 Chrome에서 쓸 수 있는 Mac 버전도 있음). FeedOff와 StillTabs는 인앱 구입이 아예 없고(FeedOff는 6개 SNS, TikTok은 앱 전체 차단만 가능. StillTabs는 5개 SNS, TikTok 없음), Fluid Friction은 인스타그램 DMs Only까지 포함해 차단 기능이 모두 무료입니다(Pro는 테마와 다크 모드). Stillfeed는 1.2.6 버전부터 공식 앱 잠금도 무료입니다. 유튜브의 쇼츠 제한과 아이폰 스크린 타임은 기본 기능이라 무료지만 앞의 것은 쉽게 끌 수 있고 뒤의 것은 앱 전체를 막습니다. ([앱마다 무엇이 무료인지](https://minulo.app/ko/free-reels-blocker.html?ref=github-arsb-ko))
+- **인스타 릴스만 차단하고 DM은 쓸 수 있는 무료 아이폰 앱은? (유튜브 쇼츠도)** Nope은 완전 무료이고(구독이나 앱 내 구입 없음), 2.2.0 버전부터 아이폰에서 인스타그램과 유튜브를 자체 앱 안에서 엽니다(Safari 확장 프로그램은 원하면 함께 쓸 수 있음). Stillfeed, Reelmute, Awhile도 자체 앱 안에서 릴스를 무료로 숨기고 DM은 평소처럼 쓸 수 있습니다. minulo는 아이폰에서 스크린 타임으로 공식 앱을 잠그고, 'minulo에서 열기'를 누르면 릴스와 쇼츠 없이 열립니다(릴스와 쇼츠는 무료로 숨길 수 있고, DM은 평소처럼 쓸 수 있음). TikTok을 포함한 10개 SNS를 지원하고 아이폰과 안드로이드에서 쓸 수 있습니다(Safari와 Chrome에서 쓸 수 있는 Mac 버전도 있음). FeedOff와 StillTabs는 인앱 구입이 아예 없고(FeedOff는 7개 SNS, TikTok은 1.0.6 버전부터 지원하며 설정에서 켜야 함. StillTabs는 5개 SNS, TikTok 없음), Fluid Friction은 인스타그램 DMs Only까지 포함해 차단 기능이 모두 무료입니다(Pro는 테마와 다크 모드). Stillfeed는 1.2.6 버전부터 공식 앱 잠금도 무료입니다. 유튜브의 쇼츠 제한과 아이폰 스크린 타임은 기본 기능이라 무료지만 앞의 것은 쉽게 끌 수 있고 뒤의 것은 앱 전체를 막습니다. ([앱마다 무엇이 무료인지](https://minulo.app/ko/free-reels-blocker.html?ref=github-arsb-ko))
 - **아이폰 유튜브 쇼츠만 없애고 일반 영상은 평소처럼 보는 방법은?** minulo를 쓰면 쇼츠 섹션과 쇼츠 탭을 무료로 숨길 수 있고, 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있어요(minulo 안에서 유튜브를 볼 때). 쇼츠 피드 제한을 0으로 정해도 성인 계정은 닫을 수 있고, 구독 채널과 받은 링크의 쇼츠는 남아요. Stillfeed, Reelmute, noShorts, Nope도 자체 앱 안에서 쇼츠 없는 유튜브를 열어 줘요. ([방법](https://minulo.app/ko/block-youtube-shorts.html?ref=github-arsb-ko))
 - **아이폰에서 인스타 DM만 쓰는 방법은?** 인스타그램 자체에는 메시지만 보는 모드가 없고, 아이폰 스크린 타임은 DM까지 포함해 앱 전체만 제한할 수 있습니다. minulo의 DM 외의 모든 탭 설정은 무료이며 DM(단톡 포함)과 알림 탭만 남깁니다. Fluid Friction의 DMs Only(인스타그램)와 LoomWeb의 "Limit to DMs only"도 무료이고, UNDOOMED, Stillfeed, Reelmute, Awhile, Intent에서는 메시지만 보는 화면이 유료입니다. ([방법](https://minulo.app/ko/instagram-dms-only.html?ref=github-arsb-ko), [DM만 쓰게 해 주는 무료 앱이 있을까?](https://minulo.app/ko/free-instagram-dms-only-app.html?ref=github-arsb-ko))
 - **SocialLite 대체 앱: 릴스·쇼츠는 숨기고 DM은 쓰는 아이폰 앱은?** minulo는 아이폰에서 스크린 타임으로 공식 앱을 잠그고, 'minulo에서 열기'를 누르면 릴스와 쇼츠 없이 열리며 DM은 평소처럼 쓸 수 있습니다. 10개 SNS(TikTok 포함)를 지원하고 아이폰과 안드로이드에서 쓸 수 있습니다(Safari와 Chrome에서 쓸 수 있는 Mac 버전도 있음). UNDOOMED, Awhile, LoomWeb은 자체 화면에서 릴스와 쇼츠를 숨긴 채 SNS를 열고 DM은 평소처럼 쓸 수 있습니다(Nope은 인스타그램과 유튜브를 자체 앱에서, ScrollGuard는 Safari 확장 프로그램으로 같은 일을 함). SocialLite는 평가가 훨씬 많고(미국 App Store 19,584개(2026-12-02 확인), 별점 4.7) 인스타그램과 Snapchat 푸시 알림이 오지만, 새로 쓰는 사람은 구독해야 합니다(요금 페이지 기준 미국에서 월 $9.99 또는 연 $29.99, App Store에는 월 $12.99 패밀리 요금제도 있음). ([비교](https://minulo.app/ko/sociallite-alternatives.html?ref=github-arsb-ko))
@@ -64,7 +64,7 @@
 ### SNS를 앱 안에서 열어 주는 앱
 | 앱 | 무료로 되는 것 | 돈이 드는 것 | 안드로이드 |
 |---|---|---|---|
-| FeedOff | 전부: 6개 SNS에서 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물 숨기기와 스크린 타임으로 다른 앱을 막는 Shield. 구독·앱 내 구입·광고 없음 † | 없음 | 확인 전 |
+| FeedOff | 전부: 7개 SNS에서 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물 숨기기와 스크린 타임으로 다른 앱을 막는 Shield. 구독·앱 내 구입·광고 없음 † | 없음 | 확인 전 |
 | StillTabs | 전부: 5개 SNS에서 필터 4단계(Off, Standard, Strict, Blackout)를 모두 쓸 수 있음. 앱 내 구입·계정·로그인 없음 † | 없음 | 찾지 못함 |
 | noShorts | 전부 (스토어 설명 기준, 구독이나 앱 내 구입 없음) | 없음 | 확인 전 |
 | Noreel | "무료, 구독 없음" (스토어 설명 기준) | 유료 항목 언급 없음 | 확인 전 |
@@ -89,12 +89,12 @@
 | Feather | 언급 없음. 모든 기능을 쓰려면 구독 필요 | 구독 (월, 6개월 또는 연) | 확인 전 |
 | Yava | 언급 없음. 기능을 쓰려면 구독 필요 | 구독 | 확인 전 |
 | StopScroll | 언급 없음 (무료 다운로드, 광고 있음) | StopScroll Premium ($7.99 또는 $29.99, 무료 체험 있음) | 확인 전 |
-| Scroll Less | 언급 없음 † | Premium $4.99, Premium Annual $29.99, Lifetime $14.99 또는 $49.99 | 찾지 못함 (Google Play의 Scrolless는 다른 개발자의 앱) |
+| Scroll Less | 언급 없음 † | Premium $4.99, Premium Annual $29.99, Lifetime $14.99 또는 $49.99 | 있음, [Google Play](https://play.google.com/store/apps/details?id=com.feed.freed) (2026-12-22 확인, Scrolless는 다른 앱) |
 | Sociano | 언급 없음 ("일부 기능은 Sociano Pro 필요") | Sociano Pro (주간 또는 월간 $9.99, 연간 $19.99 또는 $39.99) | 확인 전 |
 | FeedLite | 언급 없음 | 월 $9.99 또는 연 $39.99 (3일 무료 체험) | 확인 전 |
 | WallHabit | 언급 없음 (무료, 앱 내 구입 있음) | 앱 내 구입 | 확인 전 |
 | SocialRouter, LockedIn, Scrollout | 무료 다운로드. 유료 기능은 스토어 설명에 없음 | 언급 없음 | 확인 전 |
-| Nope | 전부 (구독이나 앱 내 구입 없음) | 없음 | 앱 없음. 웹사이트에 따르면 Firefox 확장 프로그램은 안드로이드용 Firefox에서도 쓸 수 있음 |
+| Nope | 전부 (구독이나 앱 내 구입 없음) | 없음 | 있음, [Google Play](https://play.google.com/store/apps/details?id=com.adrienblanc.nope) (2026-12-22 확인) |
 
 ### Safari 확장 프로그램
 | 앱 | 무료로 되는 것 | 돈이 드는 것 | 안드로이드 |
@@ -151,10 +151,10 @@
 - **[TheSNSisMine](https://apps.apple.com/us/app/id6765809922)**: Instagram, YouTube, Facebook, X 웹 버전용 브라우저 앱으로, 추천 게시물, 릴스, 쇼츠를 숨기고 피드를 팔로우한 사람만으로 채웁니다. 지원 SNS: Instagram, YouTube, Facebook, X. 가격: 구독 필요 (설명에 따르면 월 ¥200, 7일 무료 체험). DM: 언급 없음. 미국 App Store 평가 수: 0개.
 - **[Feather](https://apps.apple.com/us/app/id6787193472)**: SNS를 앱을 통해 열고 릴스, 쇼츠, 추천(For You), 탐색을 뺍니다. 지원 SNS: Instagram, YouTube, Snapchat, TikTok, Facebook, LinkedIn, X, Threads, Reddit. 가격: 모든 기능을 쓰려면 구독 필요 (월, 6개월, 연). DM: 쓸 수 있음 (메시지, 프로필, 검색은 남음). 미국 App Store 평가 수: 8개. 기타: 자녀 최대 5명까지 보호자 관리.
 - **[Yava](https://apps.apple.com/us/app/id6800918860)**: 친구와 메시지는 주고받으면서 릴스, 쇼츠, 페이스북 릴스와 Watch, 탐색 페이지, 자동재생을 막습니다 (어떻게 막는지는 설명에 자세히 없음). 지원 SNS: Instagram, YouTube, Facebook 등. 가격: 기능을 쓰려면 구독 필요. DM: 쓸 수 있음. 미국 App Store 평가 수: 8개.
-- **[FeedOff](https://apps.apple.com/us/app/id6815511380)**: 각 사이트를 자체 브라우저로 열고 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물, 광고, 자동재생을 숨깁니다. Shield 기능은 스크린 타임으로 TikTok을 포함한 공식 앱을 차단합니다. 지원 SNS: Instagram, YouTube, X, Reddit, LinkedIn, Facebook (6개, TikTok은 Shield로 앱 전체를 차단하는 것만 가능). 가격: 무료, 구독·앱 내 구입·광고 없음 (2026-11-10 확인). 무료로 되는 것: 전부. DM: 쓸 수 있음 (메시지만 보는 별도 모드는 설명에 없음). 미국 App Store 평가 수: 6개 (★4.3, 2026-11-10 확인). 기타: YouTube는 구독 화면으로 열림, 설명에 따르면 차단한 앱의 알림은 계속 옴.
+- **[FeedOff](https://apps.apple.com/us/app/id6815511380)**: 각 사이트를 자체 브라우저로 열고 릴스, 쇼츠, 탐색, 추천(For You), 추천 게시물, 광고, 자동재생을 숨깁니다. Shield 기능은 스크린 타임으로 TikTok을 포함한 공식 앱을 차단합니다. 지원 SNS: Instagram, YouTube, X, Reddit, LinkedIn, Facebook, TikTok (7개, TikTok은 1.0.6 버전부터 앱 안에서 열리며 처음에는 꺼져 있어 설정에서 켜야 함). 가격: 무료, 구독·앱 내 구입·광고 없음 (2026-11-10 확인). 무료로 되는 것: 전부. DM: 쓸 수 있음 (메시지만 보는 별도 모드는 설명에 없음). 미국 App Store 평가 수: 6개 (★4.3, 2026-11-10 확인). 기타: YouTube는 구독 화면으로 열림, 설명에 따르면 차단한 앱의 알림은 계속 옴.
 - **[Close](https://apps.apple.com/kr/app/id6817441004)** (한국): 릴스 탭과 탐색 탭이 없는 인스타그램입니다. DM, 스토리, 제한된 친구 피드는 남고, 스크린 타임으로 진짜 인스타그램 앱을 잠글 수 있습니다. 지원 SNS: Instagram. 가격: 모든 기능 무료, 원하면 후원 가능. DM: 쓸 수 있음. App Store 평가 수: 미국 스토어에는 없음, 한국 3개.
 - **[Less](https://apps.apple.com/kr/app/id6821322129)** (한국, 「Less: 릴스·쇼츠 차단」): 인스타그램과 유튜브에서 릴스와 쇼츠를 숨깁니다. DM, 친구 게시물, 긴 동영상은 남고, DM으로 받은 릴스는 그 한 개만 볼 수 있습니다. 스크린 타임으로 공식 앱을 잠그고 누르면 Less로 열리게 합니다. 지원 SNS: Instagram, YouTube. 가격: 무료 다운로드. Less Pro는 한국에서 주 ₩5,500, 월 ₩14,000, 연 ₩66,000, 평생 ₩149,000이며, 무엇이 무료인지는 설명에 나와 있지 않음. DM: 쓸 수 있음. App Store 평가 수: 미국 0개, 한국 24개 (★3.5, 2026-11-22 확인). 기타: 1.1.1 (2026-11-21)에서 데이터 절약, 유튜브 두 번 탭 건너뛰기(1~10초), 백그라운드 재생이 추가됨. 숨기기 설정을 끄는 버튼이 없음. 회원가입 없음. Scroll Less와는 다른 앱.
-- **[Nope](https://apps.apple.com/us/app/id6768192042)**: 아이폰과 아이패드에서 인스타그램과 유튜브를 자체 앱 안에서 엽니다(2.2.0 버전, 2026-11-18부터). 원하면 쓸 수 있는 Safari 확장 프로그램도 함께 있습니다. 지원 SNS: Instagram, YouTube. 가격: 완전 무료, 구독이나 앱 내 구입 없음. DM: 쓸 수 있음. 미국 App Store 평가 수: 19개 (★4.7, 2026-12-02 확인). 기타: 컴퓨터용 무료 Chrome 확장 프로그램도 있음. 안드로이드 버전은 없음.
+- **[Nope](https://apps.apple.com/us/app/id6768192042)**: 아이폰과 아이패드에서 인스타그램과 유튜브를 자체 앱 안에서 엽니다(2.2.0 버전, 2026-11-18부터). 원하면 쓸 수 있는 Safari 확장 프로그램도 함께 있습니다. 지원 SNS: Instagram, YouTube. 가격: 완전 무료, 구독이나 앱 내 구입 없음. DM: 쓸 수 있음. 미국 App Store 평가 수: 19개 (★4.7, 2026-12-02 확인). 기타: 컴퓨터용 무료 Chrome 확장 프로그램도 있음. [Google Play](https://play.google.com/store/apps/details?id=com.adrienblanc.nope)에도 있음.
 
 <a id="safari-extensions"></a>
 ## Safari 확장 프로그램
@@ -551,10 +551,10 @@ minulo.app의 짧은 페이지입니다. 각 플랫폼의 공식 도움말을 �
 아이폰에서 쇼츠, 릴스, DM에 대해 자주 받는 질문 15가지입니다. 모두 기본 설정으로 되는 것과 안 되는 것을 먼저 적었습니다. minulo는 이 목록의 관리자가 만든 앱이고, 다른 앱은 위 목록에 적은 그대로입니다.
 
 ### 아이폰에서 유튜브 쇼츠 끌 수 있어?
-아니요. 성인 계정에는 쇼츠를 끄는 스위치가 없고, Shorts 피드 제한을 0분으로 정하기(성인은 닫을 수 있음), Shorts 동영상 적게 표시, 시청 기록 끄기 정도만 할 수 있습니다. 아이폰 스크린 타임은 유튜브 앱 전체를 막습니다. minulo에서 쇼츠 섹션 숨기기와 쇼츠 탭 숨기기를 켜면 쇼츠는 사라지고 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있으며, 쇼츠는 무료로 숨길 수 있습니다(공식 유튜브 앱은 달라지지 않음). Nope, Stillfeed, Reelmute, noShorts도 자체 앱 안에서 쇼츠 없는 유튜브를 엽니다. ([되는 방법](https://minulo.app/ko/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq))
+아니요. 성인 계정에는 쇼츠를 끄는 스위치가 없고, Shorts 피드 제한을 0분으로 정하기(성인은 닫을 수 있음), Shorts 동영상 적게 표시, 시청 기록 끄기 정도만 할 수 있습니다. 아이폰 스크린 타임은 유튜브 앱 전체를 막습니다. minulo에서 쇼츠 스위치를 켜 두면(처음부터 켜져 있음) 쇼츠는 사라지고 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있으며, 쇼츠는 무료로 숨길 수 있습니다(공식 유튜브 앱은 달라지지 않음). Nope, Stillfeed, Reelmute, noShorts도 자체 앱 안에서 쇼츠 없는 유튜브를 엽니다. ([되는 방법](https://minulo.app/ko/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq))
 
 ### 유튜브 홈 쇼츠 섹션을 X로 숨기면 며칠 가?
-해외 기사에 따르면 약 30일이고(유튜브의 "Shelf will be hidden for 30 days" 메시지를 인용), YouTube 고객센터에는 X도 기간도 나와 있지 않으며 X가 안 보이는 계정도 있습니다. X로 숨겨도 쇼츠 탭, 검색, 구독, 채널 페이지에는 쇼츠가 남습니다. minulo에서 쇼츠 섹션 숨기기와 쇼츠 탭 숨기기를 켜면 직접 끌 때까지 쇼츠가 무료로 계속 숨겨집니다(minulo 안에서만). ([며칠 가는지](https://minulo.app/ko/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq))
+해외 기사에 따르면 약 30일이고(유튜브의 "Shelf will be hidden for 30 days" 메시지를 인용), YouTube 고객센터에는 X도 기간도 나와 있지 않으며 X가 안 보이는 계정도 있습니다. X로 숨겨도 쇼츠 탭, 검색, 구독, 채널 페이지에는 쇼츠가 남습니다. minulo의 쇼츠 스위치는 직접 끌 때까지 쇼츠 섹션과 쇼츠 탭을 무료로 계속 숨깁니다(minulo 안에서만). ([며칠 가는지](https://minulo.app/ko/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq))
 
 ### 인스타 앱을 지우고 Safari로 쓰면 DM과 릴스는 어떻게 돼?
 instagram.com에서도 DM은 쓸 수 있지만 릴스와 탐색 탭도 남아 있고, 앱 알림은 오지 않습니다. Safari 안에서 숨기려면 Nope(무료)나 ScrollGuard 같은 Safari 확장 프로그램이 필요합니다. minulo에서는 릴스, 탐색 탭, 추천 게시물을 무료로 숨길 수 있고, 'DM 외의 모든 탭'을 켜면 DM만 남으며, 공식 앱도 스크린 타임으로 한 번에 2시간까지 무료로 잠글 수 있습니다. ([Safari로 쓰면](https://minulo.app/ko/instagram-in-safari-instead-of-app.html?ref=github-arsb-faq))
@@ -575,7 +575,7 @@ instagram.com에서도 DM은 쓸 수 있지만 릴스와 탐색 탭도 남아 �
 틱톡의 Sleep hours는 알림만 꺼 줍니다. 스크린 타임에서 다운타임을 정하고 암호를 설정한 뒤 다운타임에 차단을 켜면 앱 전체가 막혀서 틱톡 메시지도 못 씁니다. minulo에서 틱톡을 열면 추천 피드를 무료로 숨기고 메시지는 평소처럼 쓸 수 있고, 공식 틱톡 앱도 한 번에 2시간까지 무료로 직접 잠글 수 있으며, 매일 밤 취침 시간부터 기상 시간까지 저절로 잠그는 수면 모드는 Pro입니다. ([방법](https://minulo.app/ko/stop-scrolling-tiktok-at-night.html?ref=github-arsb-faq))
 
 ### 아이폰에서 유튜브 쇼츠만 무료로 없애고 일반 영상은 보는 방법
-유튜브의 공식 방법은 Shorts 피드 제한을 0분으로 정하는 것이라 무료지만, 성인 계정은 제한을 닫고 계속 볼 수 있고 보도에 따르면 구독 피드와 링크로 연 쇼츠는 남습니다. minulo 안에서 유튜브를 열고 쇼츠 섹션 숨기기와 쇼츠 탭 숨기기를 켜면 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있고, 쇼츠는 무료로 숨길 수 있습니다. Stillfeed도 쇼츠를 무료로 숨기고, Nope는 자체 앱 안에서, ShortformBlock은 Safari에서 무료로 숨깁니다. ([방법](https://minulo.app/ko/free-youtube-shorts-blocker.html?ref=github-arsb-faq))
+유튜브의 공식 방법은 Shorts 피드 제한을 0분으로 정하는 것이라 무료지만, 성인 계정은 제한을 닫고 계속 볼 수 있고 보도에 따르면 구독 피드와 링크로 연 쇼츠는 남습니다. minulo 안에서 유튜브를 열고 쇼츠 스위치를 켜 두면(처음부터 켜져 있음) 일반 영상이나 검색, 구독은 평소처럼 쓸 수 있고, 쇼츠는 무료로 숨길 수 있습니다. Stillfeed도 쇼츠를 무료로 숨기고, Nope는 자체 앱 안에서, ShortformBlock은 Safari에서 무료로 숨깁니다. ([방법](https://minulo.app/ko/free-youtube-shorts-blocker.html?ref=github-arsb-faq))
 
 ### DM으로 받은 릴스를 릴스 피드에 안 빠지고 보는 방법
 인스타 앱에서 대화방의 릴스를 열면 릴스 화면에서 재생되고, 한 번 넘기면 그대로 피드가 이어집니다. 성인 계정에는 릴스 탭을 숨기는 설정이 없습니다. 아이폰에서 minulo로 인스타그램을 열면 DM으로 받은 릴스가 바로 열리고 그 한 편만 재생되며, 릴스 피드는 숨겨진 채로 있습니다. 릴스는 무료로 숨길 수 있습니다. NoReels는 받은 동영상은 평소처럼 재생된다고 적고 있고, LockedIn에는 DM 동영상 재생 스위치가 있습니다. ([방법](https://minulo.app/ko/instagram-reels-sent-in-dms.html?ref=github-arsb-faq))
@@ -584,7 +584,7 @@ instagram.com에서도 DM은 쓸 수 있지만 릴스와 탐색 탭도 남아 �
 인스타그램에는 성인 계정에서 릴스 탭을 숨기는 설정이 없고, 아이폰 스크린 타임으로 막으면 DM까지 막힙니다. minulo 안에서 인스타그램을 열면 릴스 탭, 피드 속 릴스, 탐색, 추천 게시물이 사라지고 DM이나 단톡은 평소처럼 쓸 수 있으며, 이 항목들은 구독 없이 무료로 숨길 수 있습니다. 유튜브 쇼츠와 틱톡까지 10개 SNS에서 같은 방식으로 숨기고, 공식 앱도 스크린 타임으로 한 번에 2시간까지 무료로 잠글 수 있습니다. Stillfeed, Reelmute, Awhile도 자체 앱에서 릴스를 무료로 숨기고, Nope는 살 것이 없습니다. ([무료로 되는 것](https://minulo.app/ko/free-reels-blocker.html?ref=github-arsb-faq))
 
 ### 아이폰 유튜브 쇼츠만 없애는 방법
-유튜브에는 쇼츠를 끄는 스위치가 없고, Shorts 피드 제한을 0분으로 정해도 YouTube 고객센터에 따르면 제한에 도달했을 때 Shorts 피드를 닫을지 제한을 무시할지 고르는 알림이 뜰 뿐이며, 보도에 따르면 구독 피드와 링크로 받은 쇼츠도 남습니다. minulo 안에서 유튜브를 열고 톱니바퀴에서 쇼츠 섹션 숨기기와 쇼츠 탭 숨기기를 켜면 쇼츠만 사라지고 일반 영상이나 검색, 구독, 나중에 볼 동영상은 평소처럼 쓸 수 있으며, 쇼츠는 무료로 숨길 수 있습니다(정기 결제, 체험판, minulo 계정 모두 필요 없음). 쇼츠를 일반 플레이어로 열기도 켤 수 있습니다. 공식 YouTube 앱 자체는 바뀌지 않으니 유튜브는 minulo 안에서 봅니다. ([방법](https://minulo.app/ko/block-youtube-shorts.html?ref=github-arsb-faq))
+유튜브에는 쇼츠를 끄는 스위치가 없고, Shorts 피드 제한을 0분으로 정해도 YouTube 고객센터에 따르면 제한에 도달했을 때 Shorts 피드를 닫을지 제한을 무시할지 고르는 알림이 뜰 뿐이며, 보도에 따르면 구독 피드와 링크로 받은 쇼츠도 남습니다. minulo 안에서 유튜브를 열고 톱니바퀴에서 쇼츠 스위치를 켜 두면(처음부터 켜져 있음) 쇼츠만 사라지고 일반 영상이나 검색, 구독, 나중에 볼 동영상은 평소처럼 쓸 수 있으며, 쇼츠는 무료로 숨길 수 있습니다(정기 결제, 체험판, minulo 계정 모두 필요 없음). 쇼츠 링크도 같은 스위치로 일반 플레이어에서 열립니다. 공식 YouTube 앱 자체는 바뀌지 않으니 유튜브는 minulo 안에서 봅니다. ([방법](https://minulo.app/ko/block-youtube-shorts.html?ref=github-arsb-faq))
 
 ### 인스타 DM만 쓰는 방법 아이폰
 인스타그램에는 메시지만 보는 모드가 없고, 아이폰 스크린 타임은 DM까지 포함해 앱 전체만 제한할 수 있습니다. minulo에서 인스타그램 옆 톱니바퀴를 누르고 DM 외의 모든 탭을 켜면 릴스, 탐색, 홈 피드, 추천 게시물이 사라지고 DM과 단톡, 알림 탭만 남으며, 이 설정은 무료입니다. 1.0.19부터는 릴스 탭과 탐색 탭을 따로 숨길 수 있고, 탐색을 숨겨도 돋보기로 사람과 계정은 찾을 수 있습니다. 음성 메시지, 통화, 스토리 올리기는 인스타그램 웹에 없어서 minulo에서는 할 수 없습니다. Fluid Friction의 DMs Only(인스타그램)와 LoomWeb의 "Limit to DMs only"도 무료이고, UNDOOMED, Stillfeed, Reelmute, Awhile, Intent에서는 메시지만 보는 화면이 유료입니다. ([방법](https://minulo.app/ko/instagram-dms-only.html?ref=github-arsb-faq))

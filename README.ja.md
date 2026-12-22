@@ -10,8 +10,8 @@
 ## 目的別のおすすめ（2026-11-30 確認）
 「どのアプリを使えばいい？」への短い答えを、目的ごとに1行ずつまとめました。料金と評価数は各アプリの米国 App Store のページか公式サイト、Android の有無は Google Play で、すべて 2026-11-30 に確かめたものです。この一覧は minulo の開発者が管理しているので、minulo もほかのアプリと同じく1行だけにしています。
 
-- **公式のインスタアプリの中でリールを止めたい：** [Scroll Less](https://apps.apple.com/us/app/id6741134096)（iPhone）。App Store のページには、本物の Instagram と YouTube のアプリの中でリールとショートを止めると書かれています。版は 3.8.0、Premium は $4.99 か年 $29.99。同じ開発者の Android 版は見つかりませんでした。
-- **課金がまったくないもの：** [StillTabs](https://apps.apple.com/us/app/id6761367777) と [Nope](https://apps.apple.com/us/app/id6768192042)（iPhone）。どちらの App Store ページにもアプリ内課金の一覧がなく、Nope の説明文にはサブスクもアプリ内課金もないと書かれています。StillTabs は5つの SNS に対応していて、TikTok は入っていません。
+- **公式のインスタアプリの中でリールを止めたい：** [Scroll Less](https://apps.apple.com/us/app/id6741134096)（iPhone・[Android](https://play.google.com/store/apps/details?id=com.feed.freed)）。App Store のページには、本物の Instagram と YouTube のアプリの中でリールとショートを止めると書かれています。版は 3.8.0、Premium は $4.99 か年 $29.99。Android 版は 2026-12-22 に確認しました。
+- **課金がまったくないもの：** [StillTabs](https://apps.apple.com/us/app/id6761367777) と [Nope](https://apps.apple.com/us/app/id6768192042)（iPhone。Nope は [Android 版](https://play.google.com/store/apps/details?id=com.adrienblanc.nope)もあります）。どちらの App Store ページにもアプリ内課金の一覧がなく、Nope の説明文にはサブスクもアプリ内課金もないと書かれています。StillTabs は5つの SNS に対応していて、TikTok は入っていません。
 - **DM は残して、リールとショートだけを TikTok も含めた多くの SNS で消したい：** [minulo](https://apps.apple.com/us/app/id6809352229)（iPhone、[Android](https://play.google.com/store/apps/details?id=app.feedminus)）。10の SNS に対応し、iPhone ではスクリーンタイムで公式アプリにロックをかけられます。Pro は iPhone の場合、米国で月 $9.99 か年 $39.99。新しいアプリで、米国の評価は13件（4.7）です。この一覧の作者が作っています。
 - **リールを消すアプリの中で評価がいちばん多い：** [SocialLite](https://apps.apple.com/us/app/id6757661674)（iPhone、[Android](https://play.google.com/store/apps/details?id=com.sociallite.android)）。米国の評価は19,412件（4.7）。新しく使う人はサブスクが必要で、料金のページでは月 $9.99 か年 $29.99 です。
 - **ブロックの機能は全部無料で、有料なのは見た目だけ：** [Fluid Friction](https://apps.apple.com/us/app/id6782510849)（iPhone、[Android](https://play.google.com/store/apps/details?id=com.mjengwa.fluidfriction)）。Fluid Pro（月 $4.99 か年 $39.99）で増えるのはテーマとダークモードです。2.2（2026-11-29）からは、歩いた歩数や腕立て伏せでロックを外せます。
@@ -21,7 +21,7 @@
 
 <a id="quick-answers"></a>
 ## よくある質問
-- **インスタのリールだけ消して DM は使える、無料の iPhone アプリは？（YouTube のショートも）** Nope は完全に無料で（サブスクリプションもアプリ内課金もなし）、バージョン 2.2.0 からは iPhone でインスタと YouTube を自分のアプリの中で開けます（Safari 機能拡張も使えます）。Stillfeed、Reelmute、Awhile もアプリの中でリールを無料で消せて DM もいつもどおり使えます。minulo は、iPhone ではスクリーンタイムで公式アプリにロックをかけ、［minulo で開く］をタップするとリールやショートのない状態で開けます（リールやショートは無料で消せて、DM も使えます）。TikTok を含む 10 の SNS に対応した iPhone と Android のアプリで、Safari と Chrome で使える Mac 版もあります。FeedOff と StillTabs には買うものがまったくなく（FeedOff は6つの SNS で、TikTok はアプリごと止めるだけ。StillTabs は5つの SNS で、TikTok はなし）、Fluid Friction はインスタの DMs Only も含めてブロックの機能がすべて無料です（Pro はテーマとダークモード）。Stillfeed はバージョン 1.2.6 から公式アプリのロックも無料です。YouTube のショートの上限とスクリーンタイムは無料でも、前者は大人ならすぐ閉じられ、後者は DM ごとアプリを止めます。（[それぞれ何が無料か](https://minulo.app/free-reels-blocker.html?ref=github-arsb-ja)）
+- **インスタのリールだけ消して DM は使える、無料の iPhone アプリは？（YouTube のショートも）** Nope は完全に無料で（サブスクリプションもアプリ内課金もなし）、バージョン 2.2.0 からは iPhone でインスタと YouTube を自分のアプリの中で開けます（Safari 機能拡張も使えます）。Stillfeed、Reelmute、Awhile もアプリの中でリールを無料で消せて DM もいつもどおり使えます。minulo は、iPhone ではスクリーンタイムで公式アプリにロックをかけ、［minulo で開く］をタップするとリールやショートのない状態で開けます（リールやショートは無料で消せて、DM も使えます）。TikTok を含む 10 の SNS に対応した iPhone と Android のアプリで、Safari と Chrome で使える Mac 版もあります。FeedOff と StillTabs には買うものがまったくなく（FeedOff は7つの SNS で、TikTok はバージョン 1.0.6 から対応し、設定でオンにすると使えます。StillTabs は5つの SNS で、TikTok はなし）、Fluid Friction はインスタの DMs Only も含めてブロックの機能がすべて無料です（Pro はテーマとダークモード）。Stillfeed はバージョン 1.2.6 から公式アプリのロックも無料です。YouTube のショートの上限とスクリーンタイムは無料でも、前者は大人ならすぐ閉じられ、後者は DM ごとアプリを止めます。（[それぞれ何が無料か](https://minulo.app/free-reels-blocker.html?ref=github-arsb-ja)）
 - **iPhone で YouTube のショートだけ消して、ふつうの動画は残すには？** minulo なら、ショートの棚とショートのタブを無料で消せて、ふつうの動画や検索、登録チャンネルはいつもどおり使えます（minulo の中で YouTube を見るとき）。YouTube のショートフィードの上限を 0 にしても、大人のアカウントなら閉じられ、登録チャンネルと送られたリンクのショートは残ります。Stillfeed、Reelmute、noShorts、Nope もアプリの中でショートのない YouTube を開けます。（[やり方](https://minulo.app/block-youtube-shorts.html?ref=github-arsb-ja)）
 - **インスタを DM だけで使う方法は？（iPhone）** インスタ自体には DM だけにするモードがなく、iPhone のスクリーンタイムは DM ごとアプリ全体を止めます。minulo の［DM以外のタブ］は無料で、DM（グループ DM も）とお知らせのタブだけが残ります。Fluid Friction の DMs Only（インスタ）と LoomWeb の「Limit to DMs only」も無料で、UNDOOMED、Stillfeed、Reelmute、Awhile、Intent ではメッセージだけの表示は有料です。（[やり方](https://minulo.app/instagram-dms-only.html?ref=github-arsb-ja)・[DM だけにできる無料アプリは？](https://minulo.app/free-instagram-dms-only-app.html?ref=github-arsb-ja)）
 - **SocialLite の代わりになるアプリは？（iPhone）** minulo は iPhone ではスクリーンタイムで公式アプリにロックをかけ、［minulo で開く］をタップするとリールやショートのない状態で開けて、DM も使えます。TikTok を含む 10 の SNS に対応した iPhone と Android のアプリで、Safari と Chrome で使える Mac 版もあります。UNDOOMED、Awhile、LoomWeb は SNS を自分のアプリの中で開き（Nope はインスタと YouTube を自分のアプリの中で、ScrollGuard は Safari 機能拡張で同じことをします）、リールとショートを消して DM も使えます。SocialLite は評価が 19,584件・★4.7（米国の App Store、2026-12-02 確認）と多く、インスタと Snapchat の通知も届きます。ただし新しく使う人はサブスクリプションが必要です（料金ページでは米国で月 $9.99 か年 $29.99。App Store には月 $12.99 の Family もあります）。（[比較](https://minulo.app/sociallite-alternatives.html?ref=github-arsb-ja)）
@@ -63,7 +63,7 @@
 ### SNS をアプリの中で開くアプリ
 | アプリ | 無料でできること | お金がかかること | Android |
 |---|---|---|---|
-| FeedOff | すべて：6つの SNS でリール・ショート・発見・おすすめ・おすすめ投稿を隠すこと、スクリーンタイムでほかのアプリを止める Shield。サブスクリプション・アプリ内課金・広告なし † | なし | 未確認 |
+| FeedOff | すべて：7つの SNS でリール・ショート・発見・おすすめ・おすすめ投稿を隠すこと、スクリーンタイムでほかのアプリを止める Shield。サブスクリプション・アプリ内課金・広告なし † | なし | 未確認 |
 | StillTabs | すべて：5つの SNS で4段階のフィルタ（Off・Standard・Strict・Blackout）が全部使える。アプリ内課金・アカウント・ログインなし † | なし | 見つからない |
 | noShorts | すべて（掲載ページより。サブスクリプションもアプリ内課金もなし） | なし | 未確認 |
 | Noreel | 「無料で使え、サブスクリプションなし」（掲載ページより） | 有料の記載なし | 未確認 |
@@ -88,12 +88,12 @@
 | Feather | 記載なし。すべて使うにはサブスクリプションが必要 | サブスクリプション（月・6か月・年） | 未確認 |
 | Yava | 記載なし。機能を使うにはサブスクリプションが必要 | サブスクリプション | 未確認 |
 | StopScroll | 記載なし（ダウンロード無料・広告あり） | StopScroll Premium（$7.99 か $29.99、無料体験あり） | 未確認 |
-| Scroll Less | 記載なし † | Premium $4.99、Premium Annual $29.99、Lifetime $14.99 か $49.99 | 見つからない（Google Play の Scrolless は別の開発者のアプリ） |
+| Scroll Less | 記載なし † | Premium $4.99、Premium Annual $29.99、Lifetime $14.99 か $49.99 | あり、[Google Play](https://play.google.com/store/apps/details?id=com.feed.freed)（2026-12-22 確認。Scrolless は別のアプリ） |
 | Sociano | 記載なし（「一部の機能には Sociano Pro が必要」） | Sociano Pro（週か月 $9.99、年 $19.99 か $39.99） | 未確認 |
 | FeedLite | 記載なし | 月 $9.99 か年 $39.99（3日間の無料体験） | 未確認 |
 | WallHabit | 記載なし（無料・アプリ内課金あり） | アプリ内課金 | 未確認 |
 | SocialRouter、LockedIn、Scrollout | ダウンロード無料。有料の機能は掲載ページに書かれていない | 記載なし | 未確認 |
-| Nope | すべて（サブスクリプションもアプリ内課金もなし） | なし | アプリはなし。公式サイトによると、Firefox の拡張機能は Android の Firefox でも使える |
+| Nope | すべて（サブスクリプションもアプリ内課金もなし） | なし | あり、[Google Play](https://play.google.com/store/apps/details?id=com.adrienblanc.nope)（2026-12-22 確認） |
 
 ### Safari 機能拡張
 | アプリ | 無料でできること | お金がかかること | Android |
@@ -150,10 +150,10 @@
 - **[TheSNSisMine](https://apps.apple.com/us/app/id6765809922)**：Instagram、YouTube、Facebook、X のウェブ版を見るブラウザアプリで、おすすめ投稿・リール・ショートを隠し、フィードをフォローしている人だけにする。対応SNS：Instagram、YouTube、Facebook、X。料金：サブスクリプションが必要（説明文では月 ¥200、7日間の無料体験）。DM：記載なし。米国 App Store の評価数：0。
 - **[Feather](https://apps.apple.com/us/app/id6787193472)**：SNS をアプリ経由で開き、リール・ショート・おすすめ・発見タブを取り除く。対応SNS：Instagram、YouTube、Snapchat、TikTok、Facebook、LinkedIn、X、Threads、Reddit。料金：すべて使うにはサブスクリプションが必要（月・6か月・年）。DM：使える（メッセージ・プロフィール・検索は残る）。米国 App Store の評価数：8。その他：子ども5人までの保護者向け設定。
 - **[Yava](https://apps.apple.com/us/app/id6800918860)**：リール、ショート、Facebook のリールと Watch、発見のページ、自動再生を止め、友だちとのメッセージは使える（止め方は説明文に書かれていない）。対応SNS：Instagram、YouTube、Facebook ほか。料金：機能を使うにはサブスクリプションが必要。DM：使える。米国 App Store の評価数：8。
-- **[FeedOff](https://apps.apple.com/us/app/id6815511380)**：各サイトをアプリ内のブラウザで開き、リール・ショート・発見・おすすめ・おすすめ投稿・広告・自動再生を隠す。Shield ではスクリーンタイムで TikTok を含む公式アプリをブロックできる。対応SNS：Instagram、YouTube、X、Reddit、LinkedIn、Facebook（6。TikTok は Shield でアプリごとブロックするだけ）。料金：無料。サブスクリプション・アプリ内課金・広告なし（2026-11-10 確認）。無料でできること：すべて。DM：使える（メッセージだけにする別のモードは書かれていない）。米国 App Store の評価数：6（★4.3、2026-11-10 確認）。その他：YouTube は登録チャンネルで開く。説明文によると、ブロックしたアプリの通知は届く。
+- **[FeedOff](https://apps.apple.com/us/app/id6815511380)**：各サイトをアプリ内のブラウザで開き、リール・ショート・発見・おすすめ・おすすめ投稿・広告・自動再生を隠す。Shield ではスクリーンタイムで TikTok を含む公式アプリをブロックできる。対応SNS：Instagram、YouTube、X、Reddit、LinkedIn、Facebook、TikTok（7。TikTok はバージョン 1.0.6 からアプリの中で開け、最初はオフで設定からオンにする）。料金：無料。サブスクリプション・アプリ内課金・広告なし（2026-11-10 確認）。無料でできること：すべて。DM：使える（メッセージだけにする別のモードは書かれていない）。米国 App Store の評価数：6（★4.3、2026-11-10 確認）。その他：YouTube は登録チャンネルで開く。説明文によると、ブロックしたアプリの通知は届く。
 - **[Close](https://apps.apple.com/kr/app/id6817441004)**（韓国）：リールと発見タブのない Instagram。DM、ストーリーズ、友だちの投稿に絞ったフィードは残り、スクリーンタイムで本物の Instagram アプリにロックをかけられる。対応SNS：Instagram。料金：すべての機能が無料。任意のチップあり。DM：使える。App Store の評価数：米国のストアにはなし。韓国で3。
 - **[Less](https://apps.apple.com/kr/app/id6821322129)**（韓国）：Instagram と YouTube のリールとショートを隠す。DM、友だちの投稿、長い動画は残り、スクリーンタイムで公式アプリをロックして Less に回す。対応SNS：Instagram、YouTube。料金：ダウンロードは無料。Less Pro は週・月・年・買い切り（韓国は週 ₩5,500 から）で、どこまで無料かは説明に書かれていない。DM：使える。App Store の評価数：米国で0。韓国で24（★3.5、2026-11-22 確認）。その他：版は 1.1.1（2026-11-21）。Scroll Less とは別のアプリ。
-- **[Nope](https://apps.apple.com/us/app/id6768192042)**：iPhone と iPad で、インスタと YouTube を自分のアプリの中で開く（バージョン 2.2.0、2026-11-18 から）。使うかを選べる Safari 機能拡張も付いている。対応SNS：Instagram、YouTube。料金：完全無料。サブスクリプションもアプリ内課金もなし。DM：使える。米国 App Store の評価数：19（★4.7、2026-12-02 確認）。その他：パソコン用の無料の Chrome 拡張あり。Android 版はない。
+- **[Nope](https://apps.apple.com/us/app/id6768192042)**：iPhone と iPad で、インスタと YouTube を自分のアプリの中で開く（バージョン 2.2.0、2026-11-18 から）。使うかを選べる Safari 機能拡張も付いている。対応SNS：Instagram、YouTube。料金：完全無料。サブスクリプションもアプリ内課金もなし。DM：使える。米国 App Store の評価数：19（★4.7、2026-12-02 確認）。その他：パソコン用の無料の Chrome 拡張あり。[Google Play](https://play.google.com/store/apps/details?id=com.adrienblanc.nope) にもある。
 
 <a id="safari-extensions"></a>
 ## Safari 機能拡張
@@ -563,10 +563,10 @@ minulo の開発者が書いたもので、どれも最初にアプリなしで�
 iPhone のショート・リール・DM についてよく聞かれる15の質問です。どれも先に公式の設定でできること・できないことを書いています。minulo はこの一覧の管理者が作っているアプリで、ほかのアプリは上の一覧に書いたとおりです。
 
 ### iPhone で YouTube のショートはオフにできる？
-できません。大人のアカウントでショートを切るスイッチはなく、できるのはショート フィードの上限を0分にする（大人は閉じられます）、［ショート動画の表示を減らす］を選ぶ、再生履歴をオフにする、くらいです。iPhone のスクリーンタイムは YouTube アプリごと止めます。minulo で［ショートの棚を非表示］と［下のショートタブを非表示］をオンにすると、ショートは消えてふつうの動画・検索・登録チャンネルは残ります。ショートは無料で消せます（公式の YouTube アプリは変わりません）。Nope、Stillfeed、Reelmute、noShorts も自分のアプリの中でショートのない YouTube を開けます。（[できること](https://minulo.app/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq)）
+できません。大人のアカウントでショートを切るスイッチはなく、できるのはショート フィードの上限を0分にする（大人は閉じられます）、［ショート動画の表示を減らす］を選ぶ、再生履歴をオフにする、くらいです。iPhone のスクリーンタイムは YouTube アプリごと止めます。minulo で［ショート］のスイッチをオンにしておくと（最初からオンです）、ショートは消えてふつうの動画・検索・登録チャンネルは残ります。ショートは無料で消せます（公式の YouTube アプリは変わりません）。Nope、Stillfeed、Reelmute、noShorts も自分のアプリの中でショートのない YouTube を開けます。（[できること](https://minulo.app/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq)）
 
 ### YouTube ホームのショートの棚を × で消すと何日消える？
-報道では約30日です（YouTube の「Shelf will be hidden for 30 days」という表示が伝えられています）。YouTube のヘルプには × のことも期間も書かれておらず、× が出ないアカウントもあります。棚を隠しても、ショートのタブ・検索・登録チャンネル・チャンネルのページには残ります。minulo の［ショートの棚を非表示］と［下のショートタブを非表示］は、設定を変えるまで無料で隠したままです（minulo の中だけ）。（[何日消えるか](https://minulo.app/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq)）
+報道では約30日です（YouTube の「Shelf will be hidden for 30 days」という表示が伝えられています）。YouTube のヘルプには × のことも期間も書かれておらず、× が出ないアカウントもあります。棚を隠しても、ショートのタブ・検索・登録チャンネル・チャンネルのページには残ります。minulo の［ショート］のスイッチは、オフにするまで棚もタブも無料で隠し続けます（minulo の中だけ）。（[何日消えるか](https://minulo.app/can-you-turn-off-youtube-shorts.html?ref=github-arsb-faq)）
 
 ### インスタのアプリを消して Safari で使うと、DM とリールはどうなる？
 instagram.com でも DM は使えますが、リールと発見も残り、アプリの通知は届かなくなります。Safari の中で消すには Nope（無料）や ScrollGuard のような Safari 機能拡張が要ります。minulo ならリール・発見・おすすめ投稿を無料で消せて、［DM以外のタブ］にすると DM だけが残り、公式アプリをスクリーンタイムで止めるのも1回2時間まで無料です。（[インスタを Safari で](https://minulo.app/instagram-in-safari-instead-of-app.html?ref=github-arsb-faq)）
@@ -587,13 +587,13 @@ instagram.com でも DM は使えますが、リールと発見も残り、ア�
 TikTok の［Sleep hours］は通知を止めるだけです。スクリーンタイムの休止時間でパスコードをかけてブロックすればアプリごと止まりますが、メッセージも使えなくなります。minulo で TikTok を開けば「おすすめ」を無料で消せるのでメッセージだけ使え、公式の TikTok アプリは手動なら1回2時間まで無料で止められ、毎晩寝る時刻から起きる時刻まで自動で止めるスリープモードは Pro です。（[やり方](https://minulo.app/stop-scrolling-tiktok-at-night.html?ref=github-arsb-faq)）
 
 ### iPhone で YouTube のショートを無料で消して、ふつうの動画は見る方法
-YouTube の公式の方法はショート フィードの上限を0分にすることで、無料ですが、大人のアカウントでは閉じて見続けられ、登録チャンネルと送られたリンクのショートは残ります。minulo の中で YouTube を開き［ショートの棚を非表示］と［下のショートタブを非表示］をオンにすると、ふつうの動画や検索、登録チャンネルはいつもどおり使えます。ショートは無料で消せます。Stillfeed もショートを無料で消せ、Nope は自分のアプリの中で、ShortformBlock は Safari の中で、どちらも無料で消します。（[やり方](https://minulo.app/block-youtube-shorts.html?ref=github-arsb-faq)）
+YouTube の公式の方法はショート フィードの上限を0分にすることで、無料ですが、大人のアカウントでは閉じて見続けられ、登録チャンネルと送られたリンクのショートは残ります。minulo の中で YouTube を開き［ショート］のスイッチをオンにしておくと（最初からオンです）、ふつうの動画や検索、登録チャンネルはいつもどおり使えます。ショートは無料で消せます。Stillfeed もショートを無料で消せ、Nope は自分のアプリの中で、ShortformBlock は Safari の中で、どちらも無料で消します。（[やり方](https://minulo.app/block-youtube-shorts.html?ref=github-arsb-faq)）
 
 ### DM で届いたリールを、リールのフィードにはまらずに見る方法
 インスタのアプリでチャットからリールを開くとリールの画面で再生され、1回スワイプすればそのままフィードが続きます。大人のアカウントでリールのタブを消す設定はありません。minulo なら、iPhone では DM で届いたリールはすぐ開いてその1本だけ再生され、リールのフィードは隠れたままです。リールは無料で消せます。NoReels は送られてきた動画は再生できると書いており、LockedIn には DM の動画再生のスイッチがあります。（[やり方](https://minulo.app/instagram-reels-sent-in-dms.html?ref=github-arsb-faq)）
 
 ### iPhoneでYouTubeのショートだけ消す方法
-YouTube にはショートを切るスイッチがなく、ショート フィードの上限を0分にしても、YouTube のヘルプによると上限に達したときにショート フィードを閉じるか上限を無視するかを選ぶ知らせが出るだけで、報道では登録チャンネルや送られたリンクのショートも残ります。minulo の中で YouTube を開き、歯車から［ショートの棚を非表示］と［下のショートタブを非表示］をオンにすると、消えるのはショートだけで、ふつうの動画や検索、登録チャンネルはいつもどおり使えます。ショートは無料で消せます（サブスクの登録はいりません）。［ショートを普通の再生画面で開く］もオンにできます。公式の YouTube アプリそのものは変わらないので、YouTube は minulo の中で見ます。 ([やり方](https://minulo.app/block-youtube-shorts.html?ref=github-arsb-faq))
+YouTube にはショートを切るスイッチがなく、ショート フィードの上限を0分にしても、YouTube のヘルプによると上限に達したときにショート フィードを閉じるか上限を無視するかを選ぶ知らせが出るだけで、報道では登録チャンネルや送られたリンクのショートも残ります。minulo の中で YouTube を開き、歯車から［ショート］がオンになっているか確かめると（最初からオンです）、消えるのはショートだけで、ふつうの動画や検索、登録チャンネルはいつもどおり使えます。ショートは無料で消せます（サブスクの登録はいりません）。ショートのリンクも、同じスイッチでふつうの再生画面で開きます。公式の YouTube アプリそのものは変わらないので、YouTube は minulo の中で見ます。 ([やり方](https://minulo.app/block-youtube-shorts.html?ref=github-arsb-faq))
 
 ### インスタをDMだけで使う方法 iPhone
 インスタには「DMだけ」のモードも、開いたときに DM から始める設定もなく、iPhone のスクリーンタイムで止めると DM も一緒に止まります。minulo の中でインスタを開いて［DM以外のタブ］をオンにすると、リール・発見・ホームのフィード・おすすめ投稿が消えて、DM（グループDMも）とお知らせのタブだけが残り、この設定は無料です。1.0.19 からはリールのタブと発見のタブを別々に消すこともでき、発見を消しても虫めがねから人やアカウントは探せます。Fluid Friction の DMs Only（インスタ）と LoomWeb の「Limit to DMs only」も無料で、UNDOOMED、Stillfeed、Reelmute、Awhile、Intent ではメッセージだけの表示は有料です。 ([やり方](https://minulo.app/instagram-dms-only.html?ref=github-arsb-faq))
