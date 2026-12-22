@@ -10,8 +10,8 @@ YouTube no tiene un ajuste que quite solo los Shorts: aunque pongas el límite d
 - Tiempo de uso del iPhone limita o bloquea toda la app de YouTube y no puede apuntar solo a los Shorts.
 
 ## Apps que lo hacen
-- **minulo**: toca Añadir un servicio en el inicio y elige YouTube; luego toca el engranaje junto a YouTube y activa Ocultar la sección de Shorts, Ocultar la pestaña Shorts y Abrir los enlaces de Shorts en el reproductor normal. Los vídeos normales, la búsqueda, las suscripciones y Ver más tarde siguen funcionando, y el ajuste se queda hasta que lo cambies. En la pestaña Bloquear puedes bloquear la app oficial de YouTube con Tiempo de uso, gratis hasta 2 horas por bloqueo: al tocar su icono, Abrir en minulo te lleva a YouTube sin Shorts.
-- **Stillfeed**, **Reelmute** y **noShorts** también abren YouTube sin Shorts dentro de su propia app, y **Nope** lo hace en Safari.
+- **minulo**: toca Añadir un servicio en el inicio y elige YouTube; luego toca el engranaje junto a YouTube y comprueba que Shorts esté activado (lo está de serie). Ese único interruptor oculta la sección y la pestaña de Shorts y abre los enlaces de Shorts en el reproductor normal. Los vídeos normales, la búsqueda, las suscripciones y Ver más tarde siguen funcionando, y el ajuste se queda hasta que lo cambies. En la pestaña Bloquear puedes bloquear la app oficial de YouTube con Tiempo de uso, gratis hasta 2 horas por bloqueo: al tocar su icono, Abrir en minulo te lleva a YouTube sin Shorts.
+- **Stillfeed**, **Reelmute**, **noShorts** y **Nope** también abren YouTube sin Shorts dentro de su propia app.
 
 ## Límites
 - Los Shorts solo se ocultan dentro de minulo; la app oficial de YouTube no cambia.
