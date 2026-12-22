@@ -6,15 +6,15 @@ Instagram has no setting that turns Reels off for adults, and iPhone Screen Time
 1. Install minulo from the App Store.
 2. Open Instagram inside minulo and log in on Instagram's own login page.
 3. Tap the gear next to Instagram and turn on **Reels tab** and **Explore tab**.
-4. Tap **Add a service**, pick YouTube, then turn on **Hide the Shorts shelf** and **Hide the Shorts tab**.
+4. Tap **Add a service**, pick YouTube, tap its gear and check that **Shorts** is on (it is by default).
 5. Optional: in the **Block** tab, lock the official Instagram and YouTube apps with Screen Time. This is free for up to 2 hours per block.
 
 ## What is free in each app
 - **minulo**: hiding Reels, Shorts, Explore and suggested posts on 10 networks, TikTok included, and locking the official apps for up to 2 hours per block. Sleep mode, Timed block, Hard Mode and a Daily limit are in the paid Pro.
-- **FeedOff**: everything, with no subscription or in-app purchases, on 6 networks. On TikTok it can only block the whole app.
+- **FeedOff**: everything, with no subscription or in-app purchases, on 7 networks. TikTok is included since version 1.0.6, and you turn it on in the settings.
 - **Fluid Friction**: its App Store page says every tool is free, including DMs Only for Instagram. Fluid Pro is for themes and extras such as dark mode.
 - **Stillfeed**: blocking Reels and Shorts, and locking the official apps since version 1.2.6. DMs Only is in Pro.
-- **Nope**: fully free, but it is a Safari extension, so it only works on instagram.com and youtube.com in Safari.
+- **Nope**: fully free. It opens Instagram and YouTube inside its own app and also has a Safari extension. It covers those two networks only.
 
 ## FAQ
 ### Does minulo change the official Instagram app?
