@@ -17,6 +17,6 @@
 - 自分で決めたパスコードは、眠いときでも自分で外せてしまいます。ほかの人に決めてもらうほうが続きます。
 - 医療的な助言ではありません。minulo は iPhone と Android で使え、Mac 版もあります。
 
-出典：https://minulo.app/stop-scrolling-tiktok-at-night.html（2026-11-04 確認）
+出典：https://minulo.app/stop-scrolling-tiktok-at-night.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

@@ -20,6 +20,6 @@ SocialLite と同じように、リールとショートを消した画面で SN
 - ほかのアプリについては、App Store の説明・更新履歴・評価数だけをもとに比べています。
 - minulo は2026年9月に出たばかりで、iPhone と Android で使えます（Mac 版もあります）。
 
-出典：https://minulo.app/sociallite-alternatives.html（2026-11-04 確認）
+出典：https://minulo.app/sociallite-alternatives.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

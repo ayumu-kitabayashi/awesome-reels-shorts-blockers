@@ -20,6 +20,6 @@ SocialLite は無料でダウンロードでき、アプリ内課金がありま
 - minulo でリールやショートが消えるのは minulo の中だけで、iPhone では公式アプリを止めている間はその通知が届きません。ただし Pro の方は、ベータ機能の DM の通知をオンにすると、Instagram を止めている間も Instagram の DM の通知だけは届きます（スリープモードの間と、時間指定の間、1日の上限に達した後は届きません）。Android では、止めたアプリの通知も届きます。
 - minulo では、ストーリーズの投稿・音声メッセージ・通話は使えません。minulo は iPhone と Android で使え、Mac 版もあります。
 
-出典：https://minulo.app/is-sociallite-free.html（2026-11-04 確認）
+出典：https://minulo.app/is-sociallite-free.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

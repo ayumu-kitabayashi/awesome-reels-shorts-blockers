@@ -18,6 +18,6 @@ YouTube のアプリにはショートだけを消す設定がなく、ショー
 - 公式の YouTube アプリの中からショートを消せるのは YouTube 自身だけです。iPhone では、あるアプリがほかのアプリの画面を書き換えられません。
 - minulo は iPhone と Android で使え、Mac 版もあります。
 
-出典：https://minulo.app/block-youtube-shorts.html（2026-11-04 確認）
+出典：https://minulo.app/block-youtube-shorts.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

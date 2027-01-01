@@ -18,6 +18,6 @@ YouTube にはショートをオフにするスイッチがないので、ショ
 - iPhone では、minulo が公式アプリを止めている間は、その通知は届かず、minulo が代わりに届けることもありません。Android では、止めたアプリを開いたときに minulo の画面が上に出るだけなので、そのアプリの通知は届きます。
 - minulo は iPhone と Android で使え、Mac 版（Safari と Chrome）もあります。iPad 版はありません。
 
-出典：https://minulo.app/free-youtube-shorts-blocker.html（2026-11-04 確認）
+出典：https://minulo.app/free-youtube-shorts-blocker.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

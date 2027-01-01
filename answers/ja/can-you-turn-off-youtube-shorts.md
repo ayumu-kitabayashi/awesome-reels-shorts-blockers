@@ -20,6 +20,6 @@ YouTube のアプリには、大人のアカウントでショートをオフに
 - iPhone では、minulo が公式アプリを止めている間は、YouTube の通知は届かず、minulo が代わりに届けることもありません。Android では、止めたアプリの通知も届きます。
 - minulo は iPhone と Android で使え、Mac 版（Safari と Chrome）もあります。iPad 版はありません。
 
-出典：https://minulo.app/can-you-turn-off-youtube-shorts.html（2026-11-04 確認）
+出典：https://minulo.app/can-you-turn-off-youtube-shorts.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

@@ -20,6 +20,6 @@
 - 無料のロックは1回2時間までで、スリープモード、2時間を超えるブロック、ハードモードは Pro です。
 - minulo は iPhone と Android で使え、Safari と Chrome で使える Mac 版もあります。
 
-出典：https://minulo.app/free-reels-blocker.html（2026-11-04 確認）
+出典：https://minulo.app/free-reels-blocker.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

@@ -18,6 +18,6 @@
 - 通知は公式アプリから届くので、iPhone では minulo が止めている間は届かず、minulo が代わりに届けることもありません。ただし Pro の方は、ベータ機能の DM の通知をオンにすると、Instagram を止めている間も Instagram の DM の通知だけは届きます（スリープモードの間と、時間指定の間、1日の上限に達した後は届きません）。Android では、止めたアプリの通知も届きます。
 - minulo は iPhone と Android で使え、Mac 版もあります。
 
-出典：https://minulo.app/instagram-open-straight-to-dms.html（2026-11-04 確認）
+出典：https://minulo.app/instagram-open-straight-to-dms.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。

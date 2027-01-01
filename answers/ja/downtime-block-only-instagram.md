@@ -17,6 +17,6 @@
 - iOS 27 で各アプリがどのカテゴリに入るかは確かめられませんでした。
 - LINE は例で、ほかのチャットアプリでも同じです。minulo は iPhone と Android で使え、Mac 版もあります。
 
-出典：https://minulo.app/downtime-block-instagram-keep-line.html（2026-11-04 確認）
+出典：https://minulo.app/downtime-block-instagram-keep-line.html （2026-11-04 確認）
 
 minulo の開発者が管理しています。
