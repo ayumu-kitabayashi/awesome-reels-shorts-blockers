@@ -8,9 +8,9 @@ Yes. minulo is the app for iPhone and Android that hides Reels, Shorts and sugge
 
 ## Apps that do it
 - **minulo**: you can hide Reels, Shorts and suggested posts on 10 networks and use the Every tab but DMs setting for free. Pro is $9.99 a month or $39.99 a year in the US.
-- **Nope** is fully free with no subscriptions or in-app purchases, but works only in Safari on instagram.com and youtube.com. **ShortformBlock** and **Still** are other free Safari extensions.
+- **Nope** is fully free with no subscriptions or in-app purchases. It opens Instagram and YouTube in its own app and also has a Safari extension. **ShortformBlock** and **Still** are free Safari extensions.
 - **Stillfeed**, **Reelmute** and **Awhile** hide Reels for free in their own app.
-- **noShorts**, **Dome**, **Noreel** and **Close** say they are free.
+- **Dome**, **Noreel** and **Close** say they are free. **noShorts** blocks short videos for free, and its optional Pro is a one-time $4.99.
 - One-time options: **UNDOOMED** Pro is $29.99 lifetime, **Reelmute** Premium has a lifetime purchase, and **No Reel For Instagram** costs $3.39. **SocialFocus** is a $4.99 paid app with an optional subscription.
 
 ## Limits

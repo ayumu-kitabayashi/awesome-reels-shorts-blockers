@@ -12,11 +12,11 @@ SocialLite's FAQ says new signups need a paid subscription and there is no unive
 - **UNDOOMED** opens each network's mobile site in a private browser. Many features are free, and Plus and Pro add more. It has no TikTok or Snapchat.
 - **LoomWeb** is a browser for social media with per-site settings, free with a Pro tier.
 - **Awhile** covers Instagram only. Filtering is free and Premium is paid.
-- **ScrollGuard** works as a Safari extension and in its own app, free with Premium features. **Nope** is a fully free Safari extension for instagram.com and youtube.com.
+- **ScrollGuard** works as a Safari extension and in its own app, free with Premium features. **Nope** is fully free and opens Instagram and YouTube in its own app, with an optional Safari extension.
 
 ## FAQ
 ### What does SocialLite do that minulo doesn't?
-SocialLite has far more ratings, and it sends push notifications for Instagram and Snapchat. minulo is new and has only a few US ratings so far.
+SocialLite has far more ratings, and it sends push notifications for Snapchat as well as Instagram. minulo has notifications for Instagram DMs only, as a beta for Pro users on iPhone. minulo is new and has only a few US ratings so far.
 
 ### Which networks does minulo cover?
 Ten: Instagram, YouTube, TikTok, X, Threads, Facebook, Pinterest, Reddit, LinkedIn and Snapchat.

@@ -11,7 +11,7 @@ O YouTube não tem um ajuste que tire só os Shorts: mesmo com o limite do feed 
 
 ## Apps que fazem isso
 - **minulo**: toque em Adicionar serviço na tela inicial e escolha o YouTube, depois toque na engrenagem ao lado do YouTube e ative Ocultar a seção de Shorts, Ocultar a aba Shorts e Abrir links de Shorts no player normal. Os vídeos normais, a busca, as inscrições e o Assistir mais tarde continuam funcionando, e o ajuste fica até você mudar. Na aba Bloquear, você pode bloquear o app oficial do YouTube com o Tempo de Uso, de graça por até 2 horas por bloqueio: ao tocar no ícone, Abrir no minulo leva você ao YouTube sem Shorts.
-- **Stillfeed**, **Reelmute** e **noShorts** também abrem o YouTube sem Shorts dentro do próprio app, e o **Nope** faz isso no Safari.
+- **Stillfeed**, **Reelmute**, **noShorts** e **Nope** também abrem o YouTube sem Shorts dentro do próprio app.
 
 ## Limites
 - Os Shorts só ficam escondidos dentro do minulo; o app oficial do YouTube em si não muda.

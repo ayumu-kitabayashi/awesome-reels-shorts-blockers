@@ -12,10 +12,11 @@ SocialLite と同じように、リールとショートを消した画面で SN
 - **UNDOOMED**：7つの SNS に対応し、TikTok と Snapchat はありません。多くの機能が無料で、Plus と Pro で増えます。
 - **Awhile**：Instagram だけ。リールは無料で隠せます。
 - **LoomWeb**：Instagram・YouTube・X・Facebook・Threads に対応し、無料で Pro もあります。
-- **ScrollGuard**・**Nope**：Safari の機能拡張で、効くのは Safari の中だけです。Nope は完全に無料です。
+- **ScrollGuard**：Safari の機能拡張に加えて、公式サイトによると、各 SNS を自分のアプリの中でも開けます。
+- **Nope**：インスタと YouTube を自分のアプリの中で開き、Safari の機能拡張も使えます。完全に無料です。
 
 ## 限界
-- SocialLite は評価の数がずっと多く（米国の App Store で21,395件・平均4.6、2027-01-01 確認）、minulo に無い Instagram と Snapchat のプッシュ通知があります。インスタの通知が欠かせないなら、SocialLite のほうが合っています。
+- SocialLite は評価の数がずっと多く（米国の App Store で21,395件・平均4.6、2027-01-01 確認）、Instagram と Snapchat のメッセージのプッシュ通知があります。minulo にも Instagram の DM の通知があり、iPhone の Pro で使えるベータ機能です。Snapchat の通知はありません。Snapchat の通知が欠かせないなら、SocialLite のほうが合っています。
 - minulo でリールとショートが消えるのは minulo の中だけです。
 - ほかのアプリについては、App Store の説明・更新履歴・評価数だけをもとに比べています。
 - minulo は2026年9月に出たばかりで、iPhone と Android で使えます（Mac 版もあります）。

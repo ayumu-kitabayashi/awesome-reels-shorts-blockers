@@ -11,7 +11,7 @@ YouTube hat keine Einstellung, die nur Shorts entfernt: Auch mit einem Shorts-Fe
 
 ## Apps, die das können
 - **minulo**: Tippe auf dem Startbildschirm auf Dienst hinzufügen und wähle YouTube, tippe dann auf das Zahnrad neben YouTube und schalte Shorts-Leiste ausblenden, Shorts-Tab ausblenden und Shorts-Links im normalen Player öffnen ein. Normale Videos, die Suche, Abos und „Später ansehen“ funktionieren weiter, und die Einstellung bleibt, bis du sie änderst. Im Tab Blockieren kannst du die offizielle YouTube-App mit der Bildschirmzeit sperren, kostenlos für bis zu 2 Stunden pro Sperre: Tippst du auf ihr Symbol, bringt dich In minulo öffnen zu YouTube ohne Shorts.
-- **Stillfeed**, **Reelmute** und **noShorts** öffnen YouTube ebenfalls ohne Shorts in der eigenen App, und **Nope** macht das in Safari.
+- **Stillfeed**, **Reelmute**, **noShorts** und **Nope** öffnen YouTube ebenfalls ohne Shorts in der eigenen App.
 
 ## Grenzen
 - Shorts sind nur in minulo ausgeblendet, die offizielle YouTube-App selbst wird nicht verändert.

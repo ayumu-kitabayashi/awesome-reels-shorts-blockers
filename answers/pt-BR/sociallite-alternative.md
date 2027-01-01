@@ -11,14 +11,14 @@ O SocialLite (Block Reels & Shorts) esconde os feeds de vídeos curtos e o Explo
 ## O que muda em relação ao SocialLite
 - O minulo cobre 10 redes, incluindo TikTok, Threads, Pinterest e LinkedIn. O FAQ do SocialLite diz que o TikTok ainda está em beta.
 - O minulo também tem app para Mac, que funciona no Safari e no Chrome.
-- O SocialLite tem muito mais avaliações e notificações push do Instagram e do Snapchat. O minulo foi lançado em setembro de 2026.
+- O SocialLite tem muito mais avaliações e notificações push do Instagram e do Snapchat. No minulo, só há notificações de DM do Instagram, em beta, para quem tem o Pro no iPhone. O minulo foi lançado em setembro de 2026.
 - O minulo não muda os apps oficiais. Os Reels só somem quando você abre a rede dentro dele. O minulo funciona no iPhone e no Android, e também tem app para Mac.
 
 ## Outras alternativas
 - **UNDOOMED**: abre o site de cada rede num navegador privado. Tem muitos recursos grátis, mas o modo só de mensagens é do Pro. Não funciona no TikTok nem no Snapchat.
 - **Awhile**: só para o Instagram. Filtrar é grátis.
 - **LoomWeb**: um navegador para redes sociais com ajustes por site. Grátis, com um plano Pro.
-- **Nope**: extensão do Safari para o instagram.com e o youtube.com, totalmente grátis.
+- **Nope**: abre o Instagram e o YouTube dentro do próprio app e também tem uma extensão do Safari. Totalmente grátis.
 
 ## Perguntas frequentes
 ### Eu recebo as notificações do Instagram no minulo?

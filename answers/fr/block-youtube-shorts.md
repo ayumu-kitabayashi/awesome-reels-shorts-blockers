@@ -11,7 +11,7 @@ YouTube n'a pas de réglage qui supprime seulement les Shorts : même avec une l
 
 ## Les applis qui le font
 - **minulo** : touchez Ajouter un service sur l'écran d'accueil et choisissez YouTube, puis touchez la roue dentée à côté de YouTube et activez Masquer la section Shorts, Masquer l'onglet Shorts et Ouvrir les liens Shorts dans le lecteur normal. Les vidéos normales, la recherche, les abonnements et À regarder plus tard continuent de fonctionner, et le réglage reste actif jusqu'à ce que vous le changiez. Dans l'onglet Blocage, vous pouvez verrouiller l'app YouTube officielle avec Temps d'écran, gratuitement jusqu'à 2 heures par blocage : en touchant son icône, Ouvrir dans minulo vous mène à YouTube sans les Shorts.
-- **Stillfeed**, **Reelmute** et **noShorts** ouvrent aussi YouTube sans les Shorts dans leur propre appli, et **Nope** le fait dans Safari.
+- **Stillfeed**, **Reelmute**, **noShorts** et **Nope** ouvrent aussi YouTube sans les Shorts dans leur propre appli.
 
 ## Limites
 - Les Shorts ne sont masqués que dans minulo : l'app YouTube officielle elle-même n'est pas modifiée.

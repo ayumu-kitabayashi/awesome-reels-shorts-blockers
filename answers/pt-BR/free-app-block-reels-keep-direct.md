@@ -11,7 +11,7 @@ O Instagram não tem uma opção para desligar os Reels em contas de adulto, e o
 No minulo, o que é grátis: esconder Reels, Shorts, Explorar e posts sugeridos nas 10 redes, e bloquear os apps oficiais por até 2 horas. O que é do Pro: Modo sono, Bloqueio por horário, Modo Rígido, Limite diário e bloqueios de mais de 2 horas.
 
 ## Outras opções
-- **Nope**: totalmente grátis, sem assinatura nem compras no app. É uma extensão do Safari, então só funciona no instagram.com aberto no Safari.
+- **Nope**: totalmente grátis, sem assinatura nem compras no app. Abre o Instagram e o YouTube dentro do próprio app e também tem uma extensão do Safari.
 - **StillTabs**: grátis e sem compras no app. Tira os Reels e o Explorar, e o Direct do Instagram continua. O TikTok não está na lista.
 - **Fluid Friction**: segundo a página da App Store, todas as ferramentas de bloqueio são grátis. Deixa a rolagem mais pesada e também pode esconder os Reels.
 - **Stillfeed** e **Reelmute**: dá para esconder os Reels de graça. O modo só DMs é pago nos dois.

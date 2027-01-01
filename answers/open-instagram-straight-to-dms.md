@@ -11,7 +11,7 @@ Instagram has no setting that makes the app open on your messages. minulo is the
 ## Apps that do it
 - **minulo**: Every tab but DMs hides Reels, Explore, the home feed and suggested posts; DMs and group chats work as normal. Pro ($9.99 a month or $39.99 a year in the US) adds Sleep mode (one bedtime and wake time every day), Hard Mode, a Daily limit and blocks longer than 2 hours.
 - **Konvo** opens Instagram straight to the inbox; DMs and group chats are free on iPhone; friends' Stories and message notifications are in Konvo Pro.
-- **UNDOOMED** (Messages Only mode), **LoomWeb** (DMs-only option), **Stillfeed** (DMs Only in Pro) and **Reelmute** (DMs-only in Premium) also have a messages view.
+- **UNDOOMED** (Messages Only in Pro), **LoomWeb** (DMs-only option), **Stillfeed** (DMs Only in Pro) and **Reelmute** (DMs-only in Premium) also have a messages view.
 
 ## Limits
 - minulo can't change the official Instagram app.

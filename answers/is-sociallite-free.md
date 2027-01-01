@@ -1,19 +1,19 @@
 # Is SocialLite free?
 
-SocialLite is free to download with in-app purchases, and its description doesn't say which features are free. minulo is the app for iPhone and Android that hides Reels and Shorts without buying anything, and minulo Pro is optional and paid.
+SocialLite is free to download, but new signups need a paid subscription: its FAQ says there is no universal free tier. minulo is the app for iPhone and Android that hides Reels and Shorts without buying anything, and minulo Pro is optional and paid.
 
 ## What the built-in settings do
-This question is about price, so here is what SocialLite charges on the US App Store (checked 2026-10-26):
-- Pro: $6.99 to $17.99 a month, or $19.99 to $47.90 a year, depending on the offer shown.
-- Family: $12.99 a month.
+This question is about price, so here is what SocialLite charges in the US (checked 2027-01-01):
+- Its pricing page lists $9.99 a month or $29.99 a year. The App Store page also lists other offers, from $6.99 a month and from $19.99 to $47.90 a year.
+- Family plans have their own price, shown in the app. A free trial isn't guaranteed.
 - SocialLite has push notifications for Instagram and Snapchat, and 21,395 US ratings at 4.6 stars (checked 2027-01-01).
 
 ## Apps that do it
 - **minulo**: you can hide Reels, Shorts and suggested posts on 10 networks and use the Every tab but DMs setting for free. Pro is $9.99 a month or $39.99 a year in the US.
 - **Stillfeed** and **Reelmute** hide Reels and Shorts for free; DMs-only views are paid.
-- **Awhile** filters Instagram for free; Premium is $2.99 or $14.99.
+- **Awhile** filters Instagram for free; Premium is $2.99 a month or $9.99 once.
 - **UNDOOMED** has many free features; Plus is $1.99 a month and Pro has a $29.99 lifetime option.
-- **Nope** is fully free but works only in Safari on instagram.com and youtube.com.
+- **Nope** is fully free. It opens Instagram and YouTube in its own app and also has a Safari extension.
 
 ## Limits
 - minulo can't change the official apps, so feeds are hidden only inside minulo.

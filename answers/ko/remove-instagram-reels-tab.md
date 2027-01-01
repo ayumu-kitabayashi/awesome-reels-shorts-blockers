@@ -19,7 +19,7 @@
 ## 다른 방법
 - **UNDOOMED**, **Awhile**, **SocialLite**: 자체 화면에서 릴스를 숨긴 채 인스타를 보여 주고, DM도 쓸 수 있다고 안내해요. Awhile은 인스타그램만 지원해요.
 - **LoomWeb**: 자체 화면에서 릴스를 숨긴 인스타를 보여 줘요.
-- **Nope**: Safari에서 instagram.com을 열 때 릴스를 숨겨요.
+- **Nope**: 자체 앱 안이나 Safari에서 instagram.com을 열 때 릴스를 숨겨요.
 
 ## 자주 묻는 질문
 ### 인스타 설정에서 릴스 탭을 끌 수 있나요?

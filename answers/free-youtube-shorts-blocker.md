@@ -10,8 +10,8 @@ YouTube's own free options either can be dismissed or block the whole app, so th
 ## Apps that do it
 - **minulo**: hides the Shorts shelf and Shorts tab and opens Shorts links in the normal player. Hiding stays on until you change it. Pro ($9.99 a month or $39.99 a year in the US) adds Sleep mode (one bedtime and wake time every day), Hard Mode, a Daily limit and blocks longer than 2 hours.
 - **Stillfeed** and **Reelmute** hide Shorts for free in their own app.
-- **noShorts** says it is free with no subscription or in-app purchases.
-- **Nope** and **ShortformBlock** are free Safari extensions for youtube.com.
+- **noShorts** hides Shorts for free in its own app. Its optional Pro is a one-time purchase, with no subscription.
+- **Nope** is fully free and opens YouTube without Shorts in its own app. **ShortformBlock** is a free Safari extension for youtube.com.
 
 ## Limits
 - minulo can't change the official YouTube app, so Shorts are hidden only inside minulo.

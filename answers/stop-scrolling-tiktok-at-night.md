@@ -10,7 +10,7 @@ TikTok's own night setting only mutes notifications, so the real stop is a lock:
 
 ## Apps that do it
 - **minulo**: hides For You, or keeps only messages with Every tab but DMs. You can lock the official app for free, up to 2 hours per block; Pro ($9.99 a month or $39.99 a year in the US) turns the lock on every night.
-- **Reelmute** and **noShorts** open TikTok with For You hidden; Reelmute has a sleep mode and noShorts has quiet hours.
+- **Reelmute** and **noShorts** open TikTok with For You hidden; Reelmute has a sleep mode and noShorts has quiet hours in its paid Pro.
 - **Curfew** and **Opal** lock chosen apps on a schedule, DMs included.
 
 ## Limits

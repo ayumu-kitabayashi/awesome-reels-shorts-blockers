@@ -17,7 +17,7 @@ Os Reels só ficam escondidos dentro do minulo. O app oficial do Instagram não 
 
 ## Outros apps que escondem os Reels
 - **UNDOOMED**, **Awhile**, **SocialLite** e **LoomWeb** mostram o Instagram na própria visualização sem os Reels, e as DMs continuam funcionando.
-- **Nope** faz o mesmo no instagram.com, dentro do Safari.
+- **Nope** faz o mesmo dentro do próprio app ou no instagram.com, no Safari.
 
 ## Perguntas frequentes
 ### Ativei no minulo e os Reels continuam no Instagram. Por quê?
