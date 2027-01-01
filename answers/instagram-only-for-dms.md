@@ -11,7 +11,7 @@ Instagram has no messages-only mode, and iPhone Screen Time limits the whole app
 ## Other options
 - **Fluid Friction** has a free DMs Only view for Instagram.
 - **UNDOOMED**, **Stillfeed** and **Reelmute** have a DMs-only view, but it is paid.
-- **Konvo** opens Instagram straight to the inbox, but needs a paid subscription to use DMs.
+- **Konvo** opens Instagram straight to the inbox. DMs and group chats are free on iPhone; friends' Stories and message notifications are in Konvo Pro.
 
 ## FAQ
 ### Do group chats work?

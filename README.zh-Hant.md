@@ -63,7 +63,7 @@
 | UNDOOMED | 「許多功能」（依商店說明，沒寫是哪些） † | Plus（每月 $1.99 或每年 $11.99）和 Pro（每月 $2.99、每年 $17.99 或終身 $29.99）；依官網，網頁上的 Messages Only 屬於 Pro |
 | Intent | 搜尋和限時瀏覽 † | Intent Pro（每月 $2.99 或每年 $19.99）：Messages、Notifications、Post 和 Profile |
 | SocialLite | 新使用者沒有：常見問題說新註冊需要付費訂閱，沒有人人都能用的免費方案；能不能免費試用要看資格 † | 訂閱（價格頁面為每月 $9.99 或每年 $29.99；App Store 另列出其他優惠和每月 $12.99 的家庭方案） |
-| Konvo | 私訊不免費：要在 App 裡用 Instagram 私訊需付費訂閱 † | 訂閱（週繳、月繳或年繳） |
+| Konvo | 在 iPhone 上，Instagram 私訊、群組聊天和訊息請求都免費，不需訂閱（依其 App Store 頁面，2027-01-01 查詢） | Konvo Pro（美國每月 $9.99，也有週繳和年繳）：朋友的限時動態、只有貼文的「追蹤中」動態、訊息通知、語音和視訊通話 |
 | Dull | 免費試用 7 天 | Dull Pro（每月 $3.99、每年 $29.99 或終身 $59.99） |
 | TheSNSisMine | 免費試用 7 天 | 訂閱（說明中寫每月 ¥200） |
 | snowscroll | 沒有：沒有免費版 | snowscroll Pro |
@@ -121,7 +121,7 @@
 - **[StillTabs](https://apps.apple.com/us/app/id6761367777)**：在自己的 App 內瀏覽器開啟各網站，並在手機上用 CSS 和 JavaScript 過濾頁面，分四種強度（Off、Standard、Strict、Blackout）；Blackout 會拿掉動態、限時動態和「探索」，保留搜尋、個人檔案和訊息。支援平台：YouTube、Instagram、Facebook、X（測試版）、Reddit（測試版）（5 個，沒有 TikTok）。價格：免費；沒有 App 內購買，不需帳號或登入（2026-11-10 查詢）。免費的部分：全部。保留私訊：是，依其官網。美國 App Store 評分數：數量太少，還沒顯示（2026-11-10 查詢）。其他：1.3 版（2026-10-15）；沒有提到用螢幕使用時間鎖住官方 App；只支援 iPhone。
 - **[Stillfeed](https://apps.apple.com/us/app/id6792934511)**：在內建瀏覽器中開啟 8 個社群，拿掉 Reels、「探索」和 Shorts，Instagram 會直接開在「追蹤中」動態。從 1.2.6 版（2026-11-09）起，也能免費用「螢幕使用時間」鎖住官方 App。支援平台：Instagram、YouTube、X、Reddit、Snapchat、LinkedIn、Facebook、TikTok（8 個；Facebook 在 1.2.4 版加入）。價格：Pro 為每週 $2.99、每月 $5.99 或每年 $39.99 至 $99.99。免費的部分：封鎖 Reels、「探索」和 Shorts，「追蹤中」動態，鎖住官方 App，以及家庭模式；Pro 加上封鎖限時動態和動態、只用私訊模式等。保留私訊：是。美國 App Store 評分數：2（★4.0，2026-11-22 查詢）。其他：每週封鎖統計；給青少年手機用的家庭模式；支援 iPhone、iPad 和 Mac。
 - **[Unfeed](https://apps.apple.com/us/app/id6814847686)**（「Unfeed: Block Reels & Shorts」，Greenbird Company Limited）：開啟 Instagram、TikTok、YouTube 和 X 時不顯示動態：封鎖 Reels、「探索」、「為你推薦」和 Shorts，訊息、搜尋、個人檔案和發文照常可用。支援平台：Instagram、TikTok、YouTube、X。價格：封鎖免費；Unfeed Pro（月付或年付，年付有 7 天免費試用）加上達到每日目標後關閉所有 App、排程、睡眠、用螢幕使用時間鎖住真正的 App、Hard Mode、只用私訊、隱藏廣告和建議貼文，以及多帳號。保留私訊：是。美國 App Store 評分數：0（2026-11-05 查詢）。其他：Focus now、開啟前的暫停和小工具免費。和另一個 App「Unfeed: Scroll Blocker」（id6788027178）不同，那個只能用螢幕使用時間封鎖整個 App。
-- **[Konvo](https://apps.apple.com/us/app/id6794756261)**：打開 Instagram 直接進收件匣；動態、Reels 和「探索」完全不會載入。支援平台：Instagram（只有訊息）。價格：要在 App 裡使用 Instagram 私訊，需付費訂閱。保留私訊：是。美國 App Store 評分數：1。其他：可以鎖住 Instagram App；每天兩次短暫通行。
+- **[Konvo](https://apps.apple.com/us/app/id6794756261)**：打開 Instagram 直接進收件匣，不會出現主頁動態、滑不完的 Reels 和「探索」。支援平台：Instagram（訊息；Pro 另有朋友的限時動態和只有貼文的「追蹤中」動態）。價格：免費下載；在 iPhone 上，私訊、群組聊天和訊息請求免費，不需訂閱；Konvo Pro（美國每月 $9.99，也有週繳和年繳）加上朋友的限時動態、只有貼文的「追蹤中」動態、訊息通知，以及語音和視訊通話。保留私訊：是（免費）。美國 App Store 評分數：6（★3.7，2027-01-01 查詢）。其他：用「螢幕使用時間」鎖住 Instagram App（設定時需要授權），可暫時解鎖；也有 [Google Play](https://play.google.com/store/apps/details?id=com.matthewchan.konvo) 版，但在那裡新用戶需要訂閱。
 - **[Scrollout](https://apps.apple.com/us/app/id6802054477)**：在支援的平台上隱藏 Reels、Shorts、建議內容和廣告。支援平台：YouTube 等（沒有完整清單）。價格：免費下載。保留私訊：是。美國 App Store 評分數：0。
 - **[Reelmute](https://apps.apple.com/us/app/id6808963180)**（在日本的名稱是「リールとショートを非表示」）：在 App 裡開啟社群，在頁面顯示前就隱藏 Reels、Shorts 和「為你推薦」；Premium 可以鎖住原本的 App。支援平台：Instagram、YouTube、TikTok、Facebook、Reddit、X。價格：隱藏功能免費；Premium 加上只用私訊、隱藏建議貼文和鎖住 App（3 天試用或終身）。保留私訊：是。美國 App Store 評分數：0。其他：小工具、睡眠模式、灰階。
 - **[Noreel](https://apps.apple.com/us/app/id6760568462)**：在你瀏覽動態、看限時動態、傳私訊和搜尋時拿掉 Reels。支援平台：未列出（「social media」）。價格：免費使用，沒有訂閱。保留私訊：是。美國 App Store 評分數：8。
@@ -164,7 +164,7 @@
 
 <a id="how-to-choose"></a>
 ## 怎麼選
-- **Instagram 只用來私訊和群組聊天？** 找有「只用私訊」／Messages Only 模式的 App。minulo、Fluid Friction 和 LoomWeb 免費；UNDOOMED、Stillfeed、Reelmute、Awhile、NoReels、Intent 和 Konvo 要付費；Sociano 和 ScrollGuard 沒有說明。
+- **Instagram 只用來私訊和群組聊天？** 找有「只用私訊」／Messages Only 模式的 App。minulo、Fluid Friction、LoomWeb 和 Konvo（iPhone）免費；UNDOOMED、Stillfeed、Reelmute、Awhile、NoReels 和 Intent 要付費；Sociano 和 ScrollGuard 沒有說明。
 - **也需要 TikTok 或 Snapchat？** 先看支援平台，不是每個 App 都支援。
 - **總是習慣性點開官方 App？** 選能用「螢幕使用時間」鎖住官方 App 的（SocialLite、minulo、Stillfeed、noShorts、snowscroll、Reelmute、Konvo）。
 - **想全部免費？** Nope 沒有任何要購買的項目，會在自家 App 裡開啟 Instagram 和 YouTube；ShortformBlock 和 Still 是免費的 Safari 延伸功能；noShorts、FeedOff、StillTabs、Dome、Noreel 和 Close 表示自己是免費的；Fluid Friction 的封鎖功能全部免費；minulo、Stillfeed、Reelmute、Unfeed、Awhile 和 NoReels 這些 App 的基本隱藏功能免費。每個 App 的情況請看[免費的部分](#whats-free)表格。各自哪些部分免費：[iPhone 上免費封鎖 IG Reels 和 YouTube Shorts 的 App（2026）](https://minulo.app/zh-Hant/free-reels-blocker.html?ref=github-arsb-zh-Hant)。

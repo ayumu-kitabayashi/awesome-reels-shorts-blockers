@@ -10,7 +10,7 @@ In the Instagram app you can't: a Reel opened from a chat plays in the Reels vie
 ## Apps that do it
 - **minulo**: with the Reels tab switch on, the Reels feed stays hidden. On iPhone, a Reel someone sends you in an Instagram DM opens right away, and only that one Reel plays. Pro ($9.99 a month or $39.99 a year in the US) adds Sleep mode (one bedtime and wake time every day), Hard Mode, a Daily limit and blocks longer than 2 hours.
 - **LockedIn** has an optional switch for DM video playback.
-- **Konvo** opens Instagram straight to the inbox, and the feed, Reels and Explore never load; DMs need a paid subscription.
+- **Konvo** opens Instagram straight to the inbox, without the main feed, the Reels feed or Explore. A Reel a friend sends opens from the chat, and DMs are free on iPhone.
 
 ## Limits
 - minulo can't change the official Instagram app, so a Reel opened there still leads into the feed.

@@ -82,7 +82,7 @@
 | UNDOOMED | "많은 기능" (스토어 설명 기준, 어떤 기능인지는 없음) † | Plus (월 $1.99 또는 연 $11.99)와 Pro (월 $2.99, 연 $17.99 또는 평생 $29.99). 웹사이트에 따르면 웹의 Messages Only는 Pro | 있음 ([Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)) |
 | Intent | 검색과 시간을 정해 둔 둘러보기 † | Intent Pro (월 $2.99 또는 연 $19.99): Messages, Notifications, Post, Profile | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.evergoods.intent)) |
 | SocialLite | 새로 쓰는 사람은 없음: FAQ에 따르면 새로 가입하려면 유료 구독이 필요하고 누구나 쓸 수 있는 무료 요금제는 없음. 무료 체험은 조건에 따라 다름 † | 구독 (요금 페이지 기준 월 $9.99 또는 연 $29.99. App Store에는 다른 할인과 월 $12.99 패밀리 요금제도 있음) | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.sociallite.android)) |
-| Konvo | DM은 없음: 앱에서 인스타그램 DM을 쓰려면 유료 구독이 필요 † | 구독 (주간, 월간 또는 연간) | 확인 전 |
+| Konvo | 아이폰에서는 인스타그램 DM, 단톡, 메시지 요청이 구독 없이 무료 (App Store 설명 기준, 2027-01-01 확인) | Konvo Pro (미국 기준 월 $9.99, 주간·연간 요금제도 있음): 친구 스토리, 게시물만 나오는 팔로잉 피드, 메시지 알림, 음성·영상 통화 | 있음 ([Google Play](https://play.google.com/store/apps/details?id=com.matthewchan.konvo)), 새로 쓰는 사람은 구독 필요 |
 | Dull | 7일 무료 체험 | Dull Pro (월 $3.99, 연 $29.99 또는 평생 $59.99) | 찾지 못함 |
 | TheSNSisMine | 7일 무료 체험 | 구독 (설명 기준 월 ¥200) | 확인 전 |
 | snowscroll | 없음: 무료 버전 없음 | snowscroll Pro | 확인 전 |
@@ -140,7 +140,7 @@
 - **[StillTabs](https://apps.apple.com/us/app/id6761367777)**: 각 사이트를 자체 앱 안 브라우저로 열고, 기기 안에서 CSS와 JavaScript로 페이지를 걸러 냅니다. 단계는 4개(Off, Standard, Strict, Blackout)이고, Blackout은 피드, 스토리, 탐색을 없애고 검색, 프로필, 메시지는 남깁니다. 지원 SNS: YouTube, Instagram, Facebook, X (베타), Reddit (베타) (5개, TikTok 없음). 가격: 무료, 앱 내 구입·계정·로그인 없음 (2026-11-10 확인). 무료로 되는 것: 전부. DM: 쓸 수 있음 (웹사이트 기준). 미국 App Store 평가 수: 표시될 만큼 많지 않음 (2026-11-10 확인). 기타: 1.3 버전 (2026-10-15), 스크린 타임으로 공식 앱을 잠그는 기능은 설명에 없음, 아이폰 전용.
 - **[Stillfeed](https://apps.apple.com/us/app/id6792934511)**: 8개 SNS를 내장 브라우저로 열고 릴스, 탐색, 쇼츠를 뺍니다. Instagram은 팔로잉 피드로 열립니다. 1.2.6 버전(2026-11-09)부터는 스크린 타임으로 공식 앱을 무료로 잠글 수도 있습니다. 지원 SNS: Instagram, YouTube, X, Reddit, Snapchat, LinkedIn, Facebook, TikTok (8개, Facebook은 1.2.4에서 추가). 가격: Pro는 주 $2.99, 월 $5.99, 연 $39.99~$99.99. 무료로 되는 것: 릴스·탐색·쇼츠 차단, 팔로잉 피드, 공식 앱 잠금, 패밀리 모드. Pro는 스토리·피드 차단, DM만 보기 등을 더합니다. DM: 쓸 수 있음. 미국 App Store 평가 수: 2개 (★4.0, 2026-11-22 확인). 기타: 주간 차단 통계, 10대 자녀 폰용 패밀리 모드, 아이폰, 아이패드, Mac.
 - **[Unfeed](https://apps.apple.com/us/app/id6814847686)** ("Unfeed: Block Reels & Shorts", Greenbird Company Limited): Instagram, TikTok, YouTube, X를 피드 없이 엽니다. 릴스, 탐색, 추천(For You), 쇼츠는 막히고 메시지나 검색, 프로필, 게시는 평소처럼 할 수 있습니다. 지원 SNS: Instagram, TikTok, YouTube, X. 가격: 차단은 무료, Unfeed Pro(월간 또는 연간, 연간은 7일 무료 체험)는 하루 목표에 도달하면 모든 앱을 닫는 기능, 일정, 수면, 스크린 타임으로 공식 앱 잠금, Hard Mode, DM만 보기, 광고·추천 게시물 숨기기, 여러 계정을 더합니다. DM: 쓸 수 있음. 미국 App Store 평가 수: 0개 (2026-11-05 확인). 기타: Focus now, 열기 전 잠깐 멈춤, 위젯은 무료. 스크린 타임으로 앱 전체만 막는 "Unfeed: Scroll Blocker"(id6788027178)와는 다른 앱입니다.
-- **[Konvo](https://apps.apple.com/us/app/id6794756261)**: 인스타그램을 바로 받은 메시지함으로 엽니다. 피드, 릴스, 탐색은 아예 불러오지 않습니다. 지원 SNS: Instagram (메시지만). 가격: 앱에서 인스타그램 DM을 쓰려면 유료 구독이 필요합니다. DM: 쓸 수 있음. 미국 App Store 평가 수: 1개. 기타: 인스타그램 앱 잠금 가능, 하루 두 번 짧은 이용권.
+- **[Konvo](https://apps.apple.com/us/app/id6794756261)**: 인스타그램을 바로 받은 메시지함으로 엽니다. 홈 피드, 끝없이 이어지는 릴스 피드, 탐색은 나오지 않습니다. 지원 SNS: Instagram (메시지. 친구 스토리와 게시물만 나오는 팔로잉 피드는 Pro). 가격: 다운로드 무료. 아이폰에서는 DM, 단톡, 메시지 요청을 구독 없이 무료로 쓸 수 있습니다. Konvo Pro(미국 기준 월 $9.99, 주간·연간 요금제도 있음)는 친구 스토리, 게시물만 나오는 팔로잉 피드, 메시지 알림, 음성·영상 통화를 더합니다. DM: 쓸 수 있음 (무료). 미국 App Store 평가 수: 6개 (★3.7, 2027-01-01 확인). 기타: 스크린 타임으로 인스타그램 앱을 잠그고(처음 설정할 때 권한 필요), 잠깐 풀 수 있는 이용권이 있음. [Google Play](https://play.google.com/store/apps/details?id=com.matthewchan.konvo)에도 있으며, 그쪽은 새로 쓰는 사람에게 구독이 필요함.
 - **[Scrollout](https://apps.apple.com/us/app/id6802054477)**: 지원하는 플랫폼에서 릴스, 쇼츠, 추천 콘텐츠, 광고를 숨깁니다. 지원 SNS: YouTube 등 (전체 목록은 없음). 가격: 무료 다운로드. DM: 쓸 수 있음. 미국 App Store 평가 수: 0개.
 - **[Reelmute](https://apps.apple.com/us/app/id6808963180)** (일본에서는 「リールとショートを非表示」라는 이름): SNS를 앱 안에서 열고 페이지가 그려지기 전에 릴스, 쇼츠, 추천(For You)을 숨깁니다. Premium에서는 원래 앱을 잠글 수 있습니다. 지원 SNS: Instagram, YouTube, TikTok, Facebook, Reddit, X. 가격: 릴스, 쇼츠, 추천(For You)은 무료로 숨길 수 있고, Premium은 DM만 보기, 추천 게시물 숨기기, 앱 잠금을 더합니다 (3일 체험 또는 평생 구매). DM: 쓸 수 있음. 미국 App Store 평가 수: 0개. 기타: 위젯, 수면 모드, 흑백 모드.
 - **[Noreel](https://apps.apple.com/us/app/id6760568462)**: 피드나 스토리, DM, 검색은 평소처럼 쓰면서 릴스만 없앱니다. 지원 SNS: 표기 없음 ("social media"). 가격: 무료, 구독 없음. DM: 쓸 수 있음. 미국 App Store 평가 수: 8개.
@@ -183,7 +183,7 @@ Safari에서 instagram.com이나 youtube.com을 볼 때 피드를 숨겨 줍니�
 
 <a id="how-to-choose"></a>
 ## 고르는 법
-- **인스타그램은 DM과 단톡방 때문에만 쓰나요?** DM만 보기 / Messages Only 모드가 있는 앱을 고르세요. minulo, Fluid Friction, LoomWeb에서는 무료이고, UNDOOMED, Stillfeed, Reelmute, Awhile, NoReels, Intent, Konvo에서는 유료이며, Sociano와 ScrollGuard는 나와 있지 않습니다.
+- **인스타그램은 DM과 단톡방 때문에만 쓰나요?** DM만 보기 / Messages Only 모드가 있는 앱을 고르세요. minulo, Fluid Friction, LoomWeb, Konvo(아이폰)에서는 무료이고, UNDOOMED, Stillfeed, Reelmute, Awhile, NoReels, Intent에서는 유료이며, Sociano와 ScrollGuard는 나와 있지 않습니다.
 - **틱톡이나 스냅챗도 필요한가요?** 지원 SNS를 확인하세요. 모든 앱이 지원하지는 않습니다.
 - **습관처럼 공식 앱을 다시 열게 되나요?** 스크린 타임으로 공식 앱을 잠그는 앱을 고르세요 (SocialLite, minulo, Stillfeed, noShorts, snowscroll, Reelmute, Konvo).
 - **전부 무료였으면 하나요?** Nope는 결제할 것이 없고 인스타그램과 유튜브를 자체 앱 안에서 엽니다. ShortformBlock, Still은 무료 Safari 확장 프로그램이고, noShorts, FeedOff, StillTabs, Dome, Noreel, Close는 무료라고 밝히고 있습니다. Fluid Friction은 차단 기능이 모두 무료입니다. minulo, Stillfeed, Reelmute, Unfeed, Awhile, NoReels 같은 앱에서도 릴스는 무료로 숨길 수 있습니다. 앱별 내용은 [무료로 되는 것](#whats-free) 표를 보세요. 앱마다 무엇이 무료인지: [Free apps to block Reels and Shorts on iPhone](https://minulo.app/en/free-reels-blocker.html?ref=github-arsb-ko) (영어).
@@ -560,7 +560,7 @@ minulo.app의 짧은 페이지입니다. 각 플랫폼의 공식 도움말을 �
 instagram.com에서도 DM은 쓸 수 있지만 릴스와 탐색 탭도 남아 있고, 앱 알림은 오지 않습니다. Safari 안에서 숨기려면 Nope(무료)나 ScrollGuard 같은 Safari 확장 프로그램이 필요합니다. minulo에서는 릴스, 탐색 탭, 추천 게시물을 무료로 숨길 수 있고, 'DM 외의 모든 탭'을 켜면 DM만 남으며, 공식 앱도 스크린 타임으로 한 번에 2시간까지 무료로 잠글 수 있습니다. ([Safari로 쓰면](https://minulo.app/ko/instagram-in-safari-instead-of-app.html?ref=github-arsb-faq))
 
 ### 인스타 열어도 피드 안 보고 DM으로 바로 가는 법
-인스타그램 자체에는 앱을 DM 화면으로 여는 설정이 없습니다. 메시지 알림을 누르면 그 대화가 열리지만, 피드와 릴스는 한 번만 누르면 닿는 곳에 남습니다. minulo의 DM 외의 모든 탭 설정은 무료이고 DM(단톡 포함)과 알림 탭만 남깁니다. Fluid Friction의 DMs Only와 LoomWeb의 "Limit to DMs only"도 무료이고, Konvo는 받은 메시지함으로 바로 열지만 유료 구독이 필요하며, UNDOOMED, Stillfeed, Reelmute, Awhile, Intent에서는 메시지만 보는 화면이 유료입니다. ([방법](https://minulo.app/ko/instagram-dms-only.html?ref=github-arsb-faq))
+인스타그램 자체에는 앱을 DM 화면으로 여는 설정이 없습니다. 메시지 알림을 누르면 그 대화가 열리지만, 피드와 릴스는 한 번만 누르면 닿는 곳에 남습니다. minulo의 DM 외의 모든 탭 설정은 무료이고 DM(단톡 포함)과 알림 탭만 남깁니다. Fluid Friction의 DMs Only와 LoomWeb의 "Limit to DMs only"도 무료이고, Konvo는 받은 메시지함으로 바로 열리며 아이폰에서는 DM이 무료입니다. UNDOOMED, Stillfeed, Reelmute, Awhile, Intent에서는 메시지만 보는 화면이 유료입니다. ([방법](https://minulo.app/ko/instagram-dms-only.html?ref=github-arsb-faq))
 
 ### 인스타 DM을 앱 안 열고 쓰는 법
 컴퓨터 브라우저의 instagram.com에서도 DM을 쓸 수 있지만, 릴스와 탐색 탭이 바로 옆에 있습니다. minulo Mac 앱을 설치하면 Safari와 Chrome의 instagram.com에서 릴스와 탐색 탭이 사라지고 메시지는 평소처럼 쓸 수 있습니다. 아이폰에서는 minulo의 DM 외의 모든 탭(무료)을 켜 두면, 'minulo에서 열기'를 눌렀을 때 DM과 알림 탭만 남습니다. ([방법](https://minulo.app/ko/instagram-dms-on-computer.html?ref=github-arsb-faq))

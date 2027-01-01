@@ -81,7 +81,7 @@
 | UNDOOMED | 「多くの機能」（掲載ページより。どの機能かは書かれていない） † | Plus（月 $1.99 か年 $11.99）と Pro（月 $2.99、年 $17.99、買い切り $29.99）。公式サイトによると、ウェブ版の Messages Only は Pro | あり（[Google Play](https://play.google.com/store/apps/details?id=app.sevag.undoomed)） |
 | Intent | 検索と時間を決めた閲覧 † | Intent Pro（月 $2.99 か年 $19.99）：Messages、Notifications、Post、Profile | あり（[Google Play](https://play.google.com/store/apps/details?id=com.evergoods.intent)） |
 | SocialLite | 新しく使う人はなし：FAQ によると、新規登録には有料のサブスクリプションが必要で、誰でも使える無料プランはない。無料体験は条件しだい † | サブスクリプション（料金ページでは月 $9.99 か年 $29.99。App Store にはほかのオファーと月 $12.99 の Family もある） | あり（[Google Play](https://play.google.com/store/apps/details?id=com.sociallite.android)） |
-| Konvo | DM はなし：アプリで Instagram の DM を使うには有料のサブスクリプションが必要 † | サブスクリプション（週・月・年） | 未確認 |
+| Konvo | iPhone ではインスタの DM・グループチャット・メッセージリクエスト。サブスクリプションは不要（App Store の説明文、2027-01-01 確認） | Konvo Pro（米国で月 $9.99。週と年のプランもある）：友だちのストーリーズ、投稿だけのフォロー中フィード、メッセージの通知、音声・ビデオ通話 | あり（[Google Play](https://play.google.com/store/apps/details?id=com.matthewchan.konvo)）。新しく使う人はサブスクリプションが必要 |
 | Dull | 7日間の無料体験 | Dull Pro（月 $3.99、年 $29.99、買い切り $59.99） | 見つからない |
 | TheSNSisMine | 7日間の無料体験 | サブスクリプション（説明文では月 ¥200） | 未確認 |
 | snowscroll | なし：無料版はない | snowscroll Pro | 未確認 |
@@ -139,7 +139,7 @@
 - **[StillTabs](https://apps.apple.com/us/app/id6761367777)**：各サイトをアプリ内のブラウザで開き、CSS と JavaScript を使って端末の中でページをふるいにかける。強さは4段階（Off・Standard・Strict・Blackout）で、Blackout ではフィード・ストーリーズ・発見が消え、検索・プロフィール・メッセージは残る。対応SNS：YouTube、Instagram、Facebook、X（ベータ）、Reddit（ベータ）（5。TikTok はなし）。料金：無料。アプリ内課金・アカウント・ログインなし（2026-11-10 確認）。無料でできること：すべて。DM：使える（公式サイトより）。米国 App Store の評価数：表示されるほどの数がない（2026-11-10 確認）。その他：バージョン 1.3（2026-10-15）。スクリーンタイムで公式アプリをロックすることは書かれていない。iPhone のみ。
 - **[Stillfeed](https://apps.apple.com/us/app/id6792934511)**：8つの SNS を内蔵ブラウザで開き、リール・発見タブ・ショートを取り除く。Instagram はフォロー中のフィードで開く。バージョン 1.2.6（2026-11-09）からは、スクリーンタイムで公式アプリを無料でロックすることもできる。対応SNS：Instagram、YouTube、X、Reddit、Snapchat、LinkedIn、Facebook、TikTok（8。Facebook は 1.2.4 で追加）。料金：Pro は週 $2.99・月 $5.99・年 $39.99〜$99.99。無料でできること：リール・発見タブ・ショートのブロック、フォロー中のフィード、公式アプリのロック、ファミリーモード。Pro でストーリーズやフィードのブロック、DM だけの表示などが使える。DM：使える。米国 App Store の評価数：2（★4.0、2026-11-22 確認）。その他：ブロックした数の週ごとの記録。10代の子のスマホ向けのファミリーモード。iPhone、iPad、Mac。
 - **[Unfeed](https://apps.apple.com/us/app/id6814847686)**（「Unfeed: Block Reels & Shorts」、Greenbird Company Limited）：Instagram・TikTok・YouTube・X をフィードなしで開く。リール・発見・おすすめ・ショートを止め、メッセージ・検索・プロフィール・投稿は使える。対応SNS：Instagram、TikTok、YouTube、X。料金：ブロックは無料。Unfeed Pro（月額か年額。年額は7日間無料）で、1日の目標に達したら全アプリを閉じる機能、スケジュール、おやすみ、スクリーンタイムで公式アプリをロック、Hard Mode、DM だけ、広告とおすすめ投稿の非表示、複数アカウントが使える。DM：使える。米国 App Store の評価数：0（2026-11-05 確認）。その他：Focus now、開く前のひと呼吸、ウィジェットは無料。「Unfeed: Scroll Blocker」（id6788027178）は別のアプリで、スクリーンタイムでアプリごとブロックするだけ。
-- **[Konvo](https://apps.apple.com/us/app/id6794756261)**：Instagram を開くといきなり受信箱が出て、フィード・リール・発見タブは読み込まれない。対応SNS：Instagram（メッセージのみ）。料金：アプリで Instagram の DM を使うには有料のサブスクリプションが必要。DM：使える。米国 App Store の評価数：1。その他：Instagram アプリにロックをかけられる。1日2回の短いパス。
+- **[Konvo](https://apps.apple.com/us/app/id6794756261)**：Instagram を開くといきなり受信箱が出て、ホームのフィード・終わりのないリール・発見タブは出てこない。対応SNS：Instagram（メッセージ。友だちのストーリーズと投稿だけのフォロー中フィードは Pro）。料金：ダウンロードは無料。iPhone では DM・グループチャット・メッセージリクエストを、サブスクリプションなしで無料で使える。Konvo Pro（米国で月 $9.99。週と年のプランもある）にすると、友だちのストーリーズ、投稿だけのフォロー中フィード、メッセージの通知、音声・ビデオ通話が加わる。DM：使える（無料）。米国 App Store の評価数：6（★3.7、2027-01-01 確認）。その他：スクリーンタイムで Instagram アプリにロックをかける（最初の設定で許可が必要）。一時的に開けるパスもある。[Google Play](https://play.google.com/store/apps/details?id=com.matthewchan.konvo) にもあり、そちらは新しく使う人にサブスクリプションが必要。
 - **[Scrollout](https://apps.apple.com/us/app/id6802054477)**：対応する SNS でリール・ショート・おすすめ・広告を隠す。対応SNS：YouTube ほか（全一覧の記載なし）。料金：ダウンロード無料。DM：使える。米国 App Store の評価数：0。
 - **[Reelmute](https://apps.apple.com/us/app/id6808963180)**（日本では「リールとショートを非表示」の名前で掲載）：SNS をアプリの中で開き、ページが表示される前にリール・ショート・おすすめを隠す。Premium で元のアプリにロックをかけられる。対応SNS：Instagram、YouTube、TikTok、Facebook、Reddit、X。料金：リール・ショート・おすすめは無料で隠せる。Premium で DM だけの表示、おすすめ投稿の非表示、アプリのロック（3日間のお試しか買い切り）。DM：使える。米国 App Store の評価数：0。その他：ウィジェット、おやすみモード、白黒表示。
 - **[Noreel](https://apps.apple.com/us/app/id6760568462)**：フィードを見る、ストーリーズを見る、DM を送る、検索するといった使い方はいつもどおりで、リールだけを消す。対応SNS：記載なし（「SNS」とだけ）。料金：無料で使え、サブスクリプションなし。DM：使える。米国 App Store の評価数：8。
@@ -182,7 +182,7 @@ Safari で instagram.com や youtube.com を見ているときにフィードを
 
 <a id="how-to-choose"></a>
 ## 選び方
-- **インスタは DM とグループチャットにしか使わない？** DM だけにするモード（Messages Only など）があるものを選ぶ。minulo、Fluid Friction、LoomWeb では無料、UNDOOMED、Stillfeed、Reelmute、Awhile、NoReels、Intent、Konvo では有料で、Sociano と ScrollGuard は書かれていません。
+- **インスタは DM とグループチャットにしか使わない？** DM だけにするモード（Messages Only など）があるものを選ぶ。minulo、Fluid Friction、LoomWeb、Konvo（iPhone）では無料、UNDOOMED、Stillfeed、Reelmute、Awhile、NoReels、Intent では有料で、Sociano と ScrollGuard は書かれていません。
 - **TikTok や Snapchat も使う？** 対応SNS の欄を見てください。全部のアプリが対応しているわけではありません。
 - **くせで公式アプリを開いてしまう？** スクリーンタイムで公式アプリにロックをかけられるものを選ぶ（SocialLite、minulo、Stillfeed、noShorts、snowscroll、Reelmute、Konvo）。
 - **全部無料がいい？** Nope は買うものがなく、インスタと YouTube を自分のアプリの中で開きます。ShortformBlock、Still は無料の Safari 機能拡張です。noShorts、FeedOff、StillTabs、Dome、Noreel、Close は無料とうたっています。Fluid Friction はブロックの機能がすべて無料です。アプリでは、minulo・Stillfeed・Reelmute・Unfeed・Awhile・NoReels は基本の非表示が無料です。アプリごとの内容は[無料でできること](#whats-free)の表にあります。それぞれ何が無料か：[Free apps to block Reels and Shorts on iPhone](https://minulo.app/en/free-reels-blocker.html?ref=github-arsb-ja)（英語）。
@@ -572,7 +572,7 @@ iPhone のショート・リール・DM についてよく聞かれる15の質�
 instagram.com でも DM は使えますが、リールと発見も残り、アプリの通知は届かなくなります。Safari の中で消すには Nope（無料）や ScrollGuard のような Safari 機能拡張が要ります。minulo ならリール・発見・おすすめ投稿を無料で消せて、［DM以外のタブ］にすると DM だけが残り、公式アプリをスクリーンタイムで止めるのも1回2時間まで無料です。（[インスタを Safari で](https://minulo.app/instagram-in-safari-instead-of-app.html?ref=github-arsb-faq)）
 
 ### インスタを開いてもフィードを見ずに DM へ直接行く方法
-インスタ自体に、アプリを DM の画面で開く設定はありません。メッセージの通知をタップすればそのチャットが開きますが、フィードとリールはタップ1回の場所に残ります。minulo の［DM以外のタブ］は無料で、DM（グループ DM も）とお知らせのタブだけが残ります。Fluid Friction の DMs Only と LoomWeb の「Limit to DMs only」も無料、Konvo は受信箱から開きますが有料のサブスクリプションが必要で、UNDOOMED、Stillfeed、Reelmute、Awhile、Intent ではメッセージだけの表示は有料です。（[やり方](https://minulo.app/instagram-dms-only.html?ref=github-arsb-faq)）
+インスタ自体に、アプリを DM の画面で開く設定はありません。メッセージの通知をタップすればそのチャットが開きますが、フィードとリールはタップ1回の場所に残ります。minulo の［DM以外のタブ］は無料で、DM（グループ DM も）とお知らせのタブだけが残ります。Fluid Friction の DMs Only と LoomWeb の「Limit to DMs only」も無料で、Konvo は受信箱から開き、iPhone では DM を無料で使えます。UNDOOMED、Stillfeed、Reelmute、Awhile、Intent ではメッセージだけの表示は有料です。（[やり方](https://minulo.app/instagram-dms-only.html?ref=github-arsb-faq)）
 
 ### インスタの DM をアプリを開かずに使う方法
 パソコンのブラウザで instagram.com を開けば DM は使えますが、リールと発見のタブもすぐ横にあります。minulo の Mac アプリを入れると、Safari と Chrome の instagram.com でリールと発見のタブが消え、DM はいつもどおり使えます。iPhone では minulo の［DM以外のタブ］（無料）をオンにしておくと、［minulo で開く］をタップしたとき DM とお知らせのタブだけが残ります。（[やり方](https://minulo.app/instagram-dms-on-computer.html?ref=github-arsb-faq)）
