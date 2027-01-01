@@ -15,9 +15,9 @@ SocialLite처럼 릴스와 쇼츠를 숨긴 화면으로 SNS를 열고 DM은 남
 - **ScrollGuard**, **Nope**: Safari 확장 프로그램이라 Safari에서만 돼요. Nope은 완전 무료예요.
 
 ## 한계
-- SocialLite는 평가 수가 훨씬 많고(미국 App Store 16,883개, 평균 4.7, 2026-11-04 확인), minulo에 없는 인스타그램과 스냅챗 푸시 알림을 지원해요. 인스타그램 알림이 꼭 필요하다면 SocialLite가 더 맞아요.
+- SocialLite는 평가 수가 훨씬 많고(미국 App Store 21,395개, 평균 4.6, 2027-01-01 확인), minulo에 없는 인스타그램과 스냅챗 푸시 알림을 지원해요. 인스타그램 알림이 꼭 필요하다면 SocialLite가 더 맞아요.
 - minulo에서 릴스와 쇼츠는 minulo 안에서만 숨겨져요. 아이폰에서는 minulo가 공식 앱을 잠그는 동안 그 앱의 알림이 오지 않고, minulo가 대신 전해 주지도 않아요. 다만 Pro 사용자가 베타 기능인 DM 알림을 켜면, 인스타그램을 막아 둔 동안에도 인스타그램 DM 알림은 와요. 수면 모드 중, 시간 지정 중, 하루 한도에 도달한 뒤에는 오지 않아요. 안드로이드에서는 차단한 앱의 알림도 계속 와요.
-- 한국 App Store 평가 수는 SocialLite 266개, minulo 10개예요(2026-10-27 확인). minulo는 새 앱이고, 아이폰과 안드로이드에서 쓸 수 있어요.
+- 한국 App Store 평가 수는 SocialLite 393개, minulo 69개예요(2027-01-01 확인). minulo는 새 앱이고, 아이폰과 안드로이드에서 쓸 수 있어요.
 
 출처: https://minulo.app/ko/sociallite-alternatives.html (2026-11-04 확인)
 

@@ -15,7 +15,7 @@ SocialLite と同じように、リールとショートを消した画面で SN
 - **ScrollGuard**・**Nope**：Safari の機能拡張で、効くのは Safari の中だけです。Nope は完全に無料です。
 
 ## 限界
-- SocialLite は評価の数がずっと多く（米国の App Store で16,883件・平均4.7、2026-11-04 確認）、minulo に無い Instagram と Snapchat のプッシュ通知があります。インスタの通知が欠かせないなら、SocialLite のほうが合っています。
+- SocialLite は評価の数がずっと多く（米国の App Store で21,395件・平均4.6、2027-01-01 確認）、minulo に無い Instagram と Snapchat のプッシュ通知があります。インスタの通知が欠かせないなら、SocialLite のほうが合っています。
 - minulo でリールとショートが消えるのは minulo の中だけです。
 - ほかのアプリについては、App Store の説明・更新履歴・評価数だけをもとに比べています。
 - minulo は2026年9月に出たばかりで、iPhone と Android で使えます（Mac 版もあります）。

@@ -6,7 +6,7 @@ SocialLite is free to download with in-app purchases, and its description doesn'
 This question is about price, so here is what SocialLite charges on the US App Store (checked 2026-10-26):
 - Pro: $6.99 to $17.99 a month, or $19.99 to $47.90 a year, depending on the offer shown.
 - Family: $12.99 a month.
-- SocialLite has push notifications for Instagram and Snapchat, and 16,883 US ratings at 4.7 stars (checked 2026-11-04).
+- SocialLite has push notifications for Instagram and Snapchat, and 21,395 US ratings at 4.6 stars (checked 2027-01-01).
 
 ## Apps that do it
 - **minulo**: you can hide Reels, Shorts and suggested posts on 10 networks and use the Every tab but DMs setting for free. Pro is $9.99 a month or $39.99 a year in the US.

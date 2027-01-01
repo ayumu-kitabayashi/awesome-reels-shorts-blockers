@@ -16,7 +16,7 @@ SocialLite は無料でダウンロードでき、アプリ内課金がありま
 - **UNDOOMED**：多くの機能が無料で、Messages Only は公式サイトでは Pro です。
 
 ## 限界
-- SocialLite には minulo に無い Instagram と Snapchat のプッシュ通知があり、評価の数もずっと多い（米国で16,883件・平均4.7、2026-11-04 確認）です。料金より通知が大事なら、先に SocialLite を試す価値があります。
+- SocialLite には minulo に無い Instagram と Snapchat のプッシュ通知があり、評価の数もずっと多い（米国で21,395件・平均4.6、2027-01-01 確認）です。料金より通知が大事なら、先に SocialLite を試す価値があります。
 - minulo でリールやショートが消えるのは minulo の中だけで、iPhone では公式アプリを止めている間はその通知が届きません。ただし Pro の方は、ベータ機能の DM の通知をオンにすると、Instagram を止めている間も Instagram の DM の通知だけは届きます（スリープモードの間と、時間指定の間、1日の上限に達した後は届きません）。Android では、止めたアプリの通知も届きます。
 - minulo では、ストーリーズの投稿・音声メッセージ・通話は使えません。minulo は iPhone と Android で使え、Mac 版もあります。
 
